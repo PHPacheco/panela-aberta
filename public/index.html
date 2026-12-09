@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chatbot acadêmico que sugere receitas com base nos ingredientes disponíveis."
+    />
+    <title>Panela Aberta — receitas com o que você tem</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#message-input">Pular para os ingredientes</a>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Panela Aberta, página inicial">
+        <span class="brand-mark" aria-hidden="true">PA</span>
+        <span>Panela Aberta</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#message-input">Buscar receitas</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="intro" aria-labelledby="intro-title">
+        <h1 id="intro-title">Receitas com o que você tem</h1>
+        <p class="intro-copy">
+          Busque entre 120 receitas e veja o que dá para preparar com os ingredientes que você já tem.
+        </p>
+      </section>
+
+      <div class="workspace">
+        <section class="chat-panel" id="chat" aria-labelledby="chat-title">
+          <div class="chat-heading">
+            <div>
+              <h2 id="chat-title">O que tem na sua cozinha?</h2>
+              <p class="provider-status" id="provider-status" role="status" hidden></p>
+            </div>
+            <button class="text-button" id="clear-chat" type="button" disabled>Nova conversa</button>
+          </div>
+
+          <div class="messages" id="messages" role="log" aria-label="Mensagens da conversa" tabindex="0" hidden></div>
+
+          <form class="composer" id="chat-form">
+            <label for="message-input">Seus ingredientes</label>
+            <div class="composer-row">
+              <textarea
+                id="message-input"
+                name="message"
+                rows="2"
+                maxlength="600"
+                enterkeyhint="search"
+                aria-describedby="composer-help"
+                placeholder="Tenho abobrinha, arroz e dois ovos…"
+                required
+              ></textarea>
+              <button class="send-button" type="submit">Buscar</button>
+            </div>
+            <p class="composer-help" id="composer-help">
+              Você também pode informar o tempo disponível ou o que prefere evitar.
+            </p>
+          </form>
+
+          <div class="examples" id="recipe-examples" role="group" aria-labelledby="examples-label">
+            <p id="examples-label">Experimente um exemplo</p>
+            <div class="suggestions">
+              <button type="button" data-prompt="Tenho frango, tomate e arroz">
+                Frango, tomate e arroz
+              </button>
+              <button type="button" data-prompt="Tenho banana, aveia, cacau e ovos">
+                Banana, aveia, cacau e ovos
+              </button>
+              <button type="button" data-prompt="Tenho batata, queijo e leite">
+                Batata, queijo e leite
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="guide" id="como-funciona" aria-labelledby="guide-title">
+          <h2 id="guide-title">Como usar</h2>
+          <ol class="steps">
+            <li>
+              <strong>Liste o que tem</strong>
+              <p>Comece com os ingredientes que você quer aproveitar. Acrescente algo como “até 20 minutos” ou “sem leite”.</p>
+            </li>
+            <li>
+              <strong>Escolha uma receita</strong>
+              <p>Compare o que falta e abra o preparo na receita original.</p>
+            </li>
+            <li>
+              <strong>Continue a conversa</strong>
+              <p>Se lembrar de outro ingrediente, escreva “também tenho cebola”.</p>
+            </li>
+          </ol>
+          <div class="note">
+            <strong>Sobre nutrição</strong>
+            <p>
+              As estimativas por porção usam dados da USDA FoodData Central. Confira os
+              rótulos e a receita de origem se precisar evitar algum ingrediente.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="project-info" aria-labelledby="project-title">
+        <h2 id="project-title">Sobre o projeto</h2>
+        <p>Pedro Pacheco · Processamento de Linguagem Natural · FURB</p>
+        <p>
+          A aplicação transforma a lista de ingredientes em termos de busca, recupera receitas do
+          catálogo e considera cobertura, ingredientes faltantes e preferências. Quando
+          habilitada, a IA ajuda a interpretar a mensagem e escolher entre receitas compatíveis.
+        </p>
+        <p>
+          O catálogo reúne receitas de aves, carnes, peixes e alimentação saudável. A cobertura
+          nutricional inicial é de 10 receitas com quantidades revisadas. O tempo e o custo
+          dependem dos dados informados na fonte.
+        </p>
+        <a href="https://github.com/PHPacheco/Raspagem/tree/codex/panela-aberta/chatbot-web">Código, metodologia e avaliação</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>Panela Aberta · Unidade 4 de PLN</p>
+    </footer>
+
+    <template id="recipe-template">
+      <article class="recipe-card">
+        <header class="recipe-heading">
+          <h3></h3>
+          <p class="recipe-summary"></p>
+          <a class="recipe-source" target="_blank" rel="noopener noreferrer">Ver modo de preparo</a>
+        </header>
+        <dl class="recipe-meta">
+          <div><dt>Você já tem</dt><dd data-field="matched"></dd></div>
+          <div><dt>O que falta</dt><dd data-field="missing"></dd></div>
+        </dl>
+        <div class="recipe-nutrition"></div>
+      </article>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

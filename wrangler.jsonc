@@ -1,0 +1,6 @@
+{
+  // Configuração local. O projeto Pages publicado usa as configurações do painel.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "panela-aberta-chatbot",
+  "compatibility_date": "2026-11-19"
+}
