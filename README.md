@@ -14,12 +14,12 @@ npm test
 npm run dev -- --port 8788
 ```
 
-Abra [a prévia local](http://127.0.0.1:8788). Faça a sequência abaixo em uma conversa nova.
+Abra [a prévia local](http://127.0.0.1:8788) e faça a sequência abaixo.
 
 1. Envie **Tenho banana, aveia, cacau e ovos.** A primeira opção por regras é **Panqueca de banana fit**, com 100% dos ingredientes principais. Abra o modo de preparo e confira a estimativa de **298,7 kcal, 16,2 g de proteínas, 37,7 g de carboidratos e 11,3 g de gorduras** por porção.
-2. Envie **Também tenho cebola. Sem leite e com até 10 minutos.** A conversa continua usando os ingredientes anteriores e as opções respeitam o limite de tempo. Receitas sem dados suficientes mostram “Estimativa nutricional indisponível”.
-3. Clique em **Nova conversa** e envie **Tenho leite de coco, mas não tenho leite.** O leite de coco conta como item disponível e o leite comum não.
-4. Comece outra conversa e envie **Tenho glitter e parafuso.** O chat pede ingredientes em vez de exibir uma receita sem correspondência. Repita os passos no celular ou na visualização móvel do navegador.
+2. Em **Refinar busca**, informe **Também tenho cebola. Sem leite e com até 10 minutos.** A busca considera os ingredientes anteriores. Abra **Buscas anteriores** para consultar o primeiro resultado. Receitas sem dados suficientes mostram “Estimativa nutricional indisponível”.
+3. Clique em **Nova busca** e informe **Tenho leite de coco, mas não tenho leite.** O leite de coco conta como item disponível e o leite comum não.
+4. Comece uma nova busca e informe **Tenho glitter e parafuso.** A página deve informar que não encontrou receitas e pedir ingredientes. Repita os passos em uma tela pequena.
 
 No segundo terminal, na raiz do repositório, rode a verificação HTTP enquanto o servidor estiver aberto:
 
@@ -38,8 +38,8 @@ O [Colab da Aula 13](https://colab.research.google.com/drive/1Q6_1C7RiCd7iW4vW_G
 GOOGLE_API_KEY="COLE_SUA_CHAVE_AQUI"
 ```
 
-3. Encerre o servidor anterior com **Ctrl+C**, se estiver aberto, e rode [abrir_panela_aberta.bat](abrir_panela_aberta.bat). No chat, o texto **Gemini configurado** indica que o servidor leu a configuração.
-4. Use o exemplo **Banana, aveia, cacau e ovos** e clique em **Buscar**. O texto **Resposta com Gemini** confirma que o modelo participou da recomendação. **Resposta pelo catálogo** indica que a busca serviu as receitas por regras.
+3. Encerre o servidor anterior com **Ctrl+C**, se estiver aberto, e rode [abrir_panela_aberta.bat](abrir_panela_aberta.bat). Abra **Dados da busca** no rodapé e confira se o provedor configurado é o **Gemini 3.1 Flash-Lite**.
+4. Use o exemplo **Banana, aveia, cacau e ovos** e clique em **Encontrar receitas**. Volte a **Dados da busca** para conferir o provedor utilizado. **Regras do catálogo** indica que o servidor usou a busca por regras.
 
 O arquivo `.dev.vars` fica fora do Git. Sem a chave, o backend usa o binding `AI` do Workers AI se estiver disponível. [Segredos no desenvolvimento local](https://developers.cloudflare.com/pages/functions/bindings/#secrets)
 

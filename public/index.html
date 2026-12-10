@@ -3,136 +3,122 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Chatbot acadêmico que sugere receitas com base nos ingredientes disponíveis."
-    />
-    <title>Panela Aberta — receitas com o que você tem</title>
+    <meta name="theme-color" content="#F8F6F0" />
+    <meta name="description" content="Encontre receitas com os ingredientes que você tem e consulte o modo de preparo." />
+    <title>Panela Aberta — busca de receitas</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/libre-baskerville-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#message-input">Pular para os ingredientes</a>
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Panela Aberta, página inicial">
-        <img class="brand-mark" src="/favicon.svg" width="32" height="32" alt="" />
+    <a class="skip-link" href="#message-input">Ir para a busca</a>
+    <header class="site-header frame">
+      <a class="brand" href="#search-title" aria-label="Panela Aberta, início da página">
+        <img src="/favicon.svg" width="34" height="34" alt="" />
         <span>Panela Aberta</span>
       </a>
+      <a class="site-link" href="#sobre">Sobre o projeto</a>
     </header>
 
-    <main id="inicio">
-      <section class="intro" aria-labelledby="intro-title">
-        <h1 id="intro-title">Receitas com o que você tem</h1>
-        <p class="intro-copy">
-          Busque entre 120 receitas e veja o que dá para preparar com os ingredientes que você já tem.
-        </p>
-      </section>
+    <main class="frame">
+      <section class="search" aria-labelledby="search-title">
+        <div class="search-copy">
+          <h1 id="search-title">O que vamos cozinhar hoje?</h1>
+          <p class="search-lead">Encontre receitas com os ingredientes que você já tem.</p>
+        </div>
+        <img class="search-illustration" src="/prato-e-ervas.svg" width="320" height="270" alt="" />
 
-      <div class="workspace">
-        <section class="chat-panel" id="chat" aria-labelledby="chat-title">
-          <div class="chat-heading">
-            <div>
-              <h2 id="chat-title">O que tem na sua cozinha?</h2>
-              <p class="provider-status" id="provider-status" role="status" hidden></p>
+        <div class="search-controls">
+          <form id="chat-form">
+            <div class="field-heading">
+              <label for="message-input" id="search-label">Seus ingredientes</label>
+              <button class="quiet-button" id="new-search" type="button" hidden>Nova busca</button>
             </div>
-            <button class="text-button" id="clear-chat" type="button" disabled>Nova conversa</button>
-          </div>
-
-          <div class="messages" id="messages" role="log" aria-label="Mensagens da conversa" tabindex="0" hidden></div>
-
-          <form class="composer" id="chat-form">
-            <label for="message-input">Seus ingredientes</label>
-            <div class="composer-row">
-              <textarea
-                id="message-input"
-                name="message"
-                rows="2"
-                maxlength="600"
-                enterkeyhint="search"
-                aria-describedby="composer-help"
-                placeholder="Tenho abobrinha, arroz e dois ovos…"
-                required
-              ></textarea>
-              <button class="send-button" type="submit">Buscar</button>
+            <p class="search-help" id="search-help">Você também pode indicar o tempo disponível ou o que prefere evitar.</p>
+            <div class="search-field">
+              <textarea id="message-input" name="message" rows="2" maxlength="600" enterkeyhint="search"
+                aria-describedby="search-help" placeholder="Frango, tomate e arroz" required></textarea>
+              <button class="submit-button" type="submit">Encontrar receitas</button>
             </div>
-            <p class="composer-help" id="composer-help">
-              Você também pode informar o tempo disponível ou o que prefere evitar.
-            </p>
           </form>
 
           <div class="examples" id="recipe-examples" role="group" aria-labelledby="examples-label">
-            <p id="examples-label">Experimente um exemplo</p>
-            <div class="suggestions">
-              <button type="button" data-prompt="Tenho frango, tomate e arroz">
-                Frango, tomate e arroz
-              </button>
-              <button type="button" data-prompt="Tenho banana, aveia, cacau e ovos">
-                Banana, aveia, cacau e ovos
-              </button>
-              <button type="button" data-prompt="Tenho batata, queijo e leite">
-                Batata, queijo e leite
-              </button>
+            <span id="examples-label">Experimente</span>
+            <div class="example-list">
+              <button class="quiet-button" type="button" data-prompt="Frango, tomate e arroz">Frango, tomate e arroz</button>
+              <button class="quiet-button" type="button" data-prompt="Banana, aveia, cacau e ovos">Banana, aveia, cacau e ovos</button>
+              <button class="quiet-button" type="button" data-prompt="Batata, queijo e leite">Batata, queijo e leite</button>
             </div>
           </div>
-        </section>
 
-        <aside class="guide" id="como-funciona" aria-labelledby="guide-title">
-          <h2 id="guide-title">Como usar</h2>
-          <ol class="steps">
-            <li>
-              <strong>Liste o que tem</strong>
-              <p>Comece com os ingredientes que você quer aproveitar. Acrescente algo como “até 20 minutos” ou “sem leite”.</p>
-            </li>
-            <li>
-              <strong>Escolha uma receita</strong>
-              <p>Compare o que falta e abra o modo de preparo na própria receita.</p>
-            </li>
-            <li>
-              <strong>Continue a conversa</strong>
-              <p>Se lembrar de outro ingrediente, escreva “também tenho cebola”.</p>
-            </li>
-          </ol>
-        </aside>
-      </div>
+          <p class="search-status" id="search-status" role="status"></p>
+          <div class="search-error" id="search-error" hidden>
+            <p id="error-message" role="alert"></p>
+            <button class="quiet-button" id="retry-search" type="button">Tentar novamente</button>
+          </div>
+          <noscript><p>Ative o JavaScript para usar a busca de receitas.</p></noscript>
+        </div>
+      </section>
 
-      <section class="project-info" aria-labelledby="project-title">
-        <h2 id="project-title">Sobre o projeto</h2>
-        <p>
-          Pedro Pacheco desenvolveu o Panela Aberta para a disciplina de Processamento de Linguagem
-          Natural da FURB. O site compara seus ingredientes com 120 receitas de aves, carnes,
-          peixes e alimentação saudável. Quando habilitado, o Gemini 3.1 Flash-Lite interpreta
-          ingredientes e preferências, escolhe entre receitas compatíveis e escreve a abertura da
-          recomendação. As estimativas nutricionais de 10 receitas usam quantidades revisadas e
-          dados da <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>. Confira os rótulos
-          se precisar evitar algum ingrediente.
-          <a href="https://github.com/PHPacheco/panela-aberta">Código, metodologia e avaliação</a>.
-        </p>
+      <section class="results" id="results" aria-labelledby="results-title" hidden>
+        <div class="results-heading">
+          <h2 id="results-title" tabindex="-1">Resultado da busca</h2>
+          <a class="site-link" href="#message-input">Refinar busca</a>
+        </div>
+        <p class="current-query" id="current-query"></p>
+        <div id="current-results"></div>
+        <details class="history" id="search-history" hidden>
+          <summary>Buscas anteriores</summary>
+          <div id="past-results"></div>
+        </details>
       </section>
     </main>
 
-    <footer>
-      <p>Panela Aberta · Unidade 4 de PLN</p>
+    <footer class="site-footer frame">
+      <details class="footer-section" id="sobre">
+        <summary>Sobre o projeto</summary>
+        <div class="footer-copy">
+          <p>Panela Aberta é um projeto de Pedro Pacheco para a Unidade 4 de Processamento de Linguagem Natural da FURB.
+            A busca compara ingredientes, restrições e preferências com um catálogo de 120 receitas do TudoGostoso.
+            Quando configurado, o Gemini 3.1 Flash-Lite ajuda a interpretar a busca e a escolher entre receitas compatíveis.</p>
+          <p>As estimativas nutricionais de 10 receitas usam quantidades revisadas e dados da
+            <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>.
+            <a href="https://github.com/PHPacheco/panela-aberta">Código, metodologia e avaliação</a>.</p>
+        </div>
+      </details>
+      <details class="footer-section" id="dados-da-busca">
+        <summary>Dados da busca</summary>
+        <div class="footer-copy technical-data">
+          <p id="provider-config">Consultando a configuração do provedor.</p>
+          <p id="provider-status">Provedor utilizado na última busca — ainda não houve uma busca.</p>
+          <a href="/api/chat">Consultar status da API</a>
+        </div>
+      </details>
     </footer>
 
     <template id="recipe-template">
-      <article class="recipe-card">
-        <header class="recipe-heading">
+      <article class="recipe">
+        <header class="recipe-header">
           <h3></h3>
-          <p class="recipe-summary"></p>
+          <ul class="recipe-facts" aria-label="Dados da receita"></ul>
         </header>
-        <dl class="recipe-meta">
-          <div><dt>Você já tem</dt><dd data-field="matched"></dd></div>
-          <div><dt>O que falta</dt><dd data-field="missing"></dd></div>
-        </dl>
-        <div class="recipe-nutrition"></div>
+        <div class="recipe-content">
+          <section class="ingredient-match" aria-label="Ingredientes principais">
+            <dl class="matched-ingredients">
+              <div><dt>Principais que você tem</dt><dd data-field="matched"></dd></div>
+              <div><dt>Principais que faltam</dt><dd data-field="missing"></dd></div>
+            </dl>
+          </section>
+          <section class="recipe-nutrition" aria-label="Nutrição"></section>
+        </div>
         <details class="recipe-preparation">
-          <summary>Ver modo de preparo</summary>
-          <h4>Ingredientes e quantidades</h4>
-          <ul data-field="ingredients"></ul>
-          <h4>Passo a passo</h4>
-          <ol data-field="preparation"></ol>
-          <p class="recipe-credit">Receita do TudoGostoso.</p>
+          <summary>Ingredientes e modo de preparo</summary>
+          <div class="preparation-content">
+            <div><p class="recipe-label">Ingredientes e quantidades</p><ul data-field="ingredients"></ul></div>
+            <div><p class="recipe-label">Passo a passo</p><ol data-field="preparation"></ol></div>
+          </div>
         </details>
+        <p class="recipe-credit">Receita do TudoGostoso.</p>
       </article>
     </template>
 

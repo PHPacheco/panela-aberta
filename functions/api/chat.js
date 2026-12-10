@@ -55,6 +55,7 @@ export async function onRequest({ request, env }) {
   if (assisted) {
     return json({
       reply: assisted.reply,
+      ...(assisted.note ? { note: assisted.note } : {}),
       recipes: assisted.results.map(({ card }) => card),
       state: assisted.state,
       mode: "ai",

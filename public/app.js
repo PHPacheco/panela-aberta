@@ -1,107 +1,59 @@
-const messages = document.querySelector("#messages");
 const form = document.querySelector("#chat-form");
 const input = document.querySelector("#message-input");
+const searchLabel = document.querySelector("#search-label");
+const searchHelp = document.querySelector("#search-help");
 const submitButton = form.querySelector("button[type='submit']");
-const clearButton = document.querySelector("#clear-chat");
-const recipeTemplate = document.querySelector("#recipe-template");
+const newSearch = document.querySelector("#new-search");
 const examples = document.querySelector("#recipe-examples");
+const searchStatus = document.querySelector("#search-status");
+const searchError = document.querySelector("#search-error");
+const errorMessage = document.querySelector("#error-message");
+const retrySearch = document.querySelector("#retry-search");
+const results = document.querySelector("#results");
+const resultsTitle = document.querySelector("#results-title");
+const currentQuery = document.querySelector("#current-query");
+const currentResults = document.querySelector("#current-results");
+const history = document.querySelector("#search-history");
+const pastResults = document.querySelector("#past-results");
+const recipeTemplate = document.querySelector("#recipe-template");
+const providerConfig = document.querySelector("#provider-config");
 const providerStatus = document.querySelector("#provider-status");
-const promptButtons = [...document.querySelectorAll("[data-prompt]")];
-const nutritionNumber = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 });
-const providerNames = new Map([["gemini", "Gemini"], ["workers-ai", "Qwen"]]);
+const number = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 });
+const providerNames = new Map([["gemini", "Gemini 3.1 Flash-Lite"], ["workers-ai", "Qwen (Workers AI)"]]);
 
 let conversationState = null;
+let lastQuery = null;
+let failedQuery = null;
 let pending = null;
-let retryButton = null;
-let configuredProvider = null;
-let lastReply = null;
 
-function updateProviderStatus() {
-  const used = providerNames.get(lastReply?.provider);
-  const configured = providerNames.get(configuredProvider);
-  if (!used && !configured) {
-    providerStatus.hidden = true;
-    return;
-  }
-
-  let label = configured + " configurado";
-  let state = "configured";
-  if (used) {
-    label = "Resposta com " + used;
-    state = "active";
-  } else if (lastReply?.recipes?.length) {
-    label = "Resposta pelo catálogo";
-    state = "fallback";
-  }
-  providerStatus.textContent = label;
-  providerStatus.dataset.state = state;
-  providerStatus.hidden = false;
+function textElement(tag, text, className) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  if (className) element.className = className;
+  return element;
 }
 
 async function loadProviderStatus() {
   try {
     const response = await fetch("/api/chat", { signal: AbortSignal.timeout(4000) });
-    if (!response.ok) return;
-    configuredProvider = (await response.json()).provider;
-    updateProviderStatus();
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const { provider } = await response.json();
+    const name = providerNames.get(provider);
+    providerConfig.textContent = name ? "Provedor configurado — " + name + "." : "Busca por regras do catálogo disponível.";
   } catch {
-    // A busca continua disponível mesmo se a leitura do status falhar.
-  }
-}
-
-function createMessage(text, fromUser = false) {
-  const article = document.createElement("article");
-  article.className = fromUser ? "message message-user" : "message message-bot";
-  article.setAttribute("aria-label", fromUser ? "Você" : "Panela Aberta");
-
-  if (!fromUser) {
-    const avatar = document.createElement("div");
-    avatar.className = "avatar";
-    avatar.setAttribute("aria-hidden", "true");
-    avatar.textContent = "PA";
-    article.append(avatar);
-  }
-
-  const body = document.createElement("div");
-  body.className = "message-body";
-  const paragraph = document.createElement("p");
-  paragraph.textContent = text;
-  body.append(paragraph);
-  article.append(body);
-  return { article, body };
-}
-
-function bringIntoView(article, showTranscript = false) {
-  if (getComputedStyle(messages).overflowY === "visible") {
-    const firstReply = showTranscript && messages.childElementCount === 2;
-    const target = firstReply ? messages.closest("#chat") : article;
-    target.scrollIntoView({ block: showTranscript ? "start" : "nearest" });
-    return;
-  }
-  messages.scrollTop = article.offsetTop - messages.firstElementChild.offsetTop;
-  if (!showTranscript) return;
-
-  const { top, height } = article.getBoundingClientRect();
-  if (top < 0 || top + Math.min(height, 96) > window.innerHeight) {
-    messages.scrollIntoView({ block: "start" });
+    providerConfig.textContent = "A configuração do provedor está indisponível.";
   }
 }
 
 function renderNutrition(container, nutrition) {
   if (!nutrition?.perServing) {
-    const unavailable = document.createElement("p");
-    unavailable.className = "nutrition-unavailable";
-    unavailable.textContent = "Estimativa nutricional indisponível.";
-    container.append(unavailable);
+    container.append(textElement("p", "Estimativa nutricional indisponível.", "nutrition-notes"));
     return;
   }
 
-  const title = document.createElement("p");
-  title.className = "nutrition-title";
-  title.textContent = "Estimativa por porção";
+  const title = textElement("p", "Estimativa por porção", "recipe-label");
   const values = document.createElement("dl");
   values.className = "nutrition-values";
-
   for (const [key, label, unit] of [
     ["caloriesKcal", "Calorias", "kcal"],
     ["proteinG", "Proteínas", "g"],
@@ -109,221 +61,241 @@ function renderNutrition(container, nutrition) {
     ["fatG", "Gorduras", "g"]
   ]) {
     const metric = document.createElement("div");
-    const name = document.createElement("dt");
-    name.textContent = label;
-    const amount = document.createElement("dd");
     const value = nutrition.perServing[key];
-    amount.textContent = Number.isFinite(value)
-      ? nutritionNumber.format(value) + " " + unit
-      : "Indisponível";
-    metric.append(name, amount);
+    const amount = Number.isFinite(value) ? number.format(value) + " " + unit : "Indisponível";
+    metric.append(textElement("dt", label), textElement("dd", amount));
     values.append(metric);
   }
 
-  const notes = [];
-  if (nutrition.omissions?.length) {
-    notes.push("O cálculo exclui " + nutrition.omissions.join(", ") + ".");
-  }
-  if (nutrition.choices?.length) {
-    notes.push("Versão calculada com " + nutrition.choices.join(", ") + ".");
-  }
   container.append(title, values);
-  if (notes.length) {
-    const paragraph = document.createElement("p");
-    paragraph.className = "nutrition-notes";
-    paragraph.textContent = notes.join(" ");
-    container.append(paragraph);
-  }
+  const notes = [];
+  if (nutrition.omissions?.length) notes.push("O cálculo exclui " + nutrition.omissions.join(", ") + ".");
+  if (nutrition.choices?.length) notes.push("Versão calculada com " + nutrition.choices.join(", ") + ".");
+  if (notes.length) container.append(textElement("p", notes.join(" "), "nutrition-notes"));
 }
 
-function recipeCard(recipe, primary = false) {
-  const card = recipeTemplate.content.firstElementChild.cloneNode(true);
-  card.classList.toggle("recipe-card--primary", primary);
-  card.querySelector("h3").textContent = recipe.title;
+function recipeFacts(recipe, hasPantry) {
+  const facts = [];
+  if (recipe.prepTimeMinutes) facts.push(recipe.prepTimeMinutes + " min de preparo");
+  if (recipe.servings) facts.push(recipe.servings + (recipe.servings === 1 ? " porção" : " porções"));
+  if (hasPantry && Number.isFinite(recipe.score)) facts.push(recipe.score + "% dos principais disponíveis");
+  return facts;
+}
 
-  const details = [];
-  if (Number.isFinite(recipe.score)) details.push(recipe.score + "% dos itens principais");
-  if (recipe.prepTimeMinutes) details.push(recipe.prepTimeMinutes + " min");
-  if (recipe.servings) details.push(recipe.servings + (recipe.servings === 1 ? " porção" : " porções"));
-  const summary = card.querySelector(".recipe-summary");
-  summary.textContent = details.join(" · ");
-  summary.hidden = details.length === 0;
+function recipeArticle(recipe, facts, hasPantry) {
+  const article = recipeTemplate.content.firstElementChild.cloneNode(true);
+  article.querySelector("h3").textContent = recipe.title;
+  const factList = article.querySelector(".recipe-facts");
+  factList.append(...facts.map(fact => textElement("li", fact)));
+  factList.hidden = facts.length === 0;
 
-  card.querySelector("[data-field='matched']").textContent =
-    recipe.matchedIngredients?.join(", ") || "Nenhum item reconhecido";
-  card.querySelector("[data-field='missing']").textContent =
-    recipe.missingIngredients?.join(", ") || "Nenhum ingrediente principal";
-  renderNutrition(card.querySelector(".recipe-nutrition"), recipe.nutrition);
-  const preparation = card.querySelector(".recipe-preparation");
-  if (recipe.preparationSteps?.length) {
-    preparation.querySelector("summary").setAttribute("aria-label", "Ver modo de preparo de " + recipe.title);
-    for (const [field, items] of [
-      ["ingredients", recipe.ingredients ?? []],
-      ["preparation", recipe.preparationSteps]
-    ]) {
-      const list = preparation.querySelector(`[data-field='${field}']`);
-      for (const text of items) {
-        const item = document.createElement("li");
-        item.textContent = text;
-        list.append(item);
+  const ingredients = article.querySelector(".ingredient-match");
+  if (hasPantry) {
+    ingredients.querySelector("[data-field='matched']").textContent =
+      recipe.matchedIngredients?.join(", ") || "Nenhum identificado";
+    ingredients.querySelector("[data-field='missing']").textContent =
+      recipe.missingIngredients?.join(", ") || "Nenhum";
+  } else {
+    ingredients.replaceChildren(textElement("p", "Informe seus ingredientes para comparar com esta receita.", "nutrition-notes"));
+  }
+
+  renderNutrition(article.querySelector(".recipe-nutrition"), recipe.nutrition);
+  const preparation = article.querySelector(".recipe-preparation");
+  if (recipe.ingredients?.length || recipe.preparationSteps?.length) {
+    preparation.querySelector("summary").setAttribute("aria-label", "Ingredientes e modo de preparo de " + recipe.title);
+    for (const [field, items] of [["ingredients", recipe.ingredients], ["preparation", recipe.preparationSteps]]) {
+      const list = preparation.querySelector("[data-field='" + field + "']");
+      if (items?.length) {
+        list.append(...items.map(text => textElement("li", text)));
+      } else {
+        const message = field === "preparation" ? "Modo de preparo indisponível." : "Quantidades indisponíveis.";
+        list.replaceWith(textElement("p", message, "nutrition-notes"));
       }
     }
   } else {
-    const unavailable = document.createElement("p");
-    unavailable.className = "recipe-credit";
-    unavailable.textContent = "Modo de preparo indisponível.";
-    preparation.replaceWith(unavailable);
+    preparation.replaceWith(textElement("p", "Modo de preparo indisponível.", "nutrition-notes"));
   }
-  return card;
+  return article;
 }
 
-function appendResponse(data) {
-  const { article, body } = createMessage(data.reply);
-  const [primary, ...alternatives] = data.recipes ?? [];
-  if (primary) {
-    article.classList.add("message-with-recipes");
-    body.append(recipeCard(primary, true));
+function renderResults(data) {
+  const content = document.createDocumentFragment();
+  const [primary, ...alternatives] = data.recipes;
+  const hasPantry = data.state.available.length > 0;
+  const limit = data.state.maxMinutes;
+  const exceedsLimit = primary && Number.isInteger(limit) && primary.prepTimeMinutes > limit;
+  if (!primary || exceedsLimit) {
+    const style = exceedsLimit ? "result-note result-note--time" : "result-note";
+    content.append(textElement("p", data.reply, style));
+  } else if (data.note) {
+    content.append(textElement("p", data.note, "result-note"));
   }
+  if (!primary) return content;
+
+  content.append(recipeArticle(primary, recipeFacts(primary, hasPantry), hasPantry));
   if (alternatives.length) {
-    const details = document.createElement("details");
-    details.className = "recipe-alternatives";
-    const summary = document.createElement("summary");
-    summary.textContent = alternatives.length === 1 ? "Ver outra receita" : "Ver outras " + alternatives.length + " receitas";
-    details.append(summary, ...alternatives.map((recipe) => recipeCard(recipe)));
-    body.append(details);
+    const section = document.createElement("section");
+    section.className = "alternatives";
+    section.setAttribute("aria-label", "Outras receitas");
+    section.append(textElement("h3", "Outras receitas"));
+    for (const recipe of alternatives) {
+      const facts = recipeFacts(recipe, hasPantry);
+      const details = document.createElement("details");
+      details.className = "alternative";
+      const summary = document.createElement("summary");
+      summary.append(textElement("span", recipe.title, "alternative-title"));
+      if (facts.length) summary.append(textElement("span", facts.join(" · "), "alternative-facts"));
+      const article = recipeArticle(recipe, facts, hasPantry);
+      article.querySelector(".recipe-header").remove();
+      article.setAttribute("aria-label", recipe.title);
+      details.append(summary, article);
+      section.append(details);
+    }
+    content.append(section);
   }
-  messages.append(article);
-  bringIntoView(article, true);
+  return content;
 }
 
-function appendError(message, timedOut) {
-  const { article, body } = createMessage(timedOut
-    ? "A busca demorou demais."
-    : "Não foi possível buscar receitas.");
-  article.classList.add("message-error");
-  retryButton = document.createElement("button");
-  retryButton.type = "button";
-  retryButton.className = "text-button";
-  retryButton.textContent = "Tentar novamente";
-  retryButton.addEventListener("click", () => {
-    if (pending) return;
-    if (document.activeElement === retryButton) messages.focus({ preventScroll: true });
-    retryButton = null;
-    article.remove();
-    requestResponse(message);
-  });
-  body.append(retryButton);
-  messages.append(article);
-  bringIntoView(article, true);
+function rememberPreviousResults() {
+  if (!lastQuery) return;
+  const entry = document.createElement("details");
+  entry.className = "history-entry";
+  entry.append(textElement("summary", lastQuery), ...currentResults.childNodes);
+  pastResults.prepend(entry);
+  history.hidden = false;
 }
 
 function setSending(sending) {
   if (sending) submitButton.setAttribute("aria-disabled", "true");
   else submitButton.removeAttribute("aria-disabled");
-  submitButton.textContent = sending ? "Buscando…" : "Buscar";
+  submitButton.textContent = sending ? "Buscando…" : lastQuery ? "Atualizar resultados" : "Encontrar receitas";
+  searchStatus.textContent = sending ? "Buscando no catálogo…" : "";
+  results.setAttribute("aria-busy", String(sending));
 }
 
-async function requestResponse(message) {
+function updateDraft() {
+  input.setCustomValidity("");
+  newSearch.hidden = !lastQuery && !failedQuery && !pending && !input.value.trim();
+}
+
+async function runSearch(query) {
+  if (pending) return;
   const controller = new AbortController();
   pending = controller;
+  let completed = false;
+  failedQuery = null;
+  searchError.hidden = true;
   setSending(true);
+  updateDraft();
   const timeout = setTimeout(() => controller.abort(), 25_000);
-
-  const { article: loading } = createMessage("Buscando receitas…");
-  loading.classList.add("message-loading");
-  messages.append(loading);
-  bringIntoView(loading);
 
   try {
     const response = await fetch("/api/chat", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ message, state: conversationState }),
+      body: JSON.stringify({ message: query, state: conversationState }),
       signal: controller.signal
     });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
     if (pending !== controller) return;
-    loading.remove();
-    appendResponse(data);
+
+    const content = renderResults(data);
+    rememberPreviousResults();
+    currentResults.replaceChildren(content);
+    currentQuery.textContent = query;
+    resultsTitle.textContent = data.recipes.length ? "Resultado da busca" : "Nenhuma receita encontrada";
+    results.hidden = false;
     conversationState = data.state;
-    lastReply = data;
-    updateProviderStatus();
+    lastQuery = query;
+    completed = true;
+    const provider = providerNames.get(data.provider);
+    providerStatus.textContent = "Provedor utilizado na última busca — " + (provider ?? "regras do catálogo") + ".";
+    if (input.value.trim() === query) input.value = "";
+    searchLabel.textContent = "Refinar busca";
+    searchHelp.textContent = "Acrescente ingredientes ou indique uma restrição, preferência ou tempo de preparo.";
+    input.placeholder = "Também tenho cebola. Sem leite.";
+    examples.hidden = true;
   } catch {
-    if (pending === controller) {
-      loading.remove();
-      appendError(message, controller.signal.aborted);
-    }
+    if (pending !== controller) return;
+    failedQuery = query;
+    errorMessage.textContent = controller.signal.aborted
+      ? "A busca demorou demais. Tente novamente."
+      : "Não foi possível buscar receitas.";
+    searchError.hidden = false;
   } finally {
     clearTimeout(timeout);
     if (pending === controller) {
       pending = null;
       setSending(false);
+      updateDraft();
+      if (completed && !input.value.trim()) resultsTitle.focus();
     }
   }
 }
 
-function sendMessage(text) {
-  const message = text.trim();
-  if (pending || !message) return;
-
-  retryButton?.remove();
-  retryButton = null;
-  input.value = "";
-  messages.hidden = false;
-  examples.hidden = true;
-  clearButton.disabled = false;
-  messages.append(createMessage(message, true).article);
-  requestResponse(message);
-}
-
-form.addEventListener("submit", (event) => {
+form.addEventListener("submit", event => {
   event.preventDefault();
-  if (pending) return;
-  if (!input.value.trim()) {
-    input.setCustomValidity("Digite os ingredientes que você tem.");
+  const query = input.value.trim();
+  if (!query) {
+    input.setCustomValidity("Informe ingredientes ou uma preferência para buscar.");
     input.reportValidity();
     return;
   }
-  sendMessage(input.value);
+  runSearch(query);
 });
 
-function updateDraft() {
-  input.setCustomValidity("");
-  clearButton.disabled = messages.hidden && !input.value.trim();
-}
-
 input.addEventListener("input", updateDraft);
-input.addEventListener("keydown", (event) => {
+input.addEventListener("keydown", event => {
   if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
     event.preventDefault();
-    form.requestSubmit();
+    if (!pending) form.requestSubmit();
   }
 });
 
-promptButtons.forEach((button) => {
+for (const button of document.querySelectorAll("[data-prompt]")) {
   button.addEventListener("click", () => {
     input.value = button.dataset.prompt;
     updateDraft();
-    input.focus({ preventScroll: true });
+    input.focus();
     input.setSelectionRange(input.value.length, input.value.length);
   });
+}
+
+retrySearch.addEventListener("click", () => {
+  if (!failedQuery) return;
+  input.focus();
+  runSearch(failedQuery);
 });
 
-clearButton.addEventListener("click", () => {
+newSearch.addEventListener("click", () => {
   pending?.abort();
   pending = null;
   conversationState = null;
-  retryButton = null;
-  lastReply = null;
-  setSending(false);
-  messages.replaceChildren();
-  messages.hidden = true;
-  examples.hidden = false;
+  lastQuery = null;
+  failedQuery = null;
   input.value = "";
+  input.placeholder = "Frango, tomate e arroz";
+  searchLabel.textContent = "Seus ingredientes";
+  searchHelp.textContent = "Você também pode indicar o tempo disponível ou o que prefere evitar.";
+  results.hidden = true;
+  history.hidden = true;
+  history.open = false;
+  currentResults.replaceChildren();
+  pastResults.replaceChildren();
+  examples.hidden = false;
+  searchError.hidden = true;
+  providerStatus.textContent = "Provedor utilizado na última busca — ainda não houve uma busca.";
+  setSending(false);
   updateDraft();
-  updateProviderStatus();
-  input.focus({ preventScroll: true });
+  input.focus();
 });
 
+const about = document.querySelector("#sobre");
+function openAboutFromLink() {
+  if (location.hash === "#sobre") about.open = true;
+}
+window.addEventListener("hashchange", openAboutFromLink);
+document.querySelector(".site-header a[href='#sobre']").addEventListener("click", () => { about.open = true; });
+openAboutFromLink();
 loadProviderStatus();

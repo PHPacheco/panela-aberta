@@ -124,7 +124,21 @@ test("allows AI to choose only retrieved candidates and preserves the recipe det
   assert.equal(result.provider, "workers-ai");
   assert.notEqual(result.recipes[0].id, base.recipes[0].id);
   assert.match(result.reply, /Eu começaria/);
+  assert.equal(result.note, "Eu começaria por esta opção.");
   assert.deepEqual(result.recipes[0], base.recipes.find((recipe) => recipe.id === result.recipes[0].id));
+});
+
+test("keeps the selected AI recipe when no editorial note is needed", async () => {
+  const result = await post({ message: example }, { AI: { async run(_model, options) {
+    const data = JSON.parse(options.messages[1].content);
+    return { response: data.candidates
+      ? { recipeId: data.candidates[0].id, reason: "ingredients", intro: "" }
+      : { available: ["banana", "aveia", "cacau", "ovo"] } };
+  } } });
+  assert.equal(result.mode, "ai");
+  assert.equal(result.recipes[0].id, "189421");
+  assert.equal(result.note, undefined);
+  assert.ok(result.reply.length > 0);
 });
 
 test("uses the deterministic response if the AI fails or invents a recipe ID", async () => {

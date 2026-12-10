@@ -243,6 +243,6 @@ export function ruleReply(state, results) {
     return state.available.length ? recommendation + " " + description : recommendation;
   }
   return state.available.length || state.maxMinutes !== null
-    ? "Não encontrei uma receita que combine com os ingredientes e as condições informadas. Você tem mais algum ingrediente?"
-    : "Quais ingredientes você tem em casa? Pode mandar uma lista, por exemplo: arroz, tomate e ovo.";
+    ? "Tente acrescentar outro ingrediente ou ajustar as condições da busca."
+    : "Informe um ou mais ingredientes, como arroz, tomate ou ovo.";
 }
