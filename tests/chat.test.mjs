@@ -55,6 +55,43 @@ test("keeps dietary exclusions and time limits across a continuation", async () 
   assert.ok(!two.recipes.some(({ id }) => id === "173520")); // Its cheese is dairy.
 });
 
+test("returns the closest time when every eligible recipe exceeds the limit", async () => {
+  const result = await post({ message: example + " Sem leite e até 1 minuto.", useAi: false });
+  assert.deepEqual(result.recipes.map(({ id, prepTimeMinutes }) => ({ id, prepTimeMinutes })), [
+    { id: "183579", prepTimeMinutes: 5 }
+  ]);
+  assert.match(result.reply, /Não encontrei no catálogo uma receita compatível.*até 1 minuto/);
+  assert.match(result.reply, /tempo mais próximo é Omelete fit, com 5 minutos de preparo/);
+  const followUp = await post({ message: "Até 5 minutos.", state: result.state, useAi: false });
+  assert.ok(followUp.recipes.length > 0);
+  assert.ok(followUp.recipes.every(({ prepTimeMinutes }) => prepTimeMinutes <= 5));
+  assert.doesNotMatch(followUp.reply, /Não encontrei/);
+});
+
+test("handles requests with a time limit and no ingredient list", async () => {
+  const result = await post({ message: "Quero uma receita em 2 minutos.", useAi: false });
+  assert.equal(result.state.maxMinutes, 2);
+  assert.deepEqual(result.state.available, []);
+  assert.equal(result.recipes.length, 1);
+  assert.equal(result.recipes[0].prepTimeMinutes, 3);
+  assert.match(result.reply, /até 2 minutos.*com 3 minutos/);
+  const withinOne = await post({ message: "Quero uma receita em menos de 1 minuto.", useAi: false });
+  assert.match(withinOne.reply, /menos de 1 minuto.*com 3 minutos/);
+  assert.deepEqual((await post({ message: "Tenho mostarda. Sem mostarda. Até 1 minuto." })).recipes, []);
+});
+
+test("uses AI to clarify ingredients without reranking the closest time", async () => {
+  let calls = 0;
+  const result = await post({ message: "Tenho bananna. Quero algo em até 1 minuto." }, {
+    AI: { async run() { calls++; return { response: { available: ["banana"] } }; } }
+  });
+  const baseline = await post({ message: "Tenho banana. Quero algo em até 1 minuto.", useAi: false });
+  assert.equal(calls, 1);
+  assert.deepEqual(result.state.available, ["banana"]);
+  assert.deepEqual(result.recipes, baseline.recipes);
+  assert.match(result.reply, /tempo mais próximo/);
+});
+
 test("matches compound foods and distinguishes absence from avoidance", () => {
   const state = readMessage("Tenho leite de coco, mas não tenho leite.");
   assert.deepEqual(state.available, ["leite de coco"]);

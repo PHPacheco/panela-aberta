@@ -1,4 +1,4 @@
-import { fold, rankRecipes, ruleReply, validateState } from "./recommender.js";
+import { exceedsTimeLimit, fold, rankRecipes, ruleReply, validateState } from "./recommender.js";
 
 const GEMINI_MODEL = "gemini-3.1-flash-lite";
 const WORKERS_MODEL = "@cf/qwen/qwen3.8-27b";
@@ -178,6 +178,9 @@ export async function recommendWithAI(env, message, ruleState) {
   const state = intent ? mergeIntent(ruleState, intent, message) : ruleState;
   const results = rankRecipes(state);
   if (!results.length) return null;
+  if (exceedsTimeLimit(state, results[0].card)) {
+    return intent ? { provider: provider.name, reply: ruleReply(state, results), results, state } : null;
+  }
 
   const candidates = eligibleForReranking(results);
   const answer = await ask(provider, REPLY_PROMPT, { message, preferences: state, candidates: candidates.map(candidateData) }, 7500);

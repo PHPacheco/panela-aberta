@@ -104,7 +104,7 @@ export function validateState(input) {
     unavailable: listed(input?.unavailable, ingredientKeys),
     excluded: listed(input?.excluded, restrictions),
     diet: Object.hasOwn(DIETS, input?.diet) ? input.diet : null,
-    maxMinutes: Number.isInteger(input?.maxMinutes) && input.maxMinutes > 0 && input.maxMinutes <= 1440
+    maxMinutes: Number.isInteger(input?.maxMinutes) && input.maxMinutes >= 0 && input.maxMinutes <= 1440
       ? input.maxMinutes : null,
     quick: input?.quick === true,
     budget: input?.budget === true
@@ -144,7 +144,7 @@ export function readMessage(message, previousInput) {
     ...(reusePantry ? previous.unavailable : []),
     ...updates.unavailable
   ].filter((key) => !updates.available.has(key));
-  const time = text.match(/\b(?:ate|no maximo|menos de|so tenho|tenho apenas)\s+(\d{1,4})\s*(?:minutos?|min)\b/);
+  const time = text.match(/\b(?:ate|em|no maximo(?: de)?|menos de|so tenho|tenho apenas|receita de|preparo de)\s+(\d{1,4})\s*(?:minutos?|min)\b/);
   const statedTime = time ? Number(time[1]) - Number(time[0].startsWith("menos de")) : null;
   const diet = /\bvegan[oa]\b/.test(text) ? "vegano"
     : /\bvegetarian[oa]\b/.test(text) ? "vegetariano" : previous.diet;
@@ -173,13 +173,13 @@ function matchesExclusion(item, term) {
 export function rankRecipes(state) {
   const excluded = new Set([...state.excluded, ...(DIETS[state.diet] ?? [])]);
   const available = new Set(state.available);
+  const timeOnly = state.maxMinutes !== null && available.size === 0;
   const results = [];
   for (const recipe of recipes) {
     if (recipe.ingredients.some((item) => [...excluded].some((term) => matchesExclusion(item, term)))) continue;
-    if (state.maxMinutes && (!recipe.prepTimeMinutes || recipe.prepTimeMinutes > state.maxMinutes)) continue;
     const essential = recipe.ingredients.filter(({ optional }) => !optional);
     const matched = essential.filter(({ keys }) => keys.some((key) => available.has(key)));
-    if (!matched.length) continue;
+    if (!essential.length || (!matched.length && !timeOnly)) continue;
     const missing = essential.filter((item) => !matched.includes(item));
     const coverage = matched.length / essential.length;
     const preferenceBonus =
@@ -204,9 +204,29 @@ export function rankRecipes(state) {
       }
     });
   }
-  return results.sort((a, b) => b.rankScore - a.rankScore ||
+  results.sort((a, b) => b.rankScore - a.rankScore ||
     a.card.missingIngredients.length - b.card.missingIngredients.length ||
     a.card.id.localeCompare(b.card.id));
+  if (state.maxMinutes === null) return results;
+
+  const withinLimit = [];
+  let closest = null;
+  for (const result of results) {
+    const minutes = result.card.prepTimeMinutes;
+    if (!Number.isFinite(minutes) || minutes <= 0) continue;
+    if (minutes <= state.maxMinutes) withinLimit.push(result);
+    else if (!closest || minutes < closest.card.prepTimeMinutes) closest = result;
+  }
+  if (withinLimit.length) return withinLimit;
+  return closest ? [closest] : [];
+}
+
+export function exceedsTimeLimit(state, card) {
+  return state.maxMinutes !== null && card.prepTimeMinutes > state.maxMinutes;
+}
+
+function formatMinutes(minutes) {
+  return minutes + (minutes === 1 ? " minuto" : " minutos");
 }
 
 export function ruleReply(state, results) {
@@ -215,9 +235,14 @@ export function ruleReply(state, results) {
     const count = first.missingIngredients.length;
     const description = count === 0 ? "Você já tem todos os ingredientes principais."
       : "Entre os ingredientes principais, " + (count === 1 ? "falta um item." : "faltam " + count + " itens.");
-    return "Minha sugestão é " + first.title + ". " + description;
+    const limit = state.maxMinutes === 0 ? "menos de 1 minuto" : "até " + formatMinutes(state.maxMinutes);
+    const recommendation = exceedsTimeLimit(state, first)
+      ? "Não encontrei no catálogo uma receita compatível com o pedido de " + limit +
+        ". A opção com o tempo mais próximo é " + first.title + ", com " + formatMinutes(first.prepTimeMinutes) + " de preparo."
+      : "Minha sugestão é " + first.title + ".";
+    return state.available.length ? recommendation + " " + description : recommendation;
   }
-  return state.available.length
+  return state.available.length || state.maxMinutes !== null
     ? "Não encontrei uma receita que combine com os ingredientes e as condições informadas. Você tem mais algum ingrediente?"
     : "Quais ingredientes você tem em casa? Pode mandar uma lista, por exemplo: arroz, tomate e ovo.";
 }
