@@ -39,7 +39,7 @@ async function loadProviderStatus() {
     if (!response.ok) throw new Error("HTTP " + response.status);
     const { provider } = await response.json();
     const name = providerNames.get(provider);
-    providerConfig.textContent = name ? "Provedor configurado — " + name + "." : "Busca por regras do catálogo disponível.";
+    providerConfig.textContent = name ? "O provedor configurado é " + name + "." : "Busca por regras do catálogo disponível.";
   } catch {
     providerConfig.textContent = "A configuração do provedor está indisponível.";
   }
@@ -210,7 +210,7 @@ async function runSearch(query) {
     lastQuery = query;
     completed = true;
     const provider = providerNames.get(data.provider);
-    providerStatus.textContent = "Provedor utilizado na última busca — " + (provider ?? "regras do catálogo") + ".";
+    providerStatus.textContent = "A última busca usou " + (provider ?? "as regras do catálogo") + ".";
     if (input.value.trim() === query) input.value = "";
     searchLabel.textContent = "Refinar busca";
     searchHelp.textContent = "Acrescente ingredientes ou indique uma restrição, preferência ou tempo de preparo.";
@@ -285,7 +285,7 @@ newSearch.addEventListener("click", () => {
   pastResults.replaceChildren();
   examples.hidden = false;
   searchError.hidden = true;
-  providerStatus.textContent = "Provedor utilizado na última busca — ainda não houve uma busca.";
+  providerStatus.textContent = "Ainda não houve uma busca.";
   setSending(false);
   updateDraft();
   input.focus();

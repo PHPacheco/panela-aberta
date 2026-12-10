@@ -55,9 +55,9 @@ for (const useAi of [false, true]) {
       cenário: scenario,
       solicitação: useAi ? "automática" : "regras",
       modo: result.mode,
-      provedor: result.provider ?? "—",
-      primeira: result.recipes[0]?.title ?? "—",
-      faltantes: result.recipes[0]?.missingIngredients.length ?? "—",
+      provedor: result.provider ?? "",
+      primeira: result.recipes[0]?.title ?? "",
+      faltantes: result.recipes[0]?.missingIngredients.length ?? "",
       ms: result.ms
     });
   }

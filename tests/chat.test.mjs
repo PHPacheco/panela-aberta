@@ -141,14 +141,18 @@ test("keeps the selected AI recipe when no editorial note is needed", async () =
   assert.ok(result.reply.length > 0);
 });
 
-test("uses the deterministic response if the AI fails or invents a recipe ID", async () => {
+test("uses the deterministic response if the AI fails or returns invalid content", async () => {
   const baseline = await post({ message: example, useAi: false });
   const unavailable = await post({ message: example }, { AI: { run: async () => { throw Error("service unavailable"); } } });
   const invalid = await post({ message: example }, { AI: { run: async () => ({
     response: { recipeId: "unlisted", reason: "ingredients", intro: "Eu começaria por esta opção." }
   }) } });
+  const invalidPunctuation = await post({ message: example }, { AI: { run: async () => ({
+    response: { recipeId: "189421", reason: "ingredients", intro: "Para aproveitar o que tem \u2014 eu escolheria esta opção." }
+  }) } });
   assert.deepEqual(unavailable, baseline);
   assert.deepEqual(invalid, baseline);
+  assert.deepEqual(invalidPunctuation, baseline);
 });
 
 test("uses the Aula 13 Gemini key on the server and falls back if Gemini is unavailable", async (t) => {
