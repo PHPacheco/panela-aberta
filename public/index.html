@@ -12,25 +12,20 @@
   </head>
   <body>
     <a class="skip-link" href="#message-input">Ir para a busca</a>
-    <header class="site-header frame">
-      <a class="brand" href="#search-title" aria-label="Panela Aberta, início da página">
-        <img src="/favicon.svg?v=panela" width="34" height="34" alt="" />
-        <span>Panela Aberta</span>
-      </a>
+    <header class="site-header frame" id="inicio">
+      <h1 class="brand-heading">
+        <a class="brand" href="#inicio">
+          <img src="/favicon.svg?v=panela" width="34" height="34" alt="" />
+          <span>Panela Aberta</span>
+        </a>
+      </h1>
       <a class="site-link" href="#sobre">Sobre o projeto</a>
     </header>
 
     <main class="frame">
-      <section class="search" aria-labelledby="search-title">
-        <div class="search-copy">
-          <h1 id="search-title">O que vamos cozinhar hoje?</h1>
-          <p class="search-lead">Encontre receitas com os ingredientes que você já tem.</p>
-        </div>
-        <div class="search-art">
-          <img class="search-illustration" src="/prato-e-ervas.svg" width="260" height="224" alt="" />
-        </div>
-
+      <section class="search" aria-label="Busca de receitas">
         <div class="search-controls">
+          <p class="search-lead">Encontre receitas com os ingredientes que você já tem.</p>
           <form id="chat-form">
             <div class="field-heading">
               <label for="message-input" id="search-label">Seus ingredientes</label>
@@ -84,6 +79,7 @@
           </div>
           <noscript><p>Ative o JavaScript para usar a busca de receitas.</p></noscript>
         </div>
+        <img class="search-illustration" src="/prato-e-ervas.svg" width="260" height="224" alt="" />
       </section>
 
       <section class="results" id="results" aria-labelledby="results-title" hidden>
