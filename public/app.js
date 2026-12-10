@@ -69,6 +69,9 @@ function renderNutrition(container, nutrition) {
 
   container.append(title, values);
   const notes = [];
+  if (nutrition.referencePortionGrams) {
+    notes.push("Porção de referência de " + nutrition.referencePortionGrams + " g. A receita original não informa o rendimento.");
+  }
   if (nutrition.omissions?.length) notes.push("O cálculo exclui " + nutrition.omissions.join(", ") + ".");
   if (nutrition.choices?.length) notes.push("Versão calculada com " + nutrition.choices.join(", ") + ".");
   if (notes.length) container.append(textElement("p", notes.join(" "), "nutrition-notes"));

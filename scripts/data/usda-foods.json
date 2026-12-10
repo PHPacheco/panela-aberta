@@ -1,7 +1,61 @@
 {
-  "retrievedAt": "2026-11-26",
+  "retrievedAt": "2026-12-10",
   "source": "USDA FoodData Central SR Legacy (arquivo CSV oficial)",
   "foods": {
+    "167749": {
+      "description": "Lemon peel, raw",
+      "per100g": {
+        "caloriesKcal": 47.0,
+        "proteinG": 1.5,
+        "fatG": 0.3,
+        "carbohydratesG": 16.0
+      }
+    },
+    "167818": {
+      "description": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "per100g": {
+        "fatG": 12.58,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 198.0,
+        "proteinG": 19.74
+      }
+    },
+    "167853": {
+      "description": "Pork, fresh, spareribs, separable lean and fat, raw",
+      "per100g": {
+        "proteinG": 15.47,
+        "fatG": 23.4,
+        "caloriesKcal": 277.0,
+        "carbohydratesG": 0.0
+      }
+    },
+    "167857": {
+      "description": "Pork, fresh, variety meats and by-products, ears, frozen, raw",
+      "per100g": {
+        "fatG": 15.1,
+        "carbohydratesG": 0.6,
+        "caloriesKcal": 234.0,
+        "proteinG": 22.45
+      }
+    },
+    "167859": {
+      "description": "Pork, fresh, variety meats and by-products, feet, raw",
+      "per100g": {
+        "fatG": 12.59,
+        "proteinG": 23.16,
+        "caloriesKcal": 212.0,
+        "carbohydratesG": 0.0
+      }
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "per100g": {
+        "proteinG": 0.42,
+        "fatG": 0.07,
+        "carbohydratesG": 8.42,
+        "caloriesKcal": 25.0
+      }
+    },
     "168165": {
       "description": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
       "per100g": {
@@ -9,6 +63,87 @@
         "fatG": 0.25,
         "carbohydratesG": 79.32,
         "caloriesKcal": 299.0
+      }
+    },
+    "168238": {
+      "description": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, raw",
+      "per100g": {
+        "fatG": 9.03,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 170.0,
+        "proteinG": 20.71
+      }
+    },
+    "168277": {
+      "description": "Pork, cured, bacon, unprepared",
+      "per100g": {
+        "proteinG": 13.66,
+        "fatG": 37.13,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 393.0
+      }
+    },
+    "168291": {
+      "description": "Pork, fresh, variety meats and by-products, tail, raw",
+      "per100g": {
+        "proteinG": 17.75,
+        "fatG": 33.5,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 378.0
+      }
+    },
+    "168409": {
+      "description": "Cucumber, with peel, raw",
+      "per100g": {
+        "carbohydratesG": 3.63,
+        "caloriesKcal": 15.0,
+        "fatG": 0.11,
+        "proteinG": 0.65
+      }
+    },
+    "168448": {
+      "description": "Pumpkin, raw",
+      "per100g": {
+        "carbohydratesG": 6.5,
+        "caloriesKcal": 26.0,
+        "fatG": 0.1,
+        "proteinG": 1.0
+      }
+    },
+    "168484": {
+      "description": "Sweet potato, cooked, boiled, without skin",
+      "per100g": {
+        "carbohydratesG": 17.72,
+        "caloriesKcal": 76.0,
+        "proteinG": 1.37,
+        "fatG": 0.14
+      }
+    },
+    "168556": {
+      "description": "Catsup",
+      "per100g": {
+        "proteinG": 1.04,
+        "fatG": 0.1,
+        "carbohydratesG": 27.4,
+        "caloriesKcal": 101.0
+      }
+    },
+    "168719": {
+      "description": "Beef, loin, top loin, separable lean and fat, trimmed to 1/8\" fat, select, raw",
+      "per100g": {
+        "proteinG": 20.59,
+        "fatG": 15.04,
+        "caloriesKcal": 224.0,
+        "carbohydratesG": 0.0
+      }
+    },
+    "168746": {
+      "description": "Alcoholic beverage, beer, regular, all",
+      "per100g": {
+        "proteinG": 0.46,
+        "carbohydratesG": 3.55,
+        "caloriesKcal": 43.0,
+        "fatG": 0.0
       }
     },
     "168833": {
@@ -38,6 +173,168 @@
         "proteinG": 13.21
       }
     },
+    "168894": {
+      "description": "Wheat flour, white, all-purpose, enriched, bleached",
+      "per100g": {
+        "proteinG": 10.33,
+        "fatG": 0.98,
+        "carbohydratesG": 76.31,
+        "caloriesKcal": 364.0
+      }
+    },
+    "168927": {
+      "description": "Pasta, dry, unenriched",
+      "per100g": {
+        "proteinG": 13.04,
+        "fatG": 1.51,
+        "carbohydratesG": 74.67,
+        "caloriesKcal": 371.0
+      }
+    },
+    "168931": {
+      "description": "Rice, white, short-grain, raw, unenriched",
+      "per100g": {
+        "proteinG": 6.5,
+        "fatG": 0.52,
+        "carbohydratesG": 79.15,
+        "caloriesKcal": 358.0
+      }
+    },
+    "169079": {
+      "description": "Cheese, cream, low fat",
+      "per100g": {
+        "proteinG": 7.85,
+        "fatG": 16.67,
+        "carbohydratesG": 6.73,
+        "caloriesKcal": 208.0
+      }
+    },
+    "169094": {
+      "description": "Olives, ripe, canned (small-extra large)",
+      "per100g": {
+        "proteinG": 0.84,
+        "fatG": 10.9,
+        "carbohydratesG": 6.04,
+        "caloriesKcal": 116.0
+      }
+    },
+    "169097": {
+      "description": "Oranges, raw, all commercial varieties",
+      "per100g": {
+        "fatG": 0.12,
+        "carbohydratesG": 11.75,
+        "caloriesKcal": 47.0,
+        "proteinG": 0.94
+      }
+    },
+    "169098": {
+      "description": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+      "per100g": {
+        "proteinG": 0.7,
+        "fatG": 0.2,
+        "carbohydratesG": 10.4,
+        "caloriesKcal": 45.0
+      }
+    },
+    "169214": {
+      "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+      "per100g": {
+        "fatG": 1.22,
+        "carbohydratesG": 14.34,
+        "caloriesKcal": 67.0,
+        "proteinG": 2.29
+      }
+    },
+    "169230": {
+      "description": "Garlic, raw",
+      "per100g": {
+        "carbohydratesG": 33.06,
+        "caloriesKcal": 149.0,
+        "proteinG": 6.36,
+        "fatG": 0.5
+      }
+    },
+    "169246": {
+      "description": "Leeks, (bulb and lower leaf-portion), raw",
+      "per100g": {
+        "caloriesKcal": 61.0,
+        "fatG": 0.3,
+        "proteinG": 1.5,
+        "carbohydratesG": 14.15
+      }
+    },
+    "169251": {
+      "description": "Mushrooms, white, raw",
+      "per100g": {
+        "fatG": 0.34,
+        "proteinG": 3.09,
+        "carbohydratesG": 3.26,
+        "caloriesKcal": 22.0
+      }
+    },
+    "169254": {
+      "description": "Mushrooms, canned, drained solids",
+      "per100g": {
+        "fatG": 0.29,
+        "proteinG": 1.87,
+        "carbohydratesG": 5.09,
+        "caloriesKcal": 25.0
+      }
+    },
+    "169260": {
+      "description": "Okra, raw",
+      "per100g": {
+        "proteinG": 1.93,
+        "fatG": 0.19,
+        "carbohydratesG": 7.45,
+        "caloriesKcal": 33.0
+      }
+    },
+    "169291": {
+      "description": "Squash, summer, zucchini, includes skin, raw",
+      "per100g": {
+        "fatG": 0.32,
+        "carbohydratesG": 3.11,
+        "caloriesKcal": 17.0,
+        "proteinG": 1.21
+      }
+    },
+    "169383": {
+      "description": "Peppers, sweet, yellow, raw",
+      "per100g": {
+        "carbohydratesG": 6.32,
+        "caloriesKcal": 27.0,
+        "proteinG": 1.0,
+        "fatG": 0.21
+      }
+    },
+    "169412": {
+      "description": "Seeds, sesame seed kernels, dried (decorticated)",
+      "per100g": {
+        "fatG": 61.21,
+        "proteinG": 20.45,
+        "carbohydratesG": 11.73,
+        "caloriesKcal": 631.0
+      }
+    },
+    "169414": {
+      "description": "Seeds, flaxseed",
+      "per100g": {
+        "fatG": 42.16,
+        "proteinG": 18.29,
+        "carbohydratesG": 28.88,
+        "caloriesKcal": 534.0
+      }
+    },
+    "169441": {
+      "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, raw",
+      "per100g": {
+        "proteinG": 21.75,
+        "fatG": 3.85,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 128.0
+      }
+    },
     "169593": {
       "description": "Cocoa, dry powder, unsweetened",
       "per100g": {
@@ -54,6 +351,24 @@
         "fatG": 0.0,
         "caloriesKcal": 387.0,
         "carbohydratesG": 99.98
+      }
+    },
+    "169677": {
+      "description": "Snacks, potato chips, plain, salted",
+      "per100g": {
+        "fatG": 33.98,
+        "carbohydratesG": 53.83,
+        "caloriesKcal": 532.0,
+        "proteinG": 6.39
+      }
+    },
+    "169697": {
+      "description": "Cornmeal, whole-grain, yellow",
+      "per100g": {
+        "fatG": 3.59,
+        "carbohydratesG": 76.89,
+        "caloriesKcal": 362.0,
+        "proteinG": 8.12
       }
     },
     "169698": {
@@ -74,6 +389,447 @@
         "proteinG": 5.95
       }
     },
+    "169717": {
+      "description": "Tapioca, pearl, dry",
+      "per100g": {
+        "proteinG": 0.19,
+        "fatG": 0.02,
+        "carbohydratesG": 88.69,
+        "caloriesKcal": 358.0
+      }
+    },
+    "169738": {
+      "description": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)",
+      "per100g": {
+        "proteinG": 13.87,
+        "fatG": 2.93,
+        "carbohydratesG": 73.37,
+        "caloriesKcal": 352.0
+      }
+    },
+    "169756": {
+      "description": "Rice, white, long-grain, regular, raw, unenriched",
+      "per100g": {
+        "proteinG": 7.13,
+        "fatG": 0.66,
+        "carbohydratesG": 79.95,
+        "caloriesKcal": 365.0
+      }
+    },
+    "169923": {
+      "description": "Orange juice, frozen concentrate, unsweetened, undiluted",
+      "per100g": {
+        "proteinG": 2.4,
+        "fatG": 0.25,
+        "carbohydratesG": 35.19,
+        "caloriesKcal": 148.0
+      }
+    },
+    "169961": {
+      "description": "Beans, snap, green, raw",
+      "per100g": {
+        "fatG": 0.22,
+        "proteinG": 1.83,
+        "carbohydratesG": 6.97,
+        "caloriesKcal": 31.0
+      }
+    },
+    "169985": {
+      "description": "Cassava, raw",
+      "per100g": {
+        "carbohydratesG": 38.06,
+        "caloriesKcal": 160.0,
+        "proteinG": 1.36,
+        "fatG": 0.28
+      }
+    },
+    "169986": {
+      "description": "Cauliflower, raw",
+      "per100g": {
+        "carbohydratesG": 4.97,
+        "caloriesKcal": 25.0,
+        "proteinG": 1.92,
+        "fatG": 0.28
+      }
+    },
+    "169988": {
+      "description": "Celery, raw",
+      "per100g": {
+        "caloriesKcal": 14.0,
+        "carbohydratesG": 2.97,
+        "fatG": 0.17,
+        "proteinG": 0.69
+      }
+    },
+    "169991": {
+      "description": "Chard, swiss, raw",
+      "per100g": {
+        "caloriesKcal": 19.0,
+        "carbohydratesG": 3.74,
+        "proteinG": 1.8,
+        "fatG": 0.2
+      }
+    },
+    "169997": {
+      "description": "Coriander (cilantro) leaves, raw",
+      "per100g": {
+        "proteinG": 2.13,
+        "carbohydratesG": 3.67,
+        "caloriesKcal": 23.0,
+        "fatG": 0.52
+      }
+    },
+    "170000": {
+      "description": "Onions, raw",
+      "per100g": {
+        "fatG": 0.1,
+        "carbohydratesG": 9.34,
+        "caloriesKcal": 40.0,
+        "proteinG": 1.1
+      }
+    },
+    "170005": {
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "per100g": {
+        "caloriesKcal": 32.0,
+        "fatG": 0.19,
+        "proteinG": 1.83,
+        "carbohydratesG": 7.34
+      }
+    },
+    "170026": {
+      "description": "Potatoes, flesh and skin, raw",
+      "per100g": {
+        "fatG": 0.09,
+        "caloriesKcal": 77.0,
+        "proteinG": 2.05,
+        "carbohydratesG": 17.49
+      }
+    },
+    "170054": {
+      "description": "Tomato products, canned, sauce",
+      "per100g": {
+        "proteinG": 1.2,
+        "caloriesKcal": 24.0,
+        "fatG": 0.3,
+        "carbohydratesG": 5.31
+      }
+    },
+    "170065": {
+      "description": "Vegetables, mixed, canned, drained solids",
+      "per100g": {
+        "carbohydratesG": 9.26,
+        "caloriesKcal": 49.0,
+        "proteinG": 2.59,
+        "fatG": 0.25
+      }
+    },
+    "170106": {
+      "description": "Peppers, hot chili, red, raw",
+      "per100g": {
+        "fatG": 0.44,
+        "carbohydratesG": 8.81,
+        "caloriesKcal": 40.0,
+        "proteinG": 1.87
+      }
+    },
+    "170108": {
+      "description": "Peppers, sweet, red, raw",
+      "per100g": {
+        "caloriesKcal": 26.0,
+        "carbohydratesG": 6.03,
+        "proteinG": 0.99,
+        "fatG": 0.3
+      }
+    },
+    "170173": {
+      "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+      "per100g": {
+        "fatG": 21.33,
+        "carbohydratesG": 2.81,
+        "caloriesKcal": 197.0,
+        "proteinG": 2.02
+      }
+    },
+    "170200": {
+      "description": "Beef, cured, corned beef, brisket, cooked",
+      "per100g": {
+        "proteinG": 18.17,
+        "fatG": 18.98,
+        "carbohydratesG": 0.47,
+        "caloriesKcal": 251.0
+      }
+    },
+    "170288": {
+      "description": "Corn grain, yellow",
+      "per100g": {
+        "fatG": 4.74,
+        "carbohydratesG": 74.26,
+        "caloriesKcal": 365.0,
+        "proteinG": 9.42
+      }
+    },
+    "170379": {
+      "description": "Broccoli, raw",
+      "per100g": {
+        "carbohydratesG": 6.64,
+        "caloriesKcal": 34.0,
+        "fatG": 0.37,
+        "proteinG": 2.82
+      }
+    },
+    "170393": {
+      "description": "Carrots, raw",
+      "per100g": {
+        "proteinG": 0.93,
+        "fatG": 0.24,
+        "carbohydratesG": 9.58,
+        "caloriesKcal": 41.0
+      }
+    },
+    "170394": {
+      "description": "Carrots, cooked, boiled, drained, without salt",
+      "per100g": {
+        "fatG": 0.18,
+        "proteinG": 0.76,
+        "carbohydratesG": 8.22,
+        "caloriesKcal": 35.0
+      }
+    },
+    "170409": {
+      "description": "Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids",
+      "per100g": {
+        "fatG": 0.77,
+        "carbohydratesG": 13.86,
+        "caloriesKcal": 61.0,
+        "proteinG": 1.95
+      }
+    },
+    "170416": {
+      "description": "Parsley, fresh",
+      "per100g": {
+        "carbohydratesG": 6.33,
+        "caloriesKcal": 36.0,
+        "fatG": 0.79,
+        "proteinG": 2.97
+      }
+    },
+    "170417": {
+      "description": "Parsnips, raw",
+      "per100g": {
+        "carbohydratesG": 17.99,
+        "caloriesKcal": 75.0,
+        "proteinG": 1.2,
+        "fatG": 0.3
+      }
+    },
+    "170427": {
+      "description": "Peppers, sweet, green, raw",
+      "per100g": {
+        "fatG": 0.17,
+        "proteinG": 0.86,
+        "carbohydratesG": 4.64,
+        "caloriesKcal": 20.0
+      }
+    },
+    "170438": {
+      "description": "Potatoes, boiled, cooked in skin, flesh, without salt",
+      "per100g": {
+        "carbohydratesG": 20.13,
+        "caloriesKcal": 87.0,
+        "fatG": 0.1,
+        "proteinG": 1.87
+      }
+    },
+    "170457": {
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "per100g": {
+        "carbohydratesG": 3.89,
+        "caloriesKcal": 18.0,
+        "fatG": 0.2,
+        "proteinG": 0.88
+      }
+    },
+    "170459": {
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "per100g": {
+        "carbohydratesG": 18.91,
+        "caloriesKcal": 82.0,
+        "fatG": 0.47,
+        "proteinG": 4.32
+      }
+    },
+    "170604": {
+      "description": "Beef, cured, dried",
+      "per100g": {
+        "carbohydratesG": 2.76,
+        "caloriesKcal": 153.0,
+        "proteinG": 31.1,
+        "fatG": 1.94
+      }
+    },
+    "170688": {
+      "description": "Bulgur, dry",
+      "per100g": {
+        "fatG": 1.33,
+        "carbohydratesG": 75.87,
+        "caloriesKcal": 342.0,
+        "proteinG": 12.29
+      }
+    },
+    "170813": {
+      "description": "Beef, chuck, under blade pot roast or steak, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+      "per100g": {
+        "fatG": 13.26,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 196.0,
+        "proteinG": 19.17
+      }
+    },
+    "170845": {
+      "description": "Cheese, mozzarella, whole milk",
+      "per100g": {
+        "proteinG": 22.17,
+        "fatG": 22.14,
+        "carbohydratesG": 2.4,
+        "caloriesKcal": 299.0
+      }
+    },
+    "170848": {
+      "description": "Cheese, parmesan, hard",
+      "per100g": {
+        "fatG": 25.0,
+        "proteinG": 35.75,
+        "carbohydratesG": 3.22,
+        "caloriesKcal": 392.0
+      }
+    },
+    "170857": {
+      "description": "Cream, fluid, light (coffee cream or table cream)",
+      "per100g": {
+        "proteinG": 2.96,
+        "fatG": 19.1,
+        "carbohydratesG": 3.66,
+        "caloriesKcal": 195.0
+      }
+    },
+    "170859": {
+      "description": "Cream, fluid, heavy whipping",
+      "per100g": {
+        "fatG": 36.08,
+        "caloriesKcal": 340.0,
+        "proteinG": 2.84,
+        "carbohydratesG": 2.84
+      }
+    },
+    "170917": {
+      "description": "Spices, bay leaf",
+      "per100g": {
+        "proteinG": 7.61,
+        "fatG": 8.36,
+        "carbohydratesG": 74.97,
+        "caloriesKcal": 313.0
+      }
+    },
+    "170924": {
+      "description": "Spices, curry powder",
+      "per100g": {
+        "caloriesKcal": 325.0,
+        "proteinG": 14.29,
+        "fatG": 14.01,
+        "carbohydratesG": 55.83
+      }
+    },
+    "170931": {
+      "description": "Spices, pepper, black",
+      "per100g": {
+        "fatG": 3.26,
+        "carbohydratesG": 63.95,
+        "caloriesKcal": 251.0,
+        "proteinG": 10.39
+      }
+    },
+    "171009": {
+      "description": "Salad dressing, mayonnaise, regular",
+      "per100g": {
+        "proteinG": 0.96,
+        "fatG": 74.85,
+        "carbohydratesG": 0.57,
+        "caloriesKcal": 680.0
+      }
+    },
+    "171015": {
+      "description": "Oil, palm",
+      "per100g": {
+        "fatG": 100.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 884.0,
+        "proteinG": 0.0
+      }
+    },
+    "171025": {
+      "description": "Oil, sunflower, linoleic, (approx. 65%)",
+      "per100g": {
+        "proteinG": 0.0,
+        "fatG": 100.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 884.0
+      }
+    },
+    "171054": {
+      "description": "Chicken, broilers or fryers, meat only, cooked, roasted",
+      "per100g": {
+        "fatG": 7.41,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 190.0,
+        "proteinG": 28.93
+      }
+    },
+    "171077": {
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "per100g": {
+        "fatG": 2.62,
+        "caloriesKcal": 120.0,
+        "proteinG": 22.5,
+        "carbohydratesG": 0.0
+      }
+    },
+    "171165": {
+      "description": "Soup, onion, dry, mix",
+      "per100g": {
+        "proteinG": 7.48,
+        "fatG": 0.34,
+        "carbohydratesG": 65.07,
+        "caloriesKcal": 293.0
+      }
+    },
+    "171246": {
+      "description": "Cheese, neufchatel",
+      "per100g": {
+        "proteinG": 9.15,
+        "fatG": 22.78,
+        "carbohydratesG": 3.59,
+        "caloriesKcal": 253.0
+      }
+    },
+    "171265": {
+      "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "per100g": {
+        "fatG": 3.25,
+        "carbohydratesG": 4.8,
+        "caloriesKcal": 61.0,
+        "proteinG": 3.15
+      }
+    },
+    "171284": {
+      "description": "Yogurt, plain, whole milk",
+      "per100g": {
+        "caloriesKcal": 61.0,
+        "proteinG": 3.47,
+        "fatG": 3.25,
+        "carbohydratesG": 4.66
+      }
+    },
     "171287": {
       "description": "Egg, whole, raw, fresh",
       "per100g": {
@@ -92,6 +848,24 @@
         "caloriesKcal": 247.0
       }
     },
+    "171326": {
+      "description": "Spices, nutmeg, ground",
+      "per100g": {
+        "proteinG": 5.84,
+        "fatG": 36.31,
+        "carbohydratesG": 49.29,
+        "caloriesKcal": 525.0
+      }
+    },
+    "171328": {
+      "description": "Spices, oregano, dried",
+      "per100g": {
+        "fatG": 4.28,
+        "carbohydratesG": 68.92,
+        "caloriesKcal": 265.0,
+        "proteinG": 9.0
+      }
+    },
     "171411": {
       "description": "Oil, soybean, salad or cooking",
       "per100g": {
@@ -99,6 +873,240 @@
         "fatG": 100.0,
         "carbohydratesG": 0.0,
         "caloriesKcal": 884.0
+      }
+    },
+    "171413": {
+      "description": "Oil, olive, salad or cooking",
+      "per100g": {
+        "fatG": 100.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 884.0,
+        "proteinG": 0.0
+      }
+    },
+    "171447": {
+      "description": "Chicken, broilers or fryers, meat and skin, raw",
+      "per100g": {
+        "proteinG": 18.6,
+        "fatG": 15.06,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 215.0
+      }
+    },
+    "171450": {
+      "description": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
+      "per100g": {
+        "fatG": 13.6,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 239.0,
+        "proteinG": 27.3
+      }
+    },
+    "171478": {
+      "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+      "per100g": {
+        "proteinG": 28.98,
+        "fatG": 3.03,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 151.0
+      }
+    },
+    "171479": {
+      "description": "Turkey, whole, meat and skin, cooked, roasted",
+      "per100g": {
+        "fatG": 7.39,
+        "carbohydratesG": 0.06,
+        "caloriesKcal": 189.0,
+        "proteinG": 28.55
+      }
+    },
+    "171561": {
+      "description": "Soup, beef broth, cubed, dry",
+      "per100g": {
+        "fatG": 4.0,
+        "carbohydratesG": 16.1,
+        "caloriesKcal": 170.0,
+        "proteinG": 17.3
+      }
+    },
+    "171562": {
+      "description": "Soup, chicken broth or bouillon, dry",
+      "per100g": {
+        "proteinG": 16.66,
+        "fatG": 13.88,
+        "carbohydratesG": 18.01,
+        "caloriesKcal": 267.0
+      }
+    },
+    "171610": {
+      "description": "Sauce, worcestershire",
+      "per100g": {
+        "proteinG": 0.0,
+        "fatG": 0.0,
+        "carbohydratesG": 19.17,
+        "caloriesKcal": 77.0
+      }
+    },
+    "171631": {
+      "description": "Sausage, Italian, pork, mild, raw",
+      "per100g": {
+        "proteinG": 13.9,
+        "fatG": 24.26,
+        "carbohydratesG": 2.97,
+        "caloriesKcal": 290.0
+      }
+    },
+    "171687": {
+      "description": "Acerola juice, raw",
+      "per100g": {
+        "caloriesKcal": 23.0,
+        "proteinG": 0.4,
+        "fatG": 0.3,
+        "carbohydratesG": 4.8
+      }
+    },
+    "171688": {
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "per100g": {
+        "carbohydratesG": 13.81,
+        "caloriesKcal": 52.0,
+        "fatG": 0.17,
+        "proteinG": 0.26
+      }
+    },
+    "171767": {
+      "description": "Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, all grades, raw",
+      "per100g": {
+        "proteinG": 21.94,
+        "fatG": 5.74,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 139.0
+      }
+    },
+    "171796": {
+      "description": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",
+      "per100g": {
+        "fatG": 15.0,
+        "proteinG": 18.59,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 215.0
+      }
+    },
+    "171816": {
+      "description": "Beef, round, top round, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+      "per100g": {
+        "fatG": 4.09,
+        "carbohydratesG": 0.0,
+        "proteinG": 22.91,
+        "caloriesKcal": 135.0
+      }
+    },
+    "171956": {
+      "description": "Fish, cod, Atlantic, cooked, dry heat",
+      "per100g": {
+        "caloriesKcal": 105.0,
+        "fatG": 0.86,
+        "carbohydratesG": 0.0,
+        "proteinG": 22.83
+      }
+    },
+    "172145": {
+      "description": "Beef, rib, back ribs, bone-in, separable lean only, trimmed to 0\" fat, all grades, raw",
+      "per100g": {
+        "proteinG": 19.11,
+        "fatG": 17.91,
+        "carbohydratesG": 0.46,
+        "caloriesKcal": 239.0
+      }
+    },
+    "172169": {
+      "description": "Beef, rib, back ribs, bone-in, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+      "per100g": {
+        "proteinG": 16.15,
+        "fatG": 28.42,
+        "carbohydratesG": 0.78,
+        "caloriesKcal": 324.0
+      }
+    },
+    "172175": {
+      "description": "Cheese, blue",
+      "per100g": {
+        "caloriesKcal": 353.0,
+        "proteinG": 21.4,
+        "fatG": 28.74,
+        "carbohydratesG": 2.34
+      }
+    },
+    "172183": {
+      "description": "Egg, white, raw, fresh",
+      "per100g": {
+        "proteinG": 10.9,
+        "fatG": 0.17,
+        "caloriesKcal": 52.0,
+        "carbohydratesG": 0.73
+      }
+    },
+    "172184": {
+      "description": "Egg, yolk, raw, fresh",
+      "per100g": {
+        "fatG": 26.54,
+        "proteinG": 15.86,
+        "carbohydratesG": 3.59,
+        "caloriesKcal": 322.0
+      }
+    },
+    "172231": {
+      "description": "Spices, turmeric, ground",
+      "per100g": {
+        "fatG": 3.25,
+        "carbohydratesG": 67.14,
+        "caloriesKcal": 312.0,
+        "proteinG": 9.68
+      }
+    },
+    "172232": {
+      "description": "Basil, fresh",
+      "per100g": {
+        "fatG": 0.64,
+        "carbohydratesG": 2.65,
+        "caloriesKcal": 23.0,
+        "proteinG": 3.15
+      }
+    },
+    "172234": {
+      "description": "Mustard, prepared, yellow",
+      "per100g": {
+        "proteinG": 3.74,
+        "fatG": 3.34,
+        "carbohydratesG": 5.83,
+        "caloriesKcal": 60.0
+      }
+    },
+    "172237": {
+      "description": "Vinegar, distilled",
+      "per100g": {
+        "fatG": 0.0,
+        "proteinG": 0.0,
+        "carbohydratesG": 0.04,
+        "caloriesKcal": 18.0
+      }
+    },
+    "172238": {
+      "description": "Capers, canned",
+      "per100g": {
+        "fatG": 0.86,
+        "carbohydratesG": 4.89,
+        "proteinG": 2.36,
+        "caloriesKcal": 23.0
+      }
+    },
+    "172242": {
+      "description": "Seasoning mix, dry, sazon, coriander & annatto",
+      "per100g": {
+        "proteinG": 0.0,
+        "fatG": 0.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 0.0
       }
     },
     "172336": {
@@ -110,6 +1118,42 @@
         "caloriesKcal": 884.0
       }
     },
+    "172347": {
+      "description": "Margarine, regular, 80% fat, composite, tub, with salt",
+      "per100g": {
+        "proteinG": 0.22,
+        "fatG": 80.17,
+        "carbohydratesG": 0.75,
+        "caloriesKcal": 713.0
+      }
+    },
+    "172372": {
+      "description": "Margarine-like spread, SMART BALANCE Light Buttery Spread",
+      "per100g": {
+        "fatG": 36.41,
+        "carbohydratesG": 1.98,
+        "caloriesKcal": 337.0,
+        "proteinG": 0.02
+      }
+    },
+    "172385": {
+      "description": "Chicken, broilers or fryers, thigh, meat and skin, raw",
+      "per100g": {
+        "caloriesKcal": 221.0,
+        "proteinG": 16.52,
+        "fatG": 16.61,
+        "carbohydratesG": 0.25
+      }
+    },
+    "172675": {
+      "description": "Bread, french or vienna (includes sourdough)",
+      "per100g": {
+        "proteinG": 10.75,
+        "fatG": 2.42,
+        "carbohydratesG": 51.88,
+        "caloriesKcal": 272.0
+      }
+    },
     "172804": {
       "description": "Leavening agents, baking powder, double-acting, straight phosphate",
       "per100g": {
@@ -119,6 +1163,33 @@
         "proteinG": 0.1
       }
     },
+    "172884": {
+      "description": "Soup, stock, chicken, home-prepared",
+      "per100g": {
+        "fatG": 1.2,
+        "carbohydratesG": 3.53,
+        "caloriesKcal": 36.0,
+        "proteinG": 2.52
+      }
+    },
+    "173410": {
+      "description": "Butter, salted",
+      "per100g": {
+        "caloriesKcal": 717.0,
+        "fatG": 81.11,
+        "carbohydratesG": 0.06,
+        "proteinG": 0.85
+      }
+    },
+    "173424": {
+      "description": "Egg, whole, cooked, hard-boiled",
+      "per100g": {
+        "caloriesKcal": 155.0,
+        "proteinG": 12.58,
+        "fatG": 10.61,
+        "carbohydratesG": 1.12
+      }
+    },
     "173432": {
       "description": "Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)",
       "per100g": {
@@ -126,6 +1197,15 @@
         "carbohydratesG": 4.86,
         "caloriesKcal": 35.0,
         "proteinG": 3.37
+      }
+    },
+    "173468": {
+      "description": "Salt, table",
+      "per100g": {
+        "proteinG": 0.0,
+        "fatG": 0.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 0.0
       }
     },
     "173471": {
@@ -146,6 +1226,51 @@
         "proteinG": 0.0
       }
     },
+    "173697": {
+      "description": "Fish, shark, mixed species, raw",
+      "per100g": {
+        "proteinG": 20.98,
+        "fatG": 4.51,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 130.0
+      }
+    },
+    "173709": {
+      "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+      "per100g": {
+        "fatG": 0.96,
+        "caloriesKcal": 86.0,
+        "proteinG": 19.44,
+        "carbohydratesG": 0.0
+      }
+    },
+    "173713": {
+      "description": "Fish, whiting, mixed species, raw",
+      "per100g": {
+        "proteinG": 18.31,
+        "fatG": 1.31,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 90.0
+      }
+    },
+    "173734": {
+      "description": "Beans, black, mature seeds, raw",
+      "per100g": {
+        "carbohydratesG": 62.36,
+        "caloriesKcal": 341.0,
+        "proteinG": 21.6,
+        "fatG": 1.42
+      }
+    },
+    "173864": {
+      "description": "Ham, sliced, regular (approximately 11% fat)",
+      "per100g": {
+        "fatG": 8.8,
+        "carbohydratesG": 3.63,
+        "caloriesKcal": 164.0,
+        "proteinG": 16.6
+      }
+    },
     "173904": {
       "description": "Cereals, oats, regular and quick, not fortified, dry",
       "per100g": {
@@ -162,6 +1287,141 @@
         "caloriesKcal": 89.0,
         "proteinG": 1.09,
         "fatG": 0.33
+      }
+    },
+    "174030": {
+      "description": "Beef, ground, 90% lean meat / 10% fat, raw",
+      "per100g": {
+        "fatG": 10.0,
+        "carbohydratesG": 0.0,
+        "proteinG": 20.0,
+        "caloriesKcal": 176.0
+      }
+    },
+    "174190": {
+      "description": "Fish, cod, Atlantic, dried and salted",
+      "per100g": {
+        "caloriesKcal": 290.0,
+        "fatG": 2.37,
+        "carbohydratesG": 0.0,
+        "proteinG": 62.82
+      }
+    },
+    "174277": {
+      "description": "Soy sauce made from soy and wheat (shoyu)",
+      "per100g": {
+        "fatG": 0.57,
+        "carbohydratesG": 4.93,
+        "proteinG": 8.14,
+        "caloriesKcal": 53.0
+      }
+    },
+    "174527": {
+      "description": "Sauce, ready-to-serve, pepper or hot",
+      "per100g": {
+        "proteinG": 0.51,
+        "fatG": 0.37,
+        "carbohydratesG": 1.75,
+        "caloriesKcal": 11.0
+      }
+    },
+    "174584": {
+      "description": "Sausage, smoked link sausage, pork",
+      "per100g": {
+        "fatG": 28.23,
+        "proteinG": 11.98,
+        "carbohydratesG": 0.94,
+        "caloriesKcal": 309.0
+      }
+    },
+    "174815": {
+      "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+      "per100g": {
+        "fatG": 0.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 231.0,
+        "proteinG": 0.0
+      }
+    },
+    "174837": {
+      "description": "Alcoholic beverage, wine, table, white",
+      "per100g": {
+        "fatG": 0.0,
+        "carbohydratesG": 2.6,
+        "proteinG": 0.07,
+        "caloriesKcal": 82.0
+      }
+    },
+    "174928": {
+      "description": "Bread, crumbs, dry, grated, plain",
+      "per100g": {
+        "fatG": 5.3,
+        "proteinG": 13.35,
+        "carbohydratesG": 71.98,
+        "caloriesKcal": 395.0
+      }
+    },
+    "175042": {
+      "description": "Leavening agents, yeast, baker's, compressed",
+      "per100g": {
+        "fatG": 1.9,
+        "carbohydratesG": 18.1,
+        "proteinG": 8.4,
+        "caloriesKcal": 105.0
+      }
+    },
+    "175043": {
+      "description": "Leavening agents, yeast, baker's, active dry",
+      "per100g": {
+        "fatG": 7.61,
+        "carbohydratesG": 41.22,
+        "caloriesKcal": 325.0,
+        "proteinG": 40.44
+      }
+    },
+    "175116": {
+      "description": "Fish, herring, Atlantic, raw",
+      "per100g": {
+        "proteinG": 17.96,
+        "fatG": 9.04,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 158.0
+      }
+    },
+    "175142": {
+      "description": "Fish, sea bass, mixed species, raw",
+      "per100g": {
+        "proteinG": 18.43,
+        "fatG": 2.0,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 97.0
+      }
+    },
+    "175167": {
+      "description": "Fish, salmon, Atlantic, farmed, raw",
+      "per100g": {
+        "caloriesKcal": 208.0,
+        "fatG": 13.42,
+        "proteinG": 20.42,
+        "carbohydratesG": 0.0
+      }
+    },
+    "175176": {
+      "description": "Fish, tilapia, raw",
+      "per100g": {
+        "fatG": 1.7,
+        "proteinG": 20.08,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 96.0
+      }
+    },
+    "175179": {
+      "description": "Crustaceans, shrimp, raw",
+      "per100g": {
+        "fatG": 0.51,
+        "carbohydratesG": 0.0,
+        "caloriesKcal": 85.0,
+        "proteinG": 20.1
       }
     }
   }

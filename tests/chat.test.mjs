@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { onRequest } from "../functions/api/chat.js";
 import { rankRecipes, readMessage } from "../functions/lib/recommender.js";
+import catalog from "../functions/data/recipes.mjs";
 
 const example = "Tenho banana, aveia, cacau e ovos.";
 
@@ -53,6 +54,23 @@ test("keeps dietary exclusions and time limits across a continuation", async () 
   assert.ok(two.recipes.length > 0);
   assert.ok(two.recipes.every(({ prepTimeMinutes }) => prepTimeMinutes <= 10));
   assert.ok(!two.recipes.some(({ id }) => id === "173520")); // Its cheese is dairy.
+  assert.deepEqual(two.recipes.find(({ id }) => id === "183579").nutrition.perServing, {
+    caloriesKcal: 135, proteinG: 7, carbohydratesG: 3.8, fatG: 10.1
+  });
+});
+
+test("publishes all four USDA estimates and identifies the reference serving", () => {
+  assert.equal(catalog.length, 120);
+  for (const recipe of catalog) {
+    assert.equal(recipe.nutrition.source, "USDA FoodData Central");
+    const values = Object.values(recipe.nutrition.perServing);
+    assert.equal(values.length, 4);
+    assert.ok(values.every(value => Number.isFinite(value) && value >= 0), recipe.title);
+  }
+  const salpicao = catalog.find(({ id }) => id === "72");
+  assert.equal(salpicao.servings, null);
+  assert.equal(salpicao.nutrition.referencePortionGrams, 200);
+  assert.equal(salpicao.nutrition.perServing.caloriesKcal, 577.7);
 });
 
 test("returns the closest time when every eligible recipe exceeds the limit", async () => {

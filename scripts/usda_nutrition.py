@@ -17,6 +17,7 @@ from zipfile import ZipFile
 DATA = Path(__file__).resolve().parent / "data"
 MAPPING = DATA / "nutrition-mapping.json"
 SNAPSHOT = DATA / "usda-foods.json"
+REFERENCE_PORTIONS = DATA / "nutrition-reference-portions.json"
 API = "https://api.nal.usda.gov/fdc/v1/foods"
 NUTRIENTS = {
     1008: ("caloriesKcal", "KCAL"),
@@ -60,7 +61,13 @@ def food_snapshot(food):
 
 
 def mapped_ids(mapping):
-    return sorted({item["fdcId"] for items in mapping.values() for item in items if not item.get("omitted")})
+    return sorted({
+        component["fdcId"]
+        for items in mapping.values()
+        for item in items
+        if not item.get("omitted")
+        for component in item.get("parts", [item])
+    })
 
 
 def dated_snapshot(ids, foods, source):
@@ -118,10 +125,11 @@ def load_sr_legacy(mapping, archive_path):
     return dated_snapshot(ids, foods, "USDA FoodData Central SR Legacy (arquivo CSV oficial)")
 
 
-def estimate(recipe, mapping, snapshot):
+def estimate(recipe, mapping, snapshot, reference_portion_grams=None):
     components = mapping.get(recipe["id"], [])
     servings = recipe["servings"]
-    if not components or not servings or servings < 1:
+    uses_reference = not number(servings) or servings < 1
+    if not components or (uses_reference and (not number(reference_portion_grams) or reference_portion_grams <= 0)):
         return None
     ingredients = [item["original"] for item in recipe["ingredients"]]
     if ingredients != [item["original"] for item in components]:
@@ -131,25 +139,29 @@ def estimate(recipe, mapping, snapshot):
     food_ids = set()
     omissions = []
     choices = []
+    total_grams = 0
     for item in components:
         if item.get("omitted"):
             omissions.append(item["omitted"])
             continue
         if item.get("choice"):
             choices.append(item["choice"])
-        grams = item["grams"]
-        if not number(grams) or grams <= 0:
-            raise ValueError(f"Gramagem inválida para a receita {recipe['id']}")
-        food = snapshot["foods"].get(str(item["fdcId"]), {})
-        food_ids.add(item["fdcId"])
-        for nutrient, running_total in totals.items():
-            amount = food.get("per100g", {}).get(nutrient)
-            totals[nutrient] = running_total + amount * grams / 100 if running_total is not None and number(amount) else None
+        for component in item.get("parts", [item]):
+            grams = component["grams"]
+            if not number(grams) or grams <= 0:
+                raise ValueError(f"Gramagem inválida para a receita {recipe['id']}")
+            total_grams += grams
+            food = snapshot["foods"].get(str(component["fdcId"]), {})
+            food_ids.add(component["fdcId"])
+            for nutrient, running_total in totals.items():
+                amount = food.get("per100g", {}).get(nutrient)
+                totals[nutrient] = running_total + amount * grams / 100 if running_total is not None and number(amount) else None
 
     if not food_ids or all(value is None for value in totals.values()):
         return None
+    portion_count = total_grams / reference_portion_grams if uses_reference else servings
     return {
-        "perServing": {name: round(value / servings, 1) if value is not None else None for name, value in totals.items()},
+        "perServing": {name: round(value / portion_count, 1) if value is not None else None for name, value in totals.items()},
         "estimated": True,
         "source": "USDA FoodData Central",
         "sourceUrl": "https://fdc.nal.usda.gov/",
@@ -157,6 +169,7 @@ def estimate(recipe, mapping, snapshot):
         "foodIds": sorted(food_ids),
         "omissions": omissions,
         "choices": choices,
+        **({"referencePortionGrams": reference_portion_grams} if uses_reference else {}),
     }
 
 

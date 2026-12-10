@@ -82,7 +82,38 @@ export default [
       "Após cozido, despeje-o na frigideira dos camarões, misturando delicadamente. Experimente o tempero e corrija o sal se precisar. Deixe terminando de cozinhar ou secar mais um pouco, caso necessário.",
       "Desligue o fogo e acrescente o creme de leite, o parmesão e a salsinha picadinha. Mexa delicadamente, tampe a panela e espere uns 5 minutos para agregar o sabor. Sirva quente."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 519.6,
+        "proteinG": 33.1,
+        "carbohydratesG": 71.3,
+        "fatG": 6.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168931,
+        169230,
+        169254,
+        169988,
+        170000,
+        170457,
+        170857,
+        171562,
+        174837,
+        175179
+      ],
+      "omissions": [
+        "Sal, parmesão, curry, salsinha, folha de louro e azeite a gosto"
+      ],
+      "choices": [
+        "arroz branco de grão curto",
+        "champignon em conserva escorrido",
+        "caldo de galinha desidratado"
+      ]
+    }
   },
   {
     "id": "10091",
@@ -161,7 +192,35 @@ export default [
       "Leve as forno quente por mais ou menos 30 minutos.",
       "Sirva com arroz branco e salada de alface."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 459.4,
+        "proteinG": 37.3,
+        "carbohydratesG": 31.3,
+        "fatG": 21.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169230,
+        170000,
+        170026,
+        170054,
+        170393,
+        170457,
+        171413,
+        174837,
+        175176
+      ],
+      "omissions": [
+        "Coentro a gosto",
+        "Sal pimenta do reino e alecrim a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "101",
@@ -220,7 +279,30 @@ export default [
       "Coloque num refratário com o molho forrando a forma e cobrindo com ele.",
       "Leve ao forno quente a 180° C por 10 a 15 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 358.0,
+        "proteinG": 15.1,
+        "carbohydratesG": 54.0,
+        "fatG": 8.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169756,
+        170457,
+        170459,
+        170845,
+        170848,
+        171287,
+        171562,
+        173864
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "10228",
@@ -288,7 +370,33 @@ export default [
       "Cubra-os com o presunto e mussarela, coloque o molho por último.",
       "Leve ao forno para derreter a mussarela."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 374.1,
+        "proteinG": 30.5,
+        "carbohydratesG": 11.3,
+        "fatG": 22.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168719,
+        169230,
+        170000,
+        170054,
+        170845,
+        172184,
+        173864,
+        174928
+      ],
+      "omissions": [
+        "tempero completo",
+        "sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "10283",
@@ -352,7 +460,35 @@ export default [
       "Pegue outra frigideira também untada, vire e deixe mais 3 minutos deste lado.",
       "Repita o processo mais duas vezes ou até dourar a batata."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 115.5,
+        "proteinG": 4.7,
+        "carbohydratesG": 12.1,
+        "fatG": 5.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169291,
+        170026,
+        170845,
+        171246,
+        173410
+      ],
+      "omissions": [
+        "água de manuseio",
+        "recheio alternativo de carne-seca",
+        "recheio alternativo de frango",
+        "recheio alternativo de estrogonofe",
+        "recheio alternativo de camarão"
+      ],
+      "choices": [
+        "queijo Neufchâtel como referência para requeijão ou Catupiry e muçarela e abobrinha"
+      ]
+    }
   },
   {
     "id": "105248",
@@ -412,7 +548,33 @@ export default [
       "Divida a massa em 2 partes iguais, coloque em 2 formas de bolo inglês (25 x 9 x 7 cm) untadas com manteiga e deixe crescer por cerca 30 minutos.",
       "Asse em forno médio (180º C) preaquecido por cerca de 30 minutos ou até dourar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 2000.3,
+        "proteinG": 17.3,
+        "carbohydratesG": 362.2,
+        "fatG": 50.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169655,
+        169698,
+        170438,
+        171265,
+        171287,
+        173410,
+        175042
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "amido de milho como referência para fécula de batata"
+      ]
+    }
   },
   {
     "id": "106581",
@@ -484,7 +646,35 @@ export default [
       "Polvilhe com o queijo parmesão e gratine durante 7 minutos no forno (meu forno tem grill e é bem rápido para gratinar o parmesão).",
       "Depois de pronto, jogue a cebolinha por cima e sirva em seguida."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 888.4,
+        "proteinG": 76.5,
+        "carbohydratesG": 69.6,
+        "fatG": 33.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170026,
+        170173,
+        170845,
+        170848,
+        170857,
+        170924,
+        172175,
+        174190
+      ],
+      "omissions": [
+        "Ervas aromáticas e sal a gosto (alecrim, tomilho, salsa, salsinha, manjericão e cebolinha, tudo picadinho)",
+        "Sal a gosto"
+      ],
+      "choices": [
+        "bacalhau salgado ajustado para o grau de secagem de referência"
+      ]
+    }
   },
   {
     "id": "109052",
@@ -559,7 +749,36 @@ export default [
       "Quando secar o líquido que acumula no fundo da forma quando está assando e ficar dourado está pronto.",
       "Sirva com arroz intergal ou branco, é uma delícia!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 431.7,
+        "proteinG": 33.8,
+        "carbohydratesG": 70.8,
+        "fatG": 2.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170026,
+        170427,
+        170457,
+        172238,
+        173468,
+        175176
+      ],
+      "omissions": [
+        "cheiro-verde a gosto",
+        "coentro a gosto (opcional)",
+        "azeite a gosto"
+      ],
+      "choices": [
+        "tilápia crua"
+      ]
+    }
   },
   {
     "id": "109885",
@@ -617,7 +836,34 @@ export default [
       "Não é necessário levar ao fogo.",
       "Depois de misturado, despeje em cima dos filés e leve ao forno médio, por 35 minutos aproximadamente ou até gratinar (dourar)."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 477.9,
+        "proteinG": 33.9,
+        "carbohydratesG": 10.7,
+        "fatG": 31.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170173,
+        170857,
+        171077,
+        171165,
+        171246,
+        172234,
+        174837
+      ],
+      "omissions": [
+        "pimenta a gosto (pimenta-do-reino ou vermelha)"
+      ],
+      "choices": [
+        "sopa de cebola em pó como referência para creme de cebola",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "1106",
@@ -698,7 +944,38 @@ export default [
       "Misture bem e adicione por último o requeijão.",
       "Passe um pouco de requeijão no interior da moranga e despeje o creme de camarão."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 491.9,
+        "proteinG": 42.0,
+        "carbohydratesG": 22.2,
+        "fatG": 28.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168448,
+        168556,
+        169230,
+        170000,
+        170457,
+        170857,
+        171246,
+        171413,
+        175179
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta-do-reino a gosto",
+        "cheiro-verde a gosto"
+      ],
+      "choices": [
+        "queijo Neufchâtel como referência para requeijão ou Catupiry",
+        "abóbora como referência para moranga"
+      ]
+    }
   },
   {
     "id": "111",
@@ -759,7 +1036,32 @@ export default [
       "Tempere as postas de salmão com alho, sal, limão e pimenta. Deixe marinar por meia hora. Grelhe as postas de salmão até dourarem.",
       "Para o molho,derreta a manteiga, refogue os cogumelos. Acrescente o creme de leite e deixe engrossar.Tempere e colque sobre o salmão grelhado."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 331.6,
+        "proteinG": 19.8,
+        "carbohydratesG": 5.1,
+        "fatG": 25.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169230,
+        169254,
+        170857,
+        173410,
+        175167
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta do reino a gosto",
+        "sal e pimenta do reino branca a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "111643",
@@ -825,7 +1127,34 @@ export default [
       "Retire, coloque em papel toalha para escorrer e disponha numa travessa, enfeitando com salsa picada.",
       "Ficam bem crocantes, tais os que são feitos em lanchonetes especializadas, a grande diferença é o sabor bem mais agradável e caseiro."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 164.6,
+        "proteinG": 11.6,
+        "carbohydratesG": 10.1,
+        "fatG": 8.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        168894,
+        169230,
+        170000,
+        170416,
+        171328,
+        171447,
+        172242,
+        172804
+      ],
+      "omissions": [],
+      "choices": [
+        "salsinha como referência para cheiro-verde",
+        "mistura com coentro e urucum como referência para o tempero informado"
+      ]
+    }
   },
   {
     "id": "112",
@@ -918,7 +1247,39 @@ export default [
       "Junte na mesma panela, a mandioca batida no liquidificador, outro vidro de leite de coco e o azeite de dendê.",
       "Deixe levantar fervura e está pronto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 753.6,
+        "proteinG": 39.6,
+        "carbohydratesG": 79.2,
+        "fatG": 33.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169230,
+        169985,
+        170000,
+        170054,
+        170173,
+        170416,
+        170427,
+        170917,
+        171015,
+        171413,
+        175179
+      ],
+      "omissions": [
+        "sal",
+        "pimenta-do-reino"
+      ],
+      "choices": [
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "11594",
@@ -961,7 +1322,30 @@ export default [
       "Coloque a carne moída os temperos o sal e misture bem.",
       "Enrole no formato de quibe, frite em óleo quente ou asse no forno recheando com catupiry - fica uma delícia."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 67.0,
+        "proteinG": 4.1,
+        "carbohydratesG": 10.0,
+        "fatG": 1.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170688,
+        173647,
+        174030
+      ],
+      "omissions": [
+        "hortelã, pimenta-de-cheiro e sal a gosto"
+      ],
+      "choices": [
+        "cebola"
+      ]
+    }
   },
   {
     "id": "116",
@@ -1021,7 +1405,30 @@ export default [
       "Despeje tudo em uma travessa e espalhe por cima a manteiga e o queijo ralado.",
       "Leve ao forno para gratinar por mais ou menos 20 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 513.9,
+        "proteinG": 53.0,
+        "carbohydratesG": 6.2,
+        "fatG": 30.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        170054,
+        170848,
+        170857,
+        171478,
+        171562,
+        173410,
+        173647
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "1278",
@@ -1069,7 +1476,32 @@ export default [
       "Jogue esse creme por cima do frango e leve ao forno pré aquecido por uns 30 minutos.",
       "Coloque um pouco de batata palha por cima, volte ao forno por mais uns 5 minutos e sirva com arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 580.3,
+        "proteinG": 38.3,
+        "carbohydratesG": 31.7,
+        "fatG": 33.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169677,
+        170409,
+        170857,
+        171077,
+        171165,
+        171246
+      ],
+      "omissions": [],
+      "choices": [
+        "sopa de cebola em pó como referência para creme de cebola",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry",
+        "batata chips simples como referência para batata palha"
+      ]
+    }
   },
   {
     "id": "128",
@@ -1139,7 +1571,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         168833,
         168893,
@@ -1207,7 +1639,35 @@ export default [
       "Coloque o refogado em uma travessa que possa ir ao forno, espalhe por cima o catupiri, salpique o parmesão e cubra com a batata.",
       "Leve ao forno preaquecido para gratinar por cerca de 20 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 588.1,
+        "proteinG": 60.9,
+        "carbohydratesG": 21.1,
+        "fatG": 28.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169677,
+        170000,
+        170054,
+        170848,
+        171246,
+        171478,
+        171562
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "peito de frango cozido e caldo de galinha desidratado",
+        "batata chips simples como referência para batata palha",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "129926",
@@ -1241,7 +1701,27 @@ export default [
       "Cubra os pedaços com maionese.",
       "Leve para assar em forno médio 180º C por aproximadamente 2 horas, ou até ficar bem douradinho."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 477.3,
+        "proteinG": 16.7,
+        "carbohydratesG": 10.8,
+        "fatG": 40.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        171009,
+        171165,
+        171447
+      ],
+      "omissions": [],
+      "choices": [
+        "sopa de cebola em pó como referência para creme de cebola"
+      ]
+    }
   },
   {
     "id": "13005",
@@ -1330,7 +1810,39 @@ export default [
       "Colocar metade da massa, rechear com o creme de frango, cobrir o creme de frango com o catupiry.",
       "Colocar a outra metade da massa e levar ao forno médio/baixo até que quando furada com o garfo esteja assada."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 668.6,
+        "proteinG": 29.6,
+        "carbohydratesG": 31.4,
+        "fatG": 47.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169094,
+        169698,
+        170065,
+        170845,
+        171246,
+        171265,
+        171287,
+        171411,
+        171478,
+        172804,
+        173468,
+        173864
+      ],
+      "omissions": [],
+      "choices": [
+        "queijo Neufchâtel como referência para requeijão ou Catupiry",
+        "seleta de legumes escorrida",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "131419",
@@ -1384,7 +1896,29 @@ export default [
       "Em um refratário coloque o frango desfiado e refogado, por cima as fatias de queijo mussarela, em seguida despeje todo o creme de milho, e para finalizar coloque queijo parmesão e leve ao forno para dar uma gratinada.",
       "Sirva com arroz branco e batata palha."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 750.3,
+        "proteinG": 86.5,
+        "carbohydratesG": 10.9,
+        "fatG": 38.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168277,
+        169214,
+        170000,
+        170845,
+        170848,
+        170857,
+        171478
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "132009",
@@ -1432,7 +1966,28 @@ export default [
       "Bater todos os ingredientes no liquidificador, por último o fermento.",
       "Despejar a massa na forma e levar ao forno, em fogo baixo, por cerca de 30 minutos, depende do forno."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 439.3,
+        "proteinG": 4.6,
+        "carbohydratesG": 81.4,
+        "fatG": 11.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169655,
+        169714,
+        169923,
+        171287,
+        171411,
+        172804
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "133817",
@@ -1535,7 +2090,42 @@ export default [
       "Quando o peixe estiver cozido, tempere com o coentro e a cebolinha e derrame o leite de coco (que nesta receita pode ser opcional).",
       "Servir com pirão e arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 437.0,
+        "proteinG": 48.2,
+        "carbohydratesG": 12.5,
+        "fatG": 21.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169383,
+        169997,
+        170000,
+        170005,
+        170108,
+        170173,
+        170427,
+        170457,
+        171413,
+        171562,
+        172231,
+        172237,
+        173697,
+        174277
+      ],
+      "omissions": [
+        "sal",
+        "pimenta-do-reino"
+      ],
+      "choices": [
+        "cúrcuma como referência para açafrão-da-terra",
+        "caldo de galinha desidratado"
+      ]
+    }
   },
   {
     "id": "135541",
@@ -1584,7 +2174,31 @@ export default [
       "Espalhar a maionese e polvilhar o queijo parmesão ralado.",
       "Levar ao forno por 30 minutos ou até dourar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 477.5,
+        "proteinG": 40.2,
+        "carbohydratesG": 8.1,
+        "fatG": 30.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169230,
+        170848,
+        171009,
+        171077,
+        171165
+      ],
+      "omissions": [],
+      "choices": [
+        "peito de frango cru sem osso e pele",
+        "sopa de cebola em pó como referência para creme de cebola"
+      ]
+    }
   },
   {
     "id": "136364",
@@ -1641,7 +2255,33 @@ export default [
       "Despeje a massa em forma redonda untada com óleo e farinha de arroz.",
       "Leve ao forno médio preaquecido por 30 minutos. Fica meio molhadinho."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 211.0,
+        "proteinG": 3.2,
+        "carbohydratesG": 21.2,
+        "fatG": 12.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168833,
+        169714,
+        169717,
+        171287,
+        171411,
+        173468,
+        173647,
+        175043
+      ],
+      "omissions": [],
+      "choices": [
+        "tapioca seca como referência para amido de mandioca",
+        "açúcar mascavo"
+      ]
+    }
   },
   {
     "id": "136723",
@@ -1699,7 +2339,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         168165,
         171287,
@@ -1779,7 +2419,36 @@ export default [
       "Mexa até incorporar o molho ao creme.",
       "Coloque em uma forma refratária e decore com tempero e batata palha."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 394.1,
+        "proteinG": 32.2,
+        "carbohydratesG": 10.4,
+        "fatG": 24.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168556,
+        169254,
+        170000,
+        170457,
+        170857,
+        171413,
+        171561,
+        171816
+      ],
+      "omissions": [
+        "Sal a gosto",
+        "Pimenta-do-reino a gosto"
+      ],
+      "choices": [
+        "corte bovino magro de coxão",
+        "champignon em conserva escorrido"
+      ]
+    }
   },
   {
     "id": "14222",
@@ -1815,7 +2484,27 @@ export default [
       "Tire a pressão e saboreie uma deliciosa costela temperada apenas com a lingüiça.",
       "Deliciosa."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 662.0,
+        "proteinG": 32.3,
+        "carbohydratesG": 5.6,
+        "fatG": 56.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        171631,
+        172169
+      ],
+      "omissions": [],
+      "choices": [
+        "linguiça suína fresca como referência para a toscana"
+      ]
+    }
   },
   {
     "id": "142450",
@@ -1903,7 +2592,36 @@ export default [
       "Espalhe a cebola fatiada por cima.",
       "Asse por mais 30 minutos ou até a pele dourar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 613.6,
+        "proteinG": 35.3,
+        "carbohydratesG": 40.4,
+        "fatG": 32.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168746,
+        169230,
+        170000,
+        170026,
+        170931,
+        171009,
+        171328,
+        171447,
+        172234,
+        172237,
+        173410,
+        173468
+      ],
+      "omissions": [],
+      "choices": [
+        "manteiga"
+      ]
+    }
   },
   {
     "id": "143411",
@@ -1941,7 +2659,32 @@ export default [
       "Leve ao freezer e quando ganhar consistência coloque os palitos.",
       "Deixe congelar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 29.1,
+        "proteinG": 0.3,
+        "carbohydratesG": 7.1,
+        "fatG": 0.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169098,
+        171687,
+        171688,
+        173944
+      ],
+      "omissions": [
+        "açúcar a gosto ou adoçante",
+        "palitos"
+      ],
+      "choices": [
+        "maçã sem miolo e banana sem casca",
+        "suco de laranja natural e suco de acerola"
+      ]
+    }
   },
   {
     "id": "1438",
@@ -1974,7 +2717,28 @@ export default [
       "Feche a panela de pressão, sem adicionar água, e deixe cozinhar por 25 minutos.",
       "Se preferir, adicione batatas em rodelas e deixe cozinhar por mais 10 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 499.9,
+        "proteinG": 42.2,
+        "carbohydratesG": 23.5,
+        "fatG": 27.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170813,
+        171561
+      ],
+      "omissions": [],
+      "choices": [
+        "acém",
+        "caldo de carne em cubo"
+      ]
+    }
   },
   {
     "id": "146981",
@@ -2022,7 +2786,31 @@ export default [
       "Deposite a massa em uma forma 23 x 12 cm, cubra com um pano de louça e deixe em repouso por 20 minutos.",
       "Leve ao forno preaquecido, por 10 minutos, a 200°C por 45 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 1470.5,
+        "proteinG": 29.3,
+        "carbohydratesG": 302.6,
+        "fatG": 13.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169655,
+        169714,
+        169717,
+        171287,
+        173468,
+        173647,
+        175043
+      ],
+      "omissions": [],
+      "choices": [
+        "farinha de arroz e tapioca seca como referência para amido de mandioca"
+      ]
+    }
   },
   {
     "id": "147577",
@@ -2091,7 +2879,34 @@ export default [
       "Unte duas formas para pão com óleo e polvilhe com farinha de arroz. Coloque a massa nas duas formas e ponha no forno preaquecido a 180°C.",
       "Asse por 30 minutos ou até fazer o teste do palito e verificar que a massa não está mais grudando."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 707.2,
+        "proteinG": 19.6,
+        "carbohydratesG": 92.6,
+        "fatG": 28.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169655,
+        169698,
+        169714,
+        169717,
+        171265,
+        171287,
+        171411,
+        173468,
+        175042
+      ],
+      "omissions": [],
+      "choices": [
+        "tapioca seca como referência para amido de mandioca",
+        "amido de milho como referência para fécula de batata"
+      ]
+    }
   },
   {
     "id": "147724",
@@ -2176,7 +2991,38 @@ export default [
       "Leve ao forno médio por mais ou menos 40 a 45 minutos.",
       "Bom apetite!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 234.5,
+        "proteinG": 10.4,
+        "carbohydratesG": 21.6,
+        "fatG": 12.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168893,
+        170000,
+        170416,
+        170457,
+        171025,
+        171265,
+        171287,
+        172804,
+        173424,
+        173709,
+        173904
+      ],
+      "omissions": [
+        "sal a gosto",
+        "sal e pimenta a gosto"
+      ],
+      "choices": [
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "14955",
@@ -2210,7 +3056,25 @@ export default [
       "Quando começar a ferver, abaixe o fogo e deixe por 45 minutos.",
       "Espere sair a pressão, retire a costela e coloque numa travessa, por cima acrescente o molho que sobrou na panela."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 288.7,
+        "proteinG": 13.8,
+        "carbohydratesG": 10.5,
+        "fatG": 21.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        171561,
+        172169
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "1534",
@@ -2273,7 +3137,30 @@ export default [
       "Pessoalmente prefiro queijo prato e recomendo polvilhar bastante queijo parmesão ralado, antes de gratinar.",
       "Para acompanhar batatas fritas bem douradas e arroz branco. Fica uma delícia."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 624.4,
+        "proteinG": 62.0,
+        "carbohydratesG": 41.1,
+        "fatG": 23.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169655,
+        170459,
+        170845,
+        171287,
+        171767,
+        173468,
+        174928
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "15354",
@@ -2330,7 +3217,32 @@ export default [
       "Sirva com arroz branco.",
       "Fica uma delícia."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 566.8,
+        "proteinG": 37.1,
+        "carbohydratesG": 28.1,
+        "fatG": 33.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170026,
+        170054,
+        171009,
+        171447,
+        172242
+      ],
+      "omissions": [
+        "sal"
+      ],
+      "choices": [
+        "mistura com coentro e urucum como referência para o tempero informado"
+      ]
+    }
   },
   {
     "id": "15665",
@@ -2426,7 +3338,44 @@ export default [
       "Assim que o macarrão estiver cozido, desligue a panela e pode servir.",
       "Dica: Não deixe o macarrão muito mole."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 290.6,
+        "proteinG": 16.7,
+        "carbohydratesG": 50.6,
+        "fatG": 2.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168927,
+        169441,
+        169961,
+        170000,
+        170026,
+        170393,
+        170416,
+        170417,
+        170457,
+        170931,
+        171561,
+        172242
+      ],
+      "omissions": [
+        "Sal a gosto",
+        "Água até um pouco mais de a metade da panela de pressão"
+      ],
+      "choices": [
+        "músculo bovino",
+        "pastinaca como referência para mandioquinha",
+        "macarrão seco",
+        "mistura com coentro e urucum como referência para o tempero informado",
+        "pimenta-do-reino",
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "1598",
@@ -2476,7 +3425,32 @@ export default [
       "Leve ao forno, em temperatura alta, por mais ou menos 30 minutos, ou no microondas por 15 minutos.",
       "Bom apetite!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 228.1,
+        "proteinG": 18.1,
+        "carbohydratesG": 6.3,
+        "fatG": 14.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170416,
+        170845,
+        171165,
+        171796,
+        173864
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "sopa de cebola em pó como referência para creme de cebola",
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "166155",
@@ -2554,7 +3528,35 @@ export default [
       "Deixe esfriar por uns 5 minutos e depois jogue por cima do bolo ainda quente.",
       "Corte e sirva quente ou frio."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 343.3,
+        "proteinG": 2.8,
+        "carbohydratesG": 47.1,
+        "fatG": 16.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169593,
+        169655,
+        169714,
+        170393,
+        171287,
+        171411,
+        172347,
+        172804,
+        173468,
+        173647
+      ],
+      "omissions": [],
+      "choices": [
+        "farinha de arroz",
+        "água potável"
+      ]
+    }
   },
   {
     "id": "166355",
@@ -2598,7 +3600,28 @@ export default [
       "Fritar em frigideira antiaderente em fogo baixo.",
       "Dica: pode ser recheada com carne moída ou proteína de soja ao molho vermelho ou branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 72.2,
+        "proteinG": 3.7,
+        "carbohydratesG": 7.7,
+        "fatG": 3.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169697,
+        170845,
+        171265,
+        171287
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "168455",
@@ -2639,7 +3662,30 @@ export default [
       "Bata todos os ingredientes em um mixer até obter uma consistência cremosa.",
       "Despeje uma concha da massa numa frigideira levemente untada com margarina, tampe e deixe dourar. Recheie a gosto e dobre ao meio como um crepe."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 143.5,
+        "proteinG": 7.7,
+        "carbohydratesG": 9.3,
+        "fatG": 8.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169717,
+        171246,
+        171287,
+        173468,
+        173647
+      ],
+      "omissions": [],
+      "choices": [
+        "tapioca seca como referência para amido de mandioca",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "1703",
@@ -2689,7 +3735,29 @@ export default [
     "preparationSteps": [
       "Em um refratário, misture todos os ingredientes."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 270.7,
+        "proteinG": 8.4,
+        "carbohydratesG": 12.6,
+        "fatG": 21.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168165,
+        169214,
+        170394,
+        171009,
+        171478,
+        171688,
+        173864
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "171259",
@@ -2723,7 +3791,25 @@ export default [
       "Deixe no formato de coxinha e depois passe a farinha da linhaça.",
       "Coloque no forno a 180ºC por 30 minutos ou até dourar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 113.5,
+        "proteinG": 9.7,
+        "carbohydratesG": 12.8,
+        "fatG": 2.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168484,
+        169414,
+        171478
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "171469",
@@ -2790,7 +3876,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         169698,
         169714,
@@ -2876,7 +3962,36 @@ export default [
       "Coloque em uma travessa, coloque o queijo e as batatas palhas em cima.",
       "Deixe no forno até o queijo derreter!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 255.5,
+        "proteinG": 14.5,
+        "carbohydratesG": 12.7,
+        "fatG": 16.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169094,
+        169214,
+        169230,
+        169677,
+        170000,
+        170857,
+        171246,
+        171478,
+        171562
+      ],
+      "omissions": [
+        "queijo, pimenta e sal a gosto"
+      ],
+      "choices": [
+        "queijo Neufchâtel como referência para requeijão ou Catupiry",
+        "batata chips simples como referência para batata palha"
+      ]
+    }
   },
   {
     "id": "173267",
@@ -2939,7 +4054,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         168165,
         171287,
@@ -2990,7 +4105,30 @@ export default [
       "Espere um tempo até que ela fique um pouco douradinha embaixo, se preferir virar a crepioca, vire-a com a ajuda de uma colher ou garfo.",
       "Ou coloque uma tampa que cubra toda a frigideira e espere ela cozinhar até o ponto do seu gosto, mais queimadinho ou mais branquinho."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 167.1,
+        "proteinG": 7.5,
+        "carbohydratesG": 17.3,
+        "fatG": 7.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169079,
+        169717,
+        171287,
+        173468,
+        173647
+      ],
+      "omissions": [],
+      "choices": [
+        "tapioca seca como referência para amido de mandioca e água potável",
+        "cream cheese com baixo teor de gordura como referência para requeijão light"
+      ]
+    }
   },
   {
     "id": "176329",
@@ -3036,7 +4174,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         168872,
         171287,
@@ -3109,7 +4247,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         169655,
         169714,
@@ -3166,7 +4304,30 @@ export default [
       "Em uma frigideira, coloque um fio de azeite e a mistura.",
       "Vire, deixe fritar do outro lado e está pronto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 135.0,
+        "proteinG": 7.0,
+        "carbohydratesG": 3.8,
+        "fatG": 10.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        171287,
+        171413,
+        173904
+      ],
+      "omissions": [
+        "recheio de sua preferência",
+        "sal a gosto"
+      ],
+      "choices": [
+        "azeite de oliva"
+      ]
+    }
   },
   {
     "id": "183587",
@@ -3218,7 +4379,30 @@ export default [
       "Despeje a mistura em formas para cupcake e leve para assar em forno médio (200° C), preaquecido, por 15 minutos.",
       "Depois de assado, polvilhe canela sobre os bolinhos e está pronto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 108.8,
+        "proteinG": 3.4,
+        "carbohydratesG": 16.2,
+        "fatG": 5.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168872,
+        169655,
+        171287,
+        171411,
+        172804,
+        173944
+      ],
+      "omissions": [
+        "canela para polvilhar"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "183595",
@@ -3257,7 +4441,30 @@ export default [
       "Deixe por alguns segundos e vire para dourar do outro lado.",
       "Não é necessário untar com óleo, azeite ou manteiga."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 103.7,
+        "proteinG": 6.3,
+        "carbohydratesG": 8.3,
+        "fatG": 4.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169717,
+        171287,
+        173647
+      ],
+      "omissions": [
+        "Para crepioca doce, adicione adoçante a gosto",
+        "Para crepioca salgada, adicione uma pitada de sal a gosto"
+      ],
+      "choices": [
+        "tapioca seca como referência para amido de mandioca e água potável"
+      ]
+    }
   },
   {
     "id": "18440",
@@ -3290,7 +4497,25 @@ export default [
       "Mexa a panela de vez em quando.",
       "Depois é só servir e bom apetite."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 397.6,
+        "proteinG": 19.6,
+        "carbohydratesG": 3.0,
+        "fatG": 34.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        172169,
+        173468
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "185813",
@@ -3318,7 +4543,27 @@ export default [
       "Coloque no micro-ondas por 3 minutos em potência média ou até parar de estourar.",
       "Retire do micro-ondas com cuidado, acrescente sal e está pronta sua pipoca fit."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 173.4,
+        "proteinG": 4.5,
+        "carbohydratesG": 35.3,
+        "fatG": 2.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170288
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "milho amarelo seco como referência para milho de pipoca cru"
+      ]
+    }
   },
   {
     "id": "189421",
@@ -3366,7 +4611,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         169593,
         171287,
@@ -3432,7 +4677,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         171287,
         171320,
@@ -3503,7 +4748,32 @@ export default [
       "Em uma forma untada com azeite ou manteiga, coloque uma camada de massa, depois o recheio e por ultimo o restante da massa.",
       "Assar em forno alto por 30 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 197.8,
+        "proteinG": 21.4,
+        "carbohydratesG": 2.8,
+        "fatG": 10.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170457,
+        170845,
+        170857,
+        171246,
+        171287,
+        171478,
+        172804
+      ],
+      "omissions": [],
+      "choices": [
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "1971",
@@ -3574,7 +4844,35 @@ export default [
       "No momento de servir, junte o creme de leite, mexa bem e aqueça sem ferver.",
       "Sirva o strogonoff acompanhado de arroz branco e batata palha."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 236.1,
+        "proteinG": 22.1,
+        "carbohydratesG": 7.5,
+        "fatG": 10.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168556,
+        169254,
+        170000,
+        170857,
+        172234,
+        173410,
+        174815,
+        175179
+      ],
+      "omissions": [
+        "Sal",
+        "Pimenta-do-reino"
+      ],
+      "choices": [
+        "destilado de 40% como referência para conhaque ou cachaça"
+      ]
+    }
   },
   {
     "id": "1979",
@@ -3632,7 +4930,34 @@ export default [
       "Frite em óleo quente até dourar.",
       "Escorra em papel absorvente."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 24.2,
+        "proteinG": 2.4,
+        "carbohydratesG": 2.5,
+        "fatG": 0.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        170416,
+        170438,
+        171287,
+        171956
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta-do-reino a gosto",
+        "óleo para fritar"
+      ],
+      "choices": [
+        "bacalhau cozido como referência para bacalhau já dessalgado",
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "19969",
@@ -3705,7 +5030,35 @@ export default [
       "Dica: Caso queira o molho do strogonoff mais ralo, usar o soro do creme de leite na receita, ou acrescentar 1/4 de copo de leite. O sabor não vai mudar, somente a consistência.",
       "Servir com arroz branco e bata, pode ser palha, palito ou chips."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 198.2,
+        "proteinG": 19.0,
+        "carbohydratesG": 5.9,
+        "fatG": 11.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170054,
+        170857,
+        171328,
+        172234,
+        172347,
+        175179
+      ],
+      "omissions": [
+        "Sal a gosto",
+        "Pimenta-do-reino a gosto"
+      ],
+      "choices": [
+        "camarão cru"
+      ]
+    }
   },
   {
     "id": "20768",
@@ -3776,7 +5129,35 @@ export default [
       "Em um refratário untado com azeite, coloque uma camada do purê de mandioca, a carne seca e termine com o restante do purê.",
       "Polvilhe com queijo parmesão ralado e leve ao forno pra gratinar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 650.9,
+        "proteinG": 22.0,
+        "carbohydratesG": 69.9,
+        "fatG": 31.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        169985,
+        170000,
+        170200,
+        170457,
+        170848,
+        170857,
+        172347
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta a gosto"
+      ],
+      "choices": [
+        "carne bovina curada cozida como referência para carne-seca dessalgada e cozida"
+      ]
+    }
   },
   {
     "id": "2085",
@@ -3858,7 +5239,36 @@ export default [
       "Misture bem, acerte o sal e tampe a panela por mais 1 minuto.",
       "Está pronto para servir!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 612.9,
+        "proteinG": 37.0,
+        "carbohydratesG": 70.5,
+        "fatG": 20.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168719,
+        168927,
+        169251,
+        169698,
+        169986,
+        169991,
+        170000,
+        170379,
+        170393,
+        171411,
+        173647,
+        174277
+      ],
+      "omissions": [],
+      "choices": [
+        "amido de milho e água potável"
+      ]
+    }
   },
   {
     "id": "20882",
@@ -3924,7 +5334,35 @@ export default [
       "Leve para assar em forno pré-aquecido virando dos dois lados por 40 minutos, ou até a bisteca estiverem douradas.",
       "Retire e sirva."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 348.3,
+        "proteinG": 28.2,
+        "carbohydratesG": 2.0,
+        "fatG": 23.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168238,
+        169098,
+        169230,
+        171413,
+        172234,
+        172242,
+        174837
+      ],
+      "omissions": [
+        "Sal a gosto"
+      ],
+      "choices": [
+        "mistura com coentro e urucum como referência para o tempero informado",
+        "mistura com coentro e urucum como referência para o tempero informado",
+        "suco de laranja natural"
+      ]
+    }
   },
   {
     "id": "21372",
@@ -3987,7 +5425,35 @@ export default [
       "Passe os mesmos na maisena, depois nos ovos batidos e por último na farinha de rosca.",
       "Frite em bastante óleo de boa qualidade, ficam sequinhos e crocantes."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 238.8,
+        "proteinG": 31.7,
+        "carbohydratesG": 13.8,
+        "fatG": 5.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        167749,
+        168156,
+        169230,
+        169698,
+        171077,
+        171287,
+        171562,
+        174928
+      ],
+      "omissions": [
+        "sal a gosto",
+        "Pimenta a gosto"
+      ],
+      "choices": [
+        "suco de limão e raspa de limão"
+      ]
+    }
   },
   {
     "id": "24645",
@@ -4092,7 +5558,41 @@ export default [
       "Leve ao forno previamente aquecido (bem quente) e deixe gratinar.",
       "Sirva com arroz branco e uma salada de folhas."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 917.8,
+        "proteinG": 87.9,
+        "carbohydratesG": 55.2,
+        "fatG": 38.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169094,
+        169230,
+        170000,
+        170108,
+        170173,
+        170427,
+        170438,
+        170457,
+        170857,
+        171246,
+        171265,
+        173410,
+        174190
+      ],
+      "omissions": [
+        "Orégano a gosto",
+        "Sal a gosto"
+      ],
+      "choices": [
+        "bacalhau salgado ajustado para o grau de secagem de referência",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "256",
@@ -4165,7 +5665,36 @@ export default [
       "Deixe cozinhar por alguns minutos. Depois, adicione o camarão já temperado. Mexa bem e deixe cozinhar por 10 minutos com a tampa da panela fechada.",
       "Quando o camarão já estiver cozido, coloque pimenta e ervas finas a gosto. Por último, adicione o requeijão e mexa até o queijo desmanchar. O prato está pronto. Para finalizar, coloque o camarão numa travessa e salpique queijo ralado para dar um gostinho especial à receita."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 467.7,
+        "proteinG": 56.9,
+        "carbohydratesG": 7.0,
+        "fatG": 24.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        170000,
+        170054,
+        170457,
+        171246,
+        173410,
+        175179
+      ],
+      "omissions": [
+        "Folhas de alfavaca",
+        "Sal a gosto",
+        "Pimenta branca a gosto",
+        "Ervas finas a gosto"
+      ],
+      "choices": [
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "27",
@@ -4234,7 +5763,32 @@ export default [
       "Cubra com papel alumínio e leve ao forno por cerca de 3 horas, regando o peru a cada 20 minutos com o molho que cair na assadeira.",
       "Quando o papel já estiver escurecido, retire-o e deixe o peru no forno até dourar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 1029.4,
+        "proteinG": 93.5,
+        "carbohydratesG": 12.5,
+        "fatG": 55.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        171479,
+        172234,
+        172884,
+        173410,
+        174527,
+        174837
+      ],
+      "omissions": [
+        "sal a gosto",
+        "manteiga derretida para injetar"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "27151",
@@ -4308,7 +5862,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         168833,
         168893,
@@ -4393,7 +5947,34 @@ export default [
       "Baixe o fogo e coloque o creme de leite, mexa bem e sirva a seguir.",
       "Para acompanhar a batata palha é o ideal."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 494.1,
+        "proteinG": 60.5,
+        "carbohydratesG": 12.3,
+        "fatG": 21.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168556,
+        169254,
+        169698,
+        170000,
+        170857,
+        171077,
+        171265,
+        171411,
+        171562,
+        172234
+      ],
+      "omissions": [],
+      "choices": [
+        "creme de leite de mesa"
+      ]
+    }
   },
   {
     "id": "27483",
@@ -4475,7 +6056,35 @@ export default [
       "Leve ao forno quente só para derreter a mussarela.",
       "Sirva com arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 446.6,
+        "proteinG": 28.9,
+        "carbohydratesG": 19.6,
+        "fatG": 27.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170026,
+        170845,
+        170848,
+        171265,
+        171411,
+        171796,
+        173410
+      ],
+      "omissions": [
+        "Sal a gosto",
+        "Pimenta a gosto",
+        "Salsinha a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "27688",
@@ -4513,7 +6122,29 @@ export default [
       "Em cima do requeijão, adicione o molho de tomate e salpique o queijo ralado.",
       "Leve ao forno em temperatura média."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 269.4,
+        "proteinG": 31.0,
+        "carbohydratesG": 5.8,
+        "fatG": 14.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170054,
+        170848,
+        171246,
+        175176
+      ],
+      "omissions": [],
+      "choices": [
+        "tilápia crua",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "2831",
@@ -4584,7 +6215,34 @@ export default [
       "Junte o azeite de dendê e adicione sal.",
       "Retire do fogo e sirva."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 377.9,
+        "proteinG": 35.3,
+        "carbohydratesG": 12.2,
+        "fatG": 21.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169997,
+        170000,
+        170108,
+        170173,
+        170427,
+        170457,
+        171015,
+        171562,
+        173697
+      ],
+      "omissions": [],
+      "choices": [
+        "cação cru"
+      ]
+    }
   },
   {
     "id": "29247",
@@ -4625,7 +6283,29 @@ export default [
       "Sirva a seguir.",
       "Pode ser acompanhado com arroz branco e salada verde."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 219.1,
+        "proteinG": 25.2,
+        "carbohydratesG": 3.6,
+        "fatG": 11.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170857,
+        171077,
+        171165,
+        171246
+      ],
+      "omissions": [],
+      "choices": [
+        "sopa de cebola em pó como referência para creme de cebola",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "297284",
@@ -4680,7 +6360,7 @@ export default [
       "estimated": true,
       "source": "USDA FoodData Central",
       "sourceUrl": "https://fdc.nal.usda.gov/",
-      "retrievedAt": "2026-11-26",
+      "retrievedAt": "2026-12-10",
       "foodIds": [
         171287,
         172804,
@@ -4795,7 +6475,45 @@ export default [
       "Finalmente tempere o feijão.",
       "Couve, arroz branco, laranja, bistecas, farofa, quibebe de abóbora, baião de dois, bacon, torresmo, lingüicinha e caldinho temperado - copinhos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 268.4,
+        "proteinG": 16.8,
+        "carbohydratesG": 34.5,
+        "fatG": 7.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        167818,
+        167853,
+        167857,
+        167859,
+        168291,
+        169097,
+        169230,
+        170000,
+        170005,
+        170604,
+        170917,
+        173734,
+        174584,
+        174815
+      ],
+      "omissions": [
+        "Pimenta do reino a gosto",
+        "Sal se precisar"
+      ],
+      "choices": [
+        "carne bovina curada como referência para carne-seca",
+        "linguiça suína defumada como referência para paio ou linguiça portuguesa",
+        "linguiça suína defumada como referência para paio ou linguiça portuguesa",
+        "laranja in natura",
+        "destilado de 40% como referência para conhaque ou cachaça"
+      ]
+    }
   },
   {
     "id": "30",
@@ -4917,7 +6635,46 @@ export default [
       "Bata no liquidificador o leite, o trigo e a manteiga derretida. Leve ao fogo e mexa bastante até engrossar a mistura. Finalmente, junte o creme de leite, a noz-moscada, a pimenta-do-reino, o sal e o ovo batido.",
       "Unte um pirex grande com azeite depois de ter esfregado por dentro dele um dente de alho. Deixa um gosto bom. Arrume em camadas alternadas o bacalhau, a batata e a cenoura. Cubra tudo com molho e leve ao forno para gratinar. Ao sair do forno, enfeite com azeitonas e salsa. Sirva com arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 652.3,
+        "proteinG": 71.3,
+        "carbohydratesG": 37.7,
+        "fatG": 23.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169094,
+        169230,
+        170000,
+        170026,
+        170173,
+        170393,
+        170427,
+        170457,
+        170459,
+        170857,
+        171265,
+        171287,
+        171413,
+        173410,
+        174190
+      ],
+      "omissions": [
+        "sal a gosto",
+        "coentro a gosto",
+        "noz-moscada",
+        "pimenta-do-reino",
+        "sal"
+      ],
+      "choices": [
+        "bacalhau salgado ajustado para o grau de secagem de referência"
+      ]
+    }
   },
   {
     "id": "301",
@@ -5007,7 +6764,39 @@ export default [
       "Sirva com arroz branco, salada verde e o vinho da sua preferência.",
       "Se sobrar, sirva frio no dia seguinte. É uma delícia também."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 674.5,
+        "proteinG": 101.7,
+        "carbohydratesG": 33.5,
+        "fatG": 12.9
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169094,
+        169230,
+        170000,
+        170026,
+        170108,
+        170416,
+        170427,
+        170457,
+        170931,
+        171413,
+        173424,
+        174190
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "bacalhau salgado ajustado para o grau de secagem de referência",
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "31",
@@ -5052,7 +6841,30 @@ export default [
     "preparationSteps": [
       "Limpe os camarões, retirando as cascas e as tripas, e lavando-os a seguir. Tempere com sal, pimenta, suco de limão e cheiros-verdes. Leve ao fogo uma panela com um pouco de óleo. Quando o o óleo estiver quente, coloque os camarões e deixe dourar bem, junte os tomates formando um molho bem consistente. Acrescente o leite de coco, e deixe no fogo com panela bem tapada, por mais 10 minutos. Por fim, junte o azeite de dendê. Pimenta a gosto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 414.7,
+        "proteinG": 35.9,
+        "carbohydratesG": 12.0,
+        "fatG": 26.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        170173,
+        170457,
+        171015,
+        171411,
+        175179
+      ],
+      "omissions": [],
+      "choices": [
+        "azeite de dendê"
+      ]
+    }
   },
   {
     "id": "31016",
@@ -5125,7 +6937,33 @@ export default [
       "Leve ao forno novamente só para gratinar.",
       "Sirva em seguida acompanhado de arroz branco e batata palha."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 348.4,
+        "proteinG": 29.3,
+        "carbohydratesG": 22.3,
+        "fatG": 15.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170054,
+        170845,
+        171009,
+        171077,
+        171411,
+        174928
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta-do-reino a gosto",
+        "orégano a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "3163",
@@ -5208,7 +7046,35 @@ export default [
       "Balance de vez em quando a panela com o auxílio de um pedaço de pano grosso, para que as postas de peixe não agarrem no fundo.",
       "Vai bem com arroz branco, um belo pirão e um belo molho."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 246.5,
+        "proteinG": 27.5,
+        "carbohydratesG": 6.4,
+        "fatG": 12.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        169997,
+        170000,
+        170005,
+        170106,
+        170457,
+        171411,
+        171413,
+        172242,
+        175142
+      ],
+      "omissions": [],
+      "choices": [
+        "robalo cru",
+        "mistura com coentro e urucum como referência para o tempero informado"
+      ]
+    }
   },
   {
     "id": "32494",
@@ -5279,7 +7145,33 @@ export default [
       "Despeje sobre a massa com cuidado.",
       "Leve ao forno a 180º pré - aquecido por mais ou menos 40 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 194.9,
+        "proteinG": 8.0,
+        "carbohydratesG": 12.1,
+        "fatG": 12.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169214,
+        170000,
+        170459,
+        171265,
+        171287,
+        171411,
+        171478,
+        172804
+      ],
+      "omissions": [
+        "Sal e tempero a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "3279",
@@ -5380,7 +7272,40 @@ export default [
       "Tampe a panela e deixe cozinhar por mais 1 minuto.",
       "Desligue e sirva."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 701.1,
+        "proteinG": 39.2,
+        "carbohydratesG": 71.2,
+        "fatG": 31.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169094,
+        169230,
+        169291,
+        169738,
+        170000,
+        170393,
+        170457,
+        171328,
+        171562,
+        172242,
+        172372,
+        172385,
+        173647
+      ],
+      "omissions": [
+        "pimenta-do-reino a gosto",
+        "louro em pó a gosto"
+      ],
+      "choices": [
+        "mistura com coentro e urucum como referência para o tempero informado"
+      ]
+    }
   },
   {
     "id": "3407",
@@ -5447,7 +7372,34 @@ export default [
       "Pode ser servido quente com arroz e salada.",
       "Pode ser servido frio com torradas e pão."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 356.0,
+        "proteinG": 24.1,
+        "carbohydratesG": 8.9,
+        "fatG": 25.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169230,
+        170000,
+        170427,
+        170457,
+        171413,
+        175116
+      ],
+      "omissions": [
+        "Salsa picadinha",
+        "Sal"
+      ],
+      "choices": [
+        "arenque fresco como referência para sardinha fresca"
+      ]
+    }
   },
   {
     "id": "39314",
@@ -5522,7 +7474,36 @@ export default [
       "Coloque em uma assadeira untada e enfarinhada, pincele com gema e deixe crescer até dobrar de volume em média 1 hora.",
       "Leve para assar em forno alto nos primeiros 15 minutos, abaixe o fogo e deixe até corar e assar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 648.5,
+        "proteinG": 28.7,
+        "carbohydratesG": 67.1,
+        "fatG": 28.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169655,
+        170457,
+        171246,
+        171265,
+        171287,
+        171411,
+        171796,
+        172184,
+        173468,
+        175042
+      ],
+      "omissions": [],
+      "choices": [
+        "carne moída com 15% de gordura",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry"
+      ]
+    }
   },
   {
     "id": "41721",
@@ -5569,7 +7550,33 @@ export default [
       "No liquidificador bata o creme de leite, o milho, o requeijão e coloque por cima do peito de frango.",
       "Salpique a mussarela por cima e leve ao forno pra gratinar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 266.4,
+        "proteinG": 20.0,
+        "carbohydratesG": 7.8,
+        "fatG": 17.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169214,
+        170054,
+        170845,
+        170857,
+        171246,
+        171478,
+        171562
+      ],
+      "omissions": [],
+      "choices": [
+        "peito de frango cozido e caldo de galinha desidratado",
+        "queijo Neufchâtel como referência para requeijão ou Catupiry",
+        "muçarela"
+      ]
+    }
   },
   {
     "id": "41954",
@@ -5632,7 +7639,32 @@ export default [
       "Esperar dourar.",
       "Por último acrescentar o creme de leite, mas não deixar ferver."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 268.7,
+        "proteinG": 24.8,
+        "carbohydratesG": 4.5,
+        "fatG": 16.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168556,
+        170000,
+        170857,
+        171077,
+        172234,
+        173410,
+        174277
+      ],
+      "omissions": [
+        "orégano a gosto",
+        "sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "43297",
@@ -5692,7 +7724,31 @@ export default [
       "Na última virada, cubra as postas com os ingredientes do molho.",
       "Deixe alourar um pouco mais para aderir bem e está pronto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 567.9,
+        "proteinG": 35.0,
+        "carbohydratesG": 4.2,
+        "fatG": 45.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169230,
+        169997,
+        171413,
+        173468,
+        175167
+      ],
+      "omissions": [
+        "Sal",
+        "Coentro picado a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "437",
@@ -5721,7 +7777,24 @@ export default [
       "Atenção: na hora de preparar vai cheirar queimado, isso é normal.",
       "a costela tem que ser meia magra, fica parecendo churrasco e se for gorda junta muita água fica parecendo cozida."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 290.2,
+        "proteinG": 23.3,
+        "carbohydratesG": 0.9,
+        "fatG": 21.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        171561,
+        172145
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "454",
@@ -5751,7 +7824,28 @@ export default [
     "preparationSteps": [
       "Passe as postas do peixe no creme de cebola, coloque-as em um refratário. cubra com o leite de coco e asse em forno médio por 25 minutos. Depois é só se deliciar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 372.9,
+        "proteinG": 43.7,
+        "carbohydratesG": 9.5,
+        "fatG": 17.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170173,
+        171165,
+        173697
+      ],
+      "omissions": [],
+      "choices": [
+        "cação cru",
+        "sopa de cebola em pó como referência para creme de cebola"
+      ]
+    }
   },
   {
     "id": "47884",
@@ -5888,7 +7982,47 @@ export default [
       "Levar a carne ao congelador por uns 10 minutos acelera o processo de resfriamento.",
       "Nunca use o recheio quente na massa da esfiha, ele deve estar sempre frio e sem líquido."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 164.7,
+        "proteinG": 6.2,
+        "carbohydratesG": 19.6,
+        "fatG": 6.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169094,
+        169230,
+        169412,
+        169655,
+        170000,
+        170457,
+        171265,
+        171287,
+        171326,
+        171411,
+        171796,
+        172184,
+        173468,
+        173647,
+        175043
+      ],
+      "omissions": [
+        "Salsinha e cebolinha a gosto (opcional)",
+        "Gotas de molho de pimenta (opcional)"
+      ],
+      "choices": [
+        "farinha de trigo branca",
+        "óleo de soja",
+        "alho",
+        "noz-moscada",
+        "gergelim"
+      ]
+    }
   },
   {
     "id": "4907",
@@ -5971,7 +8105,36 @@ export default [
       "Distribua as fatias de queijo de maneira uniforme e coloque no forno pré-aquecido até derreter o queijo.",
       "Este prato é acompanhado apenas de arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 154.5,
+        "proteinG": 15.9,
+        "carbohydratesG": 3.1,
+        "fatG": 8.8
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        169698,
+        170845,
+        170848,
+        171265,
+        171411,
+        171562,
+        172347,
+        175176
+      ],
+      "omissions": [
+        "Sal",
+        "Pimenta do reino"
+      ],
+      "choices": [
+        "caldo de galinha desidratado"
+      ]
+    }
   },
   {
     "id": "4947",
@@ -6049,7 +8212,34 @@ export default [
       "Por último, junte o cheiro-verde.",
       "Sirva com arroz e feijão fresquinhos e angu (ou polenta sem molho)."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 431.3,
+        "proteinG": 31.6,
+        "carbohydratesG": 15.6,
+        "fatG": 27.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        169260,
+        170000,
+        171411,
+        171447,
+        172242
+      ],
+      "omissions": [
+        "pimenta a gosto",
+        "sal a gosto",
+        "cheiro verde a gosto"
+      ],
+      "choices": [
+        "mistura com coentro e urucum como referência para o tempero informado"
+      ]
+    }
   },
   {
     "id": "547",
@@ -6097,7 +8287,29 @@ export default [
       "Leve ao forno quente (200º) por 15 minutos. Retire, coloque a mussarela, leve ao forno novamente para gratinar.",
       "Sirva com arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 316.8,
+        "proteinG": 33.5,
+        "carbohydratesG": 28.9,
+        "fatG": 7.9
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168556,
+        170054,
+        170438,
+        170845,
+        175176
+      ],
+      "omissions": [
+        "Sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "55",
@@ -6152,7 +8364,33 @@ export default [
       "Em uma frigideira, frite os bifes em óleo quente até que fiquem dourados.",
       "Ao retirar da frigideira, coloque os bifes em papel toalha para que a gordura em excesso seja absorvida."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 230.2,
+        "proteinG": 24.9,
+        "carbohydratesG": 16.0,
+        "fatG": 6.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        169230,
+        171287,
+        171816,
+        174928
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta-do-reino a gosto"
+      ],
+      "choices": [
+        "corte bovino magro de coxão",
+        "alho"
+      ]
+    }
   },
   {
     "id": "5552",
@@ -6202,7 +8440,29 @@ export default [
       "Depois coloque a lata de creme de leite e mexa até espalhar, com a mesma lata encha de água e coloque junto, mexa mais uma vez até misturar e deixe levantar fervura.",
       "Pronto, o estrogonofe está pronto para ser servido."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 282.5,
+        "proteinG": 33.2,
+        "carbohydratesG": 1.3,
+        "fatG": 15.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170857,
+        171077,
+        171411,
+        171562
+      ],
+      "omissions": [
+        "orégano",
+        "sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "57",
@@ -6260,7 +8520,31 @@ export default [
       "Misturar os demais ingredientes, se preferir passe por um moedor ou processador antes de assar.",
       "Estender em uma travessa e passar por cima azeite de oliva."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 701.5,
+        "proteinG": 41.8,
+        "carbohydratesG": 67.4,
+        "fatG": 30.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170457,
+        170688,
+        171413,
+        171796
+      ],
+      "omissions": [
+        "hortelã picadinho a gosto",
+        "sal",
+        "pimenta - do - reino"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "57798",
@@ -6324,7 +8608,35 @@ export default [
       "Acrescente o caldo de galinha e um pouco de água para dissolvê-lo, após polvilhe com o trigo misturando tudo bem.",
       "Acrescente o leite e mexa até engrossar, se achar necessário coloque mais leite de acordo com sua preferência para a consistência do molho."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 386.2,
+        "proteinG": 58.9,
+        "carbohydratesG": 6.6,
+        "fatG": 12.2
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168894,
+        170000,
+        170427,
+        171077,
+        171265,
+        171326,
+        171413,
+        171562
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "peito de frango cru sem osso e pele",
+        "azeite de oliva"
+      ]
+    }
   },
   {
     "id": "58",
@@ -6403,7 +8715,35 @@ export default [
       "Junte os outros ingredientes (menos o tomate) e deixe tampado na geladeira por pelo menos 8 horas.",
       "Acrescente os tomates na hora de servir."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 142.1,
+        "proteinG": 3.3,
+        "carbohydratesG": 18.7,
+        "fatG": 7.3
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        168409,
+        170000,
+        170416,
+        170457,
+        170688,
+        171326,
+        171413
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta-do-reino a gosto",
+        "hortelã picada",
+        "salsa picada"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "60592",
@@ -6475,7 +8815,35 @@ export default [
       "Adicione o sal e pimenta, mexendo sempre para não grudar no fundo da panela.",
       "Quando estiver quase pronto misture o leite de coco e retire do fogo."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 260.8,
+        "proteinG": 10.9,
+        "carbohydratesG": 19.8,
+        "fatG": 15.9
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170106,
+        170173,
+        170416,
+        170457,
+        171015,
+        172675,
+        175179
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta (malagueta ou murupi) a gosto"
+      ],
+      "choices": [
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "61494",
@@ -6553,7 +8921,34 @@ export default [
       "Em seguida coloque esse purê em cima dos filés, coloque a mussarela.",
       "Leve ao forno por mais 5 minutos e sirva."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 515.8,
+        "proteinG": 48.4,
+        "carbohydratesG": 29.7,
+        "fatG": 23.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169094,
+        170000,
+        170438,
+        170457,
+        170845,
+        170857,
+        171413,
+        173410,
+        175176
+      ],
+      "omissions": [
+        "Sal"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "61518",
@@ -6630,7 +9025,36 @@ export default [
       "Coloque para gratinar no forno durante 30 minutos, até virar uma casquinha bem crocante.",
       "Sirva com uma bela salada de alface, nada mais."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 779.6,
+        "proteinG": 71.5,
+        "carbohydratesG": 32.0,
+        "fatG": 39.9
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169094,
+        169230,
+        169246,
+        170000,
+        170026,
+        170848,
+        170859,
+        171287,
+        171413,
+        174190
+      ],
+      "omissions": [
+        "Coentro (opcional)"
+      ],
+      "choices": [
+        "bacalhau salgado ajustado para o grau de secagem de referência"
+      ]
+    }
   },
   {
     "id": "6303",
@@ -6679,7 +9103,31 @@ export default [
       "Colocar em uma assadeira, adicionar a cebola inteira e os galhos de alecrim e manjericão no interior do frango Seara com um cubinho de margarina.",
       "Levar para assar em forno médio até começar a dourar mais ou menos 40 minutos, aumentar o forno para o máximo para dourar e ficar crocante."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 316.6,
+        "proteinG": 31.1,
+        "carbohydratesG": 3.0,
+        "fatG": 19.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        170000,
+        171450,
+        173410
+      ],
+      "omissions": [
+        "sal",
+        "alecrim e manjericão ou ervas finas desidratadas"
+      ],
+      "choices": [
+        "manteiga"
+      ]
+    }
   },
   {
     "id": "64879",
@@ -6741,7 +9189,31 @@ export default [
       "Na mesma panela da almôndega, elimine o excesso de azeite e coloque o molho de tomate, colocando as almôndegas para cozinhar por alguns minutos.",
       "Em cerca de 15 minutos as almôndegas estarão totalmente cozidas e o prato estará pronto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 524.8,
+        "proteinG": 31.2,
+        "carbohydratesG": 33.7,
+        "fatG": 29.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170054,
+        171287,
+        171413,
+        171796,
+        174928
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta-do-reino a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "66547",
@@ -6819,7 +9291,37 @@ export default [
       "Na terceira vez, sove bem a massa e já coloque em 2 formas previamente untadas com manteiga sem sal e farinha de trigo.",
       "Aqueça o forno por 10 minutos previamente e asse em fogo médio por mais ou menos 40 minutos, mas acompanhe pois varia muito de forno para forno."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 2078.0,
+        "proteinG": 65.5,
+        "carbohydratesG": 365.0,
+        "fatG": 45.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168893,
+        168894,
+        169414,
+        169655,
+        171287,
+        171413,
+        173468,
+        173647,
+        173904,
+        175042
+      ],
+      "omissions": [
+        "Manteiga para untar"
+      ],
+      "choices": [
+        "semente de linhaça",
+        "água potável"
+      ]
+    }
   },
   {
     "id": "66573",
@@ -6892,7 +9394,34 @@ export default [
       "Quando a panela atingir a pressão, abaixe o fogo e deixe cozinhar por 1 hora.",
       "Está pronto para servir!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 365.2,
+        "proteinG": 33.4,
+        "carbohydratesG": 3.1,
+        "fatG": 24.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170813,
+        170917,
+        171411,
+        172237,
+        174277
+      ],
+      "omissions": [
+        "cominho a gosto",
+        "pimenta branca a gosto",
+        "sal a gosto",
+        "noz-moscada a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "71309",
@@ -6953,7 +9482,30 @@ export default [
       "Coloque a carne desfiada e o molho de tomate misture tudo e adicione a água do cozimento reservada.",
       "Verifique se está bom de sal e deixe ferver bem até apurar o molho."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 314.1,
+        "proteinG": 26.0,
+        "carbohydratesG": 8.0,
+        "fatG": 20.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170054,
+        170108,
+        170427,
+        170813,
+        171413,
+        171561
+      ],
+      "omissions": [],
+      "choices": []
+    }
   },
   {
     "id": "72",
@@ -7008,7 +9560,31 @@ export default [
     "preparationSteps": [
       "Desfie o frango assado. Junte as passas, o salsão picado e a maçã regada com suco de limão para não escurecer. Junte o iogurte à maionese e tempere com manjericão. Misture tudo e ponha um ramo de salsinha para enfeitar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 577.7,
+        "proteinG": 22.6,
+        "carbohydratesG": 15.2,
+        "fatG": 47.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        168165,
+        169988,
+        171009,
+        171054,
+        171284,
+        171688,
+        172232
+      ],
+      "omissions": [],
+      "choices": [],
+      "referencePortionGrams": 200
+    }
   },
   {
     "id": "80799",
@@ -7110,7 +9686,38 @@ export default [
       "Assim que o molho começar a borbulhar, junte as almôndegas (coloque também o caldinho que elas devem ter soltado no recipiente em que ficaram reservadas), tampe a panela e deixe em fogo baixo/médio por mais 5 minutos.",
       "Coloque em um prato, decore com salsinha desidratada e bom apetite!"
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 402.3,
+        "proteinG": 30.5,
+        "carbohydratesG": 11.0,
+        "fatG": 25.9
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        169655,
+        170000,
+        170054,
+        171287,
+        171411,
+        171562,
+        173647,
+        174030,
+        174928
+      ],
+      "omissions": [
+        "sal a gosto",
+        "pimenta a gosto",
+        "sal",
+        "pimenta",
+        "salsinha a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "838",
@@ -7215,7 +9822,41 @@ export default [
       "Espalhe azeitonas.",
       "Asse em forno médio por 25 minutos."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 389.0,
+        "proteinG": 25.3,
+        "carbohydratesG": 32.6,
+        "fatG": 17.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169094,
+        169698,
+        170000,
+        170026,
+        170427,
+        170457,
+        170459,
+        170848,
+        171265,
+        171411,
+        172183,
+        172184,
+        172347,
+        172804,
+        174190
+      ],
+      "omissions": [
+        "sal a gosto"
+      ],
+      "choices": [
+        "bacalhau salgado ajustado para o grau de secagem de referência"
+      ]
+    }
   },
   {
     "id": "8576",
@@ -7265,7 +9906,30 @@ export default [
       "Leve ao forno (180º graus), coberto com papel alumínio por cerca de 2 horas.",
       "Retire o papel alumínio e aumente a temperatura do forno até corar."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 235.6,
+        "proteinG": 30.4,
+        "carbohydratesG": 1.6,
+        "fatG": 10.5
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168746,
+        169230,
+        170000,
+        171411,
+        171479,
+        172231
+      ],
+      "omissions": [],
+      "choices": [
+        "cúrcuma como referência para açafrão-da-terra"
+      ]
+    }
   },
   {
     "id": "8743",
@@ -7330,7 +9994,31 @@ export default [
       "Retire-os e deixe dourá-los.",
       "Bom apetite."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 459.5,
+        "proteinG": 46.7,
+        "carbohydratesG": 6.8,
+        "fatG": 26.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169098,
+        169230,
+        170000,
+        171450,
+        171610,
+        173410
+      ],
+      "omissions": [
+        "sal",
+        "pimenta-do-reino a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "87779",
@@ -7393,7 +10081,31 @@ export default [
       "Leve ao forno médio para assar por cerca de 30 minutos.",
       "Sirva com legumes e salada verde."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 632.1,
+        "proteinG": 53.6,
+        "carbohydratesG": 6.8,
+        "fatG": 42.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169094,
+        170000,
+        171413,
+        174277,
+        175167
+      ],
+      "omissions": [
+        "Orégano",
+        "Sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "8836",
@@ -7482,7 +10194,39 @@ export default [
       "Deixe cozinhar por 30 minutos contando o inicio da fervura, assim que a carne estiver cozida retire do fogo.",
       "Misture a salsinha e sirva em seguida com arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 364.9,
+        "proteinG": 24.5,
+        "carbohydratesG": 8.5,
+        "fatG": 26.1
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170393,
+        170416,
+        170427,
+        170457,
+        170459,
+        171411,
+        171816,
+        172242,
+        173647
+      ],
+      "omissions": [
+        "Sal a gosto",
+        "Pimenta-do-reino a gosto",
+        "Orégano a gosto"
+      ],
+      "choices": [
+        "mistura com coentro e urucum como referência para o tempero informado"
+      ]
+    }
   },
   {
     "id": "88371",
@@ -7540,7 +10284,33 @@ export default [
       "Acrescente a cebola, o tomate, o pimentão, orégano a gosto, regue com o molho de tomate (1/2 lata).",
       "Cubra com o restante das batatas. Cubra com papel alumínio e leve ao forno alto até que as batatas fiquem macias."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 273.2,
+        "proteinG": 32.3,
+        "carbohydratesG": 30.4,
+        "fatG": 2.4
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        170000,
+        170026,
+        170054,
+        170427,
+        170457,
+        173713
+      ],
+      "omissions": [
+        "Orégano",
+        "Azeite para untar"
+      ],
+      "choices": [
+        "peixe branco cru do gênero Merlangius como referência para merluza"
+      ]
+    }
   },
   {
     "id": "8847",
@@ -7585,7 +10355,29 @@ export default [
     "preparationSteps": [
       "Junte 300 g de carne moída, 1/2 cebola ralada, 1 dente de alho amassado, 1/2 xícara de chá de aveia em flocos, tomate e tempere com sal e pimenta do reino a gosto. Misture bem. Modele as almôndegas tomando como porções 1/2 colher sopa. Coloque-as em uma assadeira untada, regue com azeite e deixe até dourar. Retire as almôndegas e enfeite com folhas de alface. Você também pode cozinhá-las, coloque 1 lata de molho de tomate pronto em uma panela com 1/2 xícara de água. Cozinhe por aproximadamente 20 minutos com panela tampada e mexendo sempre, com cuidado para não desmanchar as bolinhas. Bom apetite."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 211.8,
+        "proteinG": 15.7,
+        "carbohydratesG": 9.6,
+        "fatG": 12.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        170457,
+        171796,
+        173904
+      ],
+      "omissions": [
+        "Sal e orégano a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "89261",
@@ -7666,7 +10458,35 @@ export default [
       "Quando o frango estiver bom, ele bóia.",
       "Escorrer e servir. Fica uma delícia."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 505.8,
+        "proteinG": 35.9,
+        "carbohydratesG": 21.5,
+        "fatG": 29.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        168894,
+        169230,
+        171265,
+        171287,
+        171413,
+        171447,
+        173647
+      ],
+      "omissions": [
+        "Sal a gosto",
+        "Pimenta a gosto"
+      ],
+      "choices": [
+        "frango cru sem osso com pele"
+      ]
+    }
   },
   {
     "id": "9125",
@@ -7763,7 +10583,40 @@ export default [
       "Sirva com arroz e purê de batatas.",
       "Bom apetite."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 433.7,
+        "proteinG": 49.0,
+        "carbohydratesG": 17.5,
+        "fatG": 17.6
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168556,
+        169230,
+        170000,
+        170054,
+        170416,
+        170845,
+        171287,
+        171411,
+        171816,
+        172234,
+        174928
+      ],
+      "omissions": [
+        "sal",
+        "óleo",
+        "sal a gosto",
+        "orégano"
+      ],
+      "choices": [
+        "salsinha como referência para cheiro-verde"
+      ]
+    }
   },
   {
     "id": "9400",
@@ -7833,7 +10686,33 @@ export default [
       "Por último, acrescente o leite de coco.",
       "Sirva com arroz branco."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 595.1,
+        "proteinG": 55.9,
+        "carbohydratesG": 24.2,
+        "fatG": 33.7
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        168156,
+        169997,
+        170000,
+        170005,
+        170173,
+        170416,
+        170457,
+        171015,
+        175179
+      ],
+      "omissions": [
+        "Sal a gosto"
+      ],
+      "choices": []
+    }
   },
   {
     "id": "97221",
@@ -7883,6 +10762,28 @@ export default [
       "Após feito isso adicione a maionese e deixe engrossar.",
       "Acrescente em cima dos bifes o creme com as cebolas e está pronto."
     ],
-    "nutrition": null
+    "nutrition": {
+      "perServing": {
+        "caloriesKcal": 431.1,
+        "proteinG": 31.6,
+        "carbohydratesG": 17.1,
+        "fatG": 26.0
+      },
+      "estimated": true,
+      "source": "USDA FoodData Central",
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "retrievedAt": "2026-12-10",
+      "foodIds": [
+        169230,
+        170000,
+        171009,
+        171816,
+        173647
+      ],
+      "omissions": [
+        "Sal a gosto"
+      ],
+      "choices": []
+    }
   }
 ];

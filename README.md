@@ -17,7 +17,7 @@ npm run dev -- --port 8788
 Abra [a prévia local](http://127.0.0.1:8788) e faça a sequência abaixo.
 
 1. Envie **Tenho banana, aveia, cacau e ovos.** A primeira opção por regras é **Panqueca de banana fit**, com 100% dos ingredientes principais. Abra o modo de preparo e confira a estimativa de **298,7 kcal, 16,2 g de proteínas, 37,7 g de carboidratos e 11,3 g de gorduras** por porção.
-2. Em **Refinar busca**, informe **Também tenho cebola. Sem leite e com até 10 minutos.** A busca considera os ingredientes anteriores. Abra **Buscas anteriores** para consultar o primeiro resultado. Receitas sem dados suficientes mostram “Estimativa nutricional indisponível”.
+2. Em **Refinar busca**, informe **Também tenho cebola. Sem leite e com até 10 minutos.** A busca considera os ingredientes anteriores. Abra **Buscas anteriores** para consultar o primeiro resultado. O **Omelete fit** tem estimativa de **135 kcal, 7 g de proteínas, 3,8 g de carboidratos e 10,1 g de gorduras** por porção na versão sem recheio.
 3. Clique em **Nova busca** e informe **Tenho leite de coco, mas não tenho leite.** O leite de coco conta como item disponível e o leite comum não.
 4. Comece uma nova busca e informe **Tenho glitter e parafuso.** A página deve informar que não encontrou receitas e pedir ingredientes. Repita os passos em uma tela pequena.
 
@@ -72,12 +72,17 @@ O Colab da Aula 12 inspira a recuperação de opções antes da geração. A con
 
 ## Estimativas nutricionais e atualização do catálogo
 
-O piloto cobre **10 das 120 receitas**. O cálculo usa alimentos SR Legacy da USDA FoodData Central, medidas domésticas revisadas e o número de porções da receita original. As hipóteses de peso e as variantes estão registradas em [nutrition-mapping.json](scripts/data/nutrition-mapping.json). Quando faltam dados de peso ou de rendimento, a receita continua disponível e a estimativa fica indisponível. Para restrições alimentares, confira sempre a fonte e os rótulos de produtos compostos.
+As **120 receitas** têm estimativas de energia, proteínas, carboidratos e gorduras. Para cada nutriente, o cálculo multiplica o valor USDA por 100 g pelo peso comestível dividido por 100, soma os ingredientes e divide pelo rendimento da receita. O rendimento informado pode representar unidades inteiras, como pães. O **Salpicão de frango** não informa rendimento e usa uma porção de referência de **200 g**, calculada pela proporção do peso estimado dos ingredientes.
+
+O [mapeamento por receita](scripts/data/nutrition-mapping.json) registra os alimentos da USDA, as gramagens comestíveis e as aproximações. As medidas típicas usam referências domésticas do SR Legacy quando disponíveis, como 50 g para um ovo grande sem casca e 110 g para uma cebola média. Embalagens, quantidades sem peso e preparações compostas podem usar hipóteses culinárias. Cortes com osso têm a parte não comestível descontada. Para bacalhau pesado ainda salgado, foi adotado um fator aproximado de 0,60 entre o peso informado e o equivalente no registro mais seco da USDA. [USDA SR Legacy](https://fdc.nal.usda.gov/download-datasets/) · [Estudo sobre a umidade do bacalhau salgado](https://www.fhf.no/prosjekter/prosjektbasen/901638/)
+
+Os valores variam conforme o tamanho dos ingredientes, a marca, o recheio e o preparo. As fichas identificam as variantes e os itens excluídos, incluindo gordura de fritura quando a absorção é desconhecida. O cálculo não aplica fatores gerais de retenção de nutrientes ou evaporação de álcool. Para restrições alimentares, confira a fonte e os rótulos dos produtos compostos.
 
 O arquivo nutricional inicial veio do CSV oficial da USDA. Os endereços originais das receitas foram recuperados dos HTML salvos e estão em [recipe-sources.json](scripts/data/recipe-sources.json). Para regenerar o catálogo, execute na raiz do site com a pasta `trabalho-pln` ao lado do repositório:
 
 ```powershell
 python scripts/export_catalog.py
+python scripts/validate_nutrition.py
 ```
 
 Se o SQLite estiver em outro local, use `python scripts/export_catalog.py --database caminho/recipes.sqlite`.
@@ -90,6 +95,8 @@ python scripts/export_catalog.py
 ```
 
 O comando `usda_nutrition.py --sr-legacy-zip caminho/arquivo.zip` também aceita o [CSV oficial de SR Legacy](https://fdc.nal.usda.gov/download-datasets/). O chat em produção usa o catálogo gerado e dispensa chave USDA no Cloudflare.
+
+Use `python scripts/validate_nutrition.py --sr-legacy-zip caminho/arquivo.zip` para comparar os registros usados com o arquivo oficial e recalcular os valores por porção.
 
 ## Avaliação da Unidade 4
 

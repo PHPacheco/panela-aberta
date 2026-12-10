@@ -7,7 +7,7 @@ import sqlite3
 import unicodedata
 from urllib.parse import urlsplit
 
-from usda_nutrition import DATA, MAPPING, SNAPSHOT, estimate, read_json, write_json
+from usda_nutrition import DATA, MAPPING, REFERENCE_PORTIONS, SNAPSHOT, estimate, read_json, write_json
 
 PROJECT = Path(__file__).resolve().parents[1]
 DEFAULT_DATABASE = PROJECT.parent / "trabalho-pln" / "data" / "recipes.sqlite"
@@ -110,8 +110,9 @@ def main():
         parser.error(f"Banco SQLite não encontrado em {args.database}. Informe o arquivo com --database.")
     catalog = build_catalog(args.database, read_json(args.sources), args.recipe_id)
     mapping, snapshot = read_json(MAPPING), read_json(SNAPSHOT)
+    reference_portions = read_json(REFERENCE_PORTIONS)
     for recipe in catalog:
-        recipe["nutrition"] = estimate(recipe, mapping, snapshot)
+        recipe["nutrition"] = estimate(recipe, mapping, snapshot, reference_portions.get(recipe["id"]))
     write_json(args.output, catalog, as_module=args.output.suffix == ".mjs")
     print(f"{len(catalog)} receitas exportadas para {args.output}")
 
