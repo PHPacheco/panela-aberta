@@ -58,7 +58,7 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 }
 
 .site-header, main, footer {
-  width: min(1180px, calc(100% - 3rem));
+  width: min(68rem, calc(100% - 3rem));
   margin-inline: auto;
 }
 
@@ -98,8 +98,8 @@ a { color: var(--green); text-underline-offset: 0.18em; }
 }
 
 .intro {
-  margin-block: 1.5rem 1.25rem;
-  padding: 2.25rem 2.5rem;
+  margin-block: 1rem;
+  padding: 1.5rem 2rem;
   border-radius: 1rem;
   background: var(--green);
   color: var(--white);
@@ -127,10 +127,9 @@ h1 {
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 17rem;
-  align-items: start;
-  gap: 1.25rem;
-  margin-bottom: 2.5rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.75rem;
 }
 
 .chat-panel, .guide { border-radius: 0.875rem; }
@@ -146,10 +145,9 @@ h1 {
 }
 
 .chat-heading {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
   gap: 0 0.875rem;
   padding-bottom: 0.625rem;
   border-bottom: 1px solid var(--line);
@@ -472,8 +470,9 @@ textarea:focus {
 
 .steps {
   display: grid;
-  gap: 0.75rem;
-  margin: 0.875rem 0 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0.75rem 0 0;
   padding: 0;
   list-style-type: none;
 }
@@ -492,12 +491,12 @@ textarea:focus {
 .note { margin-top: 1rem; }
 
 .project-info {
-  max-width: 68ch;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   color: var(--muted);
 }
 
 .project-info h2 { color: var(--green); }
+.project-info p { max-width: 76ch; margin: 0.5rem 0 0; }
 
 footer {
   padding: 1rem 0 1.875rem;
@@ -508,20 +507,15 @@ footer {
 
 footer p { margin: 0; }
 
-@media (max-width: 880px) {
-  .workspace { grid-template-columns: minmax(0, 1fr); }
-  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
 @media (max-width: 560px) {
   .site-header, main, footer { width: calc(100% - 1.5rem); }
 
-  .intro { margin-block: 0.875rem; padding: 1.125rem 1rem; }
+  .intro { margin-block: 0.75rem; padding: 1rem; }
   h1 { font-size: 2.125rem; }
   .chat-heading h2 { font-size: 1.625rem; }
   .chat-panel, .guide { padding: 0.875rem; }
   .chat-heading { gap: 0 0.5rem; padding-bottom: 0.375rem; }
-  .steps { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 0.625rem; }
 
   .messages {
     max-height: none;
