@@ -36,8 +36,21 @@
             </div>
             <p class="search-help" id="search-help">Você também pode indicar o tempo disponível ou o que prefere evitar.</p>
             <div class="search-field">
-              <textarea id="message-input" name="message" rows="2" maxlength="600" enterkeyhint="search"
-                aria-describedby="search-help" placeholder="Frango, tomate e arroz" required></textarea>
+              <div class="search-criteria">
+                <textarea id="message-input" name="message" rows="2" maxlength="600" enterkeyhint="search"
+                  aria-describedby="search-help" placeholder="Frango, tomate e arroz"></textarea>
+                <details id="nutrition-filters">
+                  <summary>Filtros nutricionais por porção</summary>
+                  <div class="nutrition-filter-fields">
+                    <label for="max-calories">Máximo de calorias (kcal)
+                      <input id="max-calories" name="maxCaloriesKcal" type="number" min="0" step="any" inputmode="decimal" placeholder="Ex. 400" />
+                    </label>
+                    <label for="min-protein">Mínimo de proteína (g)
+                      <input id="min-protein" name="minProteinG" type="number" min="0" step="any" inputmode="decimal" placeholder="Ex. 20" />
+                    </label>
+                  </div>
+                </details>
+              </div>
               <button class="submit-button" type="submit">Encontrar receitas</button>
             </div>
           </form>

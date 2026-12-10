@@ -20,6 +20,7 @@ Abra [a prévia local](http://127.0.0.1:8788) e faça a sequência abaixo.
 2. Em **Refinar busca**, informe **Também tenho cebola. Sem leite e com até 10 minutos.** A busca considera os ingredientes anteriores. Abra **Buscas anteriores** para consultar o primeiro resultado. O **Omelete fit** tem estimativa de **135 kcal, 7 g de proteínas, 3,8 g de carboidratos e 10,1 g de gorduras** por porção na versão sem recheio.
 3. Clique em **Nova busca** e informe **Tenho leite de coco, mas não tenho leite.** O leite de coco conta como item disponível e o leite comum não.
 4. Comece uma nova busca e informe **Tenho glitter e parafuso.** A página deve informar que não encontrou receitas e pedir ingredientes. Repita os passos em uma tela pequena.
+5. Abra **Filtros nutricionais por porção**, preencha o máximo de calorias ou o mínimo de proteína e faça a busca. Você também pode escrever **até 400 kcal e pelo menos 20 g de proteína** no campo principal. Os limites combinam com ingredientes e tempo, permanecem nos refinamentos e podem ser removidos apagando os respectivos campos.
 
 No segundo terminal, na raiz do repositório, rode a verificação HTTP enquanto o servidor estiver aberto:
 

@@ -73,6 +73,67 @@ test("publishes all four USDA estimates and identifies the reference serving", (
   assert.equal(salpicao.nutrition.perServing.caloriesKcal, 577.7);
 });
 
+test("combines inclusive nutrition limits with ingredients, exclusions and time on every result", async () => {
+  const result = await post({
+    message: example + " Sem leite e até 5 minutos.",
+    filters: { maxCaloriesKcal: 135, minProteinG: 7 },
+    useAi: false
+  });
+  assert.equal(result.status, 200);
+  assert.deepEqual(result.state.excluded, ["leite"]);
+  assert.ok(result.state.available.includes("ovo"));
+  assert.equal(result.state.maxMinutes, 5);
+  assert.equal(result.recipes[0].id, "183579");
+  for (const recipe of result.recipes) {
+    assert.ok(recipe.matchedIngredients.length > 0 && recipe.prepTimeMinutes <= 5);
+    assert.ok(recipe.nutrition.perServing.caloriesKcal <= 135 && recipe.nutrition.perServing.proteinG >= 7);
+  }
+
+  const tighterTime = await post({ message: "Até 1 minuto.", state: result.state, useAi: false });
+  assert.deepEqual(tighterTime.recipes.map(({ id }) => id), ["183579"]);
+  assert.match(tighterTime.reply, /tempo mais próximo/);
+  assert.equal(tighterTime.state.maxCaloriesKcal, 135);
+  assert.equal(tighterTime.state.minProteinG, 7);
+
+  const noMatch = await post({ message: "Também tenho cebola.", state: result.state,
+    filters: { maxCaloriesKcal: 1 }, useAi: false });
+  assert.deepEqual(noMatch.recipes, []);
+  assert.match(noMatch.reply, /filtros nutricionais/);
+});
+
+test("supports plain-language limits, filter-only searches and clearing an individual filter", async () => {
+  const typed = await post({
+    message: "Quero uma receita de até 110 calorias e no mínimo 8,3 g de proteína por porção.", useAi: false
+  });
+  assert.equal(typed.state.maxCaloriesKcal, 110);
+  assert.equal(typed.state.minProteinG, 8.3);
+  assert.deepEqual(typed.state.available, []);
+  assert.equal(typed.recipes[0].id, "176329");
+
+  const filtered = await post({ filters: { minProteinG: 8.3, maxCaloriesKcal: 110 }, useAi: false });
+  assert.deepEqual(filtered.recipes, typed.recipes);
+  const cleared = await post({ state: filtered.state, filters: { maxCaloriesKcal: null }, useAi: false });
+  assert.equal(cleared.state.maxCaloriesKcal, null);
+  assert.equal(cleared.state.minProteinG, 8.3);
+  assert.ok(cleared.recipes.length && cleared.recipes.every(recipe => recipe.nutrition.perServing.proteinG >= 8.3));
+  assert.equal((await post({ filters: { minProteinG: -1 } })).status, 400);
+  assert.equal((await post({ filters: { maxCaloriesKcal: "110" } })).status, 400);
+});
+
+test("only sends nutrition-compatible candidates to the model", async () => {
+  const body = { message: example, filters: { maxCaloriesKcal: 135, minProteinG: 7 } };
+  let offered = [];
+  const result = await post(body, { AI: { async run(_model, options) {
+    const data = JSON.parse(options.messages[1].content);
+    if (!data.candidates) return { response: {} };
+    offered = data.candidates;
+    return { response: { recipeId: "189421", reason: "ingredients", intro: "" } };
+  } } });
+  assert.ok(offered.length);
+  assert.ok(offered.every(({ nutrition }) => nutrition.caloriesKcal <= 135 && nutrition.proteinG >= 7));
+  assert.deepEqual(result, await post({ ...body, useAi: false }));
+});
+
 test("returns the closest time when every eligible recipe exceeds the limit", async () => {
   const result = await post({ message: example + " Sem leite e até 1 minuto.", useAi: false });
   assert.deepEqual(result.recipes.map(({ id, prepTimeMinutes }) => ({ id, prepTimeMinutes })), [

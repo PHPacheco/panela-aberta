@@ -1,4 +1,4 @@
-import { rankRecipes, readMessage, ruleReply } from "../lib/recommender.js";
+import { hasNutritionFilters, rankRecipes, readMessage, ruleReply, validNutritionFilters } from "../lib/recommender.js";
 import { configuredAIProvider, recommendWithAI } from "../lib/recipe-ai.js";
 
 const MAX_BODY_BYTES = 8192;
@@ -47,11 +47,15 @@ export async function onRequest({ request, env }) {
   }
 
   const message = typeof body?.message === "string" ? body.message.trim() : "";
-  if (!message) return json({ error: "A mensagem é obrigatória." }, 400);
   if (message.length > 600) return json({ error: "Use no máximo 600 caracteres." }, 400);
 
-  const state = readMessage(message, body.state);
-  const assisted = body.useAi === false ? null : await recommendWithAI(env, message, state);
+  const filters = body?.filters ?? {};
+  if (!validNutritionFilters(filters)) return json({ error: "Informe filtros nutricionais válidos." }, 400);
+  const state = readMessage(message, body?.state, filters);
+  if (!message && !hasNutritionFilters(state) && !Object.keys(filters).length) {
+    return json({ error: "Informe ingredientes ou filtros para buscar." }, 400);
+  }
+  const assisted = !message || body?.useAi === false ? null : await recommendWithAI(env, message, state);
   if (assisted) {
     return json({
       reply: assisted.reply,

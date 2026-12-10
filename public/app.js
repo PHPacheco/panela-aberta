@@ -3,6 +3,8 @@ const input = document.querySelector("#message-input");
 const searchLabel = document.querySelector("#search-label");
 const searchHelp = document.querySelector("#search-help");
 const submitButton = form.querySelector("button[type='submit']");
+const nutritionFilters = document.querySelector("#nutrition-filters");
+const nutritionInputs = [...nutritionFilters.querySelectorAll("input")];
 const newSearch = document.querySelector("#new-search");
 const examples = document.querySelector("#recipe-examples");
 const searchStatus = document.querySelector("#search-status");
@@ -19,11 +21,12 @@ const recipeTemplate = document.querySelector("#recipe-template");
 const providerConfig = document.querySelector("#provider-config");
 const providerStatus = document.querySelector("#provider-status");
 const number = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 });
+const filterNumber = new Intl.NumberFormat("pt-BR", { maximumSignificantDigits: 21 });
 const providerNames = new Map([["gemini", "Gemini 3.1 Flash-Lite"], ["workers-ai", "Qwen (Workers AI)"]]);
 
 let conversationState = null;
 let lastQuery = null;
-let failedQuery = null;
+let failedSearch = null;
 let pending = null;
 
 function textElement(tag, text, className) {
@@ -178,15 +181,25 @@ function setSending(sending) {
 
 function updateDraft() {
   input.setCustomValidity("");
-  newSearch.hidden = !lastQuery && !failedQuery && !pending && !input.value.trim();
+  newSearch.hidden = !lastQuery && !failedSearch && !pending &&
+    !input.value.trim() && !nutritionInputs.some(field => field.value);
 }
 
-async function runSearch(query) {
+function describeSearch(query, state) {
+  const limits = [];
+  if (state.maxCaloriesKcal != null) limits.push("até " + filterNumber.format(state.maxCaloriesKcal) + " kcal");
+  if (state.minProteinG != null) limits.push("pelo menos " + filterNumber.format(state.minProteinG) + " g de proteína");
+  const summary = limits.length ? limits.join(" e ") + " por porção" : "";
+  return [query, summary].filter(Boolean).join(" · ") || "Busca sem filtros nutricionais";
+}
+
+async function runSearch(search) {
   if (pending) return;
+  const { query, filters, draft } = search;
   const controller = new AbortController();
   pending = controller;
-  let completed = false;
-  failedQuery = null;
+  let focusResults = false;
+  failedSearch = null;
   searchError.hidden = true;
   setSending(true);
   updateDraft();
@@ -196,7 +209,7 @@ async function runSearch(query) {
     const response = await fetch("/api/chat", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ message: query, state: conversationState }),
+      body: JSON.stringify({ message: query, state: conversationState, filters }),
       signal: controller.signal
     });
     if (!response.ok) throw new Error("HTTP " + response.status);
@@ -206,22 +219,25 @@ async function runSearch(query) {
     const content = renderResults(data);
     rememberPreviousResults();
     currentResults.replaceChildren(content);
-    currentQuery.textContent = query;
+    lastQuery = describeSearch(query, data.state);
+    currentQuery.textContent = lastQuery;
     resultsTitle.textContent = data.recipes.length ? "Resultado da busca" : "Nenhuma receita encontrada";
     results.hidden = false;
     conversationState = data.state;
-    lastQuery = query;
-    completed = true;
     const provider = providerNames.get(data.provider);
     providerStatus.textContent = "A última busca usou " + (provider ?? "as regras do catálogo") + ".";
     if (input.value.trim() === query) input.value = "";
+    focusResults = !input.value.trim() && !nutritionInputs.some(field => field.value !== draft[field.name]);
+    for (const field of nutritionInputs) {
+      if (field.value === draft[field.name]) field.value = data.state[field.name] ?? "";
+    }
     searchLabel.textContent = "Refinar busca";
     searchHelp.textContent = "Acrescente ingredientes ou indique uma restrição, preferência ou tempo de preparo.";
     input.placeholder = "Também tenho cebola. Sem leite.";
     examples.hidden = true;
   } catch {
     if (pending !== controller) return;
-    failedQuery = query;
+    failedSearch = search;
     errorMessage.textContent = controller.signal.aborted
       ? "A busca demorou demais. Tente novamente."
       : "Não foi possível buscar receitas.";
@@ -232,7 +248,7 @@ async function runSearch(query) {
       pending = null;
       setSending(false);
       updateDraft();
-      if (completed && !input.value.trim()) resultsTitle.focus();
+      if (focusResults) resultsTitle.focus();
     }
   }
 }
@@ -240,15 +256,23 @@ async function runSearch(query) {
 form.addEventListener("submit", event => {
   event.preventDefault();
   const query = input.value.trim();
-  if (!query) {
-    input.setCustomValidity("Informe ingredientes ou uma preferência para buscar.");
+  const filters = {};
+  const draft = {};
+  for (const field of nutritionInputs) {
+    draft[field.name] = field.value;
+    const value = field.value ? field.valueAsNumber : null;
+    if (value !== (conversationState?.[field.name] ?? null)) filters[field.name] = value;
+  }
+  if (!query && !Object.keys(filters).length && !nutritionInputs.some(field => field.value)) {
+    input.setCustomValidity("Informe ingredientes, uma preferência ou um filtro nutricional.");
     input.reportValidity();
     return;
   }
-  runSearch(query);
+  runSearch({ query, filters, draft });
 });
 
-input.addEventListener("input", updateDraft);
+form.addEventListener("input", updateDraft);
+nutritionFilters.addEventListener("invalid", () => { nutritionFilters.open = true; }, true);
 input.addEventListener("keydown", event => {
   if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
     event.preventDefault();
@@ -266,9 +290,9 @@ for (const button of document.querySelectorAll("[data-prompt]")) {
 }
 
 retrySearch.addEventListener("click", () => {
-  if (!failedQuery) return;
+  if (!failedSearch) return;
   input.focus();
-  runSearch(failedQuery);
+  runSearch(failedSearch);
 });
 
 newSearch.addEventListener("click", () => {
@@ -276,8 +300,10 @@ newSearch.addEventListener("click", () => {
   pending = null;
   conversationState = null;
   lastQuery = null;
-  failedQuery = null;
+  failedSearch = null;
   input.value = "";
+  for (const field of nutritionInputs) field.value = "";
+  nutritionFilters.open = false;
   input.placeholder = "Frango, tomate e arroz";
   searchLabel.textContent = "Seus ingredientes";
   searchHelp.textContent = "Você também pode indicar o tempo disponível ou o que prefere evitar.";

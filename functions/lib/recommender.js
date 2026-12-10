@@ -98,6 +98,19 @@ function listed(values, allowed) {
   return [...new Set(values.slice(0, 24).filter((value) => allowed.has(value)))];
 }
 
+const nutritionFilterKeys = ["maxCaloriesKcal", "minProteinG"];
+const nutritionLimit = (value) => Number.isFinite(value) && value >= 0;
+
+export function validNutritionFilters(filters) {
+  return filters && typeof filters === "object" && !Array.isArray(filters) &&
+    Object.entries(filters).every(([key, value]) =>
+      nutritionFilterKeys.includes(key) && (value === null || nutritionLimit(value)));
+}
+
+export function hasNutritionFilters(state) {
+  return nutritionLimit(state.maxCaloriesKcal) || nutritionLimit(state.minProteinG);
+}
+
 export function validateState(input) {
   return {
     available: listed(input?.available, ingredientKeys),
@@ -106,12 +119,27 @@ export function validateState(input) {
     diet: Object.hasOwn(DIETS, input?.diet) ? input.diet : null,
     maxMinutes: Number.isInteger(input?.maxMinutes) && input.maxMinutes >= 0 && input.maxMinutes <= 1440
       ? input.maxMinutes : null,
+    maxCaloriesKcal: nutritionLimit(input?.maxCaloriesKcal) ? input.maxCaloriesKcal : null,
+    minProteinG: nutritionLimit(input?.minProteinG) ? input.minProteinG : null,
     quick: input?.quick === true,
     budget: input?.budget === true
   };
 }
 
-export function readMessage(message, previousInput) {
+function nutritionFromMessage(message) {
+  const text = message.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const calories = text.match(/\b(?:ate|no maximo(?: de)?|limite(?: de)?)\s+(\d+(?:[.,]\d+)?)\s*(?:kcal|calorias?)\b/);
+  const protein = text.match(/\b(?:pelo menos|(?:no )?minimo(?: de)?)\s+(\d+(?:[.,]\d+)?)\s*(?:g|gramas?)\s*(?:de\s+)?proteinas?\b/) ??
+    text.match(/\bproteinas?\s+minimas?(?: de)?\s+(\d+(?:[.,]\d+)?)\s*(?:g|gramas?)\b/);
+  return Object.fromEntries(
+    [["maxCaloriesKcal", calories], ["minProteinG", protein]]
+      .filter(([, match]) => match)
+      .map(([key, match]) => [key, Number(match[1].replace(",", "."))])
+      .filter(([, value]) => nutritionLimit(value))
+  );
+}
+
+export function readMessage(message, previousInput, filters = {}) {
   const previous = validateState(previousInput);
   const text = fold(message);
   const updates = { available: new Set(), unavailable: new Set(), excluded: new Set() };
@@ -150,6 +178,9 @@ export function readMessage(message, previousInput) {
     : /\bvegetarian[oa]\b/.test(text) ? "vegetariano" : previous.diet;
 
   return validateState({
+    ...previous,
+    ...nutritionFromMessage(message),
+    ...filters,
     available,
     unavailable,
     excluded: [...updates.excluded, ...previous.excluded],
@@ -170,16 +201,23 @@ function matchesExclusion(item, term) {
   return (" " + item.name + " ").includes(" " + term + " ");
 }
 
+function matchesNutrition(recipe, state) {
+  const { caloriesKcal, proteinG } = recipe.nutrition?.perServing ?? {};
+  return (!nutritionLimit(state.maxCaloriesKcal) || (nutritionLimit(caloriesKcal) && caloriesKcal <= state.maxCaloriesKcal)) &&
+    (!nutritionLimit(state.minProteinG) || (nutritionLimit(proteinG) && proteinG >= state.minProteinG));
+}
+
 export function rankRecipes(state) {
   const excluded = new Set([...state.excluded, ...(DIETS[state.diet] ?? [])]);
   const available = new Set(state.available);
-  const timeOnly = state.maxMinutes !== null && available.size === 0;
+  const filterOnly = available.size === 0 && (state.maxMinutes !== null || hasNutritionFilters(state));
   const results = [];
   for (const recipe of recipes) {
+    if (!matchesNutrition(recipe, state)) continue;
     if (recipe.ingredients.some((item) => [...excluded].some((term) => matchesExclusion(item, term)))) continue;
     const essential = recipe.ingredients.filter(({ optional }) => !optional);
     const matched = essential.filter(({ keys }) => keys.some((key) => available.has(key)));
-    if (!essential.length || (!matched.length && !timeOnly)) continue;
+    if (!essential.length || (!matched.length && !filterOnly)) continue;
     const missing = essential.filter((item) => !matched.includes(item));
     const coverage = matched.length / essential.length;
     const preferenceBonus =
@@ -241,6 +279,9 @@ export function ruleReply(state, results) {
         ". A opção com o tempo mais próximo é " + first.title + ", com " + formatMinutes(first.prepTimeMinutes) + " de preparo."
       : "Minha sugestão é " + first.title + ".";
     return state.available.length ? recommendation + " " + description : recommendation;
+  }
+  if (hasNutritionFilters(state)) {
+    return "Nenhuma receita atende aos filtros nutricionais e às demais condições da busca.";
   }
   return state.available.length || state.maxMinutes !== null
     ? "Tente acrescentar outro ingrediente ou ajustar as condições da busca."
