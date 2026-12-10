@@ -66,21 +66,15 @@ a { color: var(--green); text-underline-offset: 0.18em; }
   min-height: 4rem;
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0 1rem;
-  justify-content: space-between;
   border-bottom: 1px solid var(--line);
 }
 
-.brand, nav a {
+.brand {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
   font-weight: 700;
   text-decoration: none;
-}
-
-.brand {
   gap: 0.625rem;
   color: var(--ink);
 }
@@ -99,15 +93,7 @@ a { color: var(--green); text-underline-offset: 0.18em; }
   letter-spacing: 0.04em;
 }
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.125rem;
-}
-
-nav a { font-size: 0.875rem; }
-
-nav a:hover, .text-button:hover, .recipe-alternatives summary:hover {
+.text-button:hover, .recipe-alternatives summary:hover {
   text-decoration: underline;
 }
 
@@ -530,8 +516,6 @@ footer p { margin: 0; }
 @media (max-width: 560px) {
   .site-header, main, footer { width: calc(100% - 1.5rem); }
 
-  .site-header { gap: 0 0.5rem; }
-  nav { gap: 0 0.625rem; }
   .intro { margin-block: 0.875rem; padding: 1.125rem 1rem; }
   h1 { font-size: 2.125rem; }
   .chat-heading h2 { font-size: 1.625rem; }
