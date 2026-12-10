@@ -79,7 +79,9 @@ a { color: var(--green); text-underline-offset: 0.18em; }
   color: var(--ink);
 }
 
-.brand-mark, .avatar {
+.brand-mark { display: block; flex: none; }
+
+.avatar {
   display: grid;
   flex: none;
   place-items: center;
