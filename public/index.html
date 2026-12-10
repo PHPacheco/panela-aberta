@@ -26,7 +26,9 @@
           <h1 id="search-title">O que vamos cozinhar hoje?</h1>
           <p class="search-lead">Encontre receitas com os ingredientes que você já tem.</p>
         </div>
-        <img class="search-illustration" src="/prato-e-ervas.svg" width="320" height="270" alt="" />
+        <div class="search-art">
+          <img class="search-illustration" src="/prato-e-ervas.svg" width="260" height="224" alt="" />
+        </div>
 
         <div class="search-controls">
           <form id="chat-form">
@@ -35,23 +37,34 @@
               <button class="quiet-button" id="new-search" type="button" hidden>Nova busca</button>
             </div>
             <p class="search-help" id="search-help">Você também pode indicar o tempo disponível ou o que prefere evitar.</p>
-            <div class="search-field">
-              <div class="search-criteria">
-                <textarea id="message-input" name="message" rows="2" maxlength="600" enterkeyhint="search"
-                  aria-describedby="search-help" placeholder="Frango, tomate e arroz"></textarea>
-                <details id="nutrition-filters">
-                  <summary>Filtros nutricionais por porção</summary>
-                  <div class="nutrition-filter-fields">
-                    <label for="max-calories">Máximo de calorias (kcal)
-                      <input id="max-calories" name="maxCaloriesKcal" type="number" min="0" step="any" inputmode="decimal" placeholder="Ex. 400" />
-                    </label>
-                    <label for="min-protein">Mínimo de proteína (g)
-                      <input id="min-protein" name="minProteinG" type="number" min="0" step="any" inputmode="decimal" placeholder="Ex. 20" />
-                    </label>
-                  </div>
-                </details>
-              </div>
-              <button class="submit-button" type="submit">Encontrar receitas</button>
+            <textarea id="message-input" name="message" rows="2" maxlength="600" enterkeyhint="search"
+              aria-describedby="search-help" placeholder="Frango, tomate e arroz"></textarea>
+            <div class="search-actions">
+              <details id="nutrition-filters" class="nutrition-filters">
+                <summary class="disclosure">
+                  <svg class="control-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 6h16M4 12h16M4 18h16M9 4v4m6 2v4m-4 2v4" />
+                  </svg>
+                  <span>Filtros nutricionais por porção</span>
+                </summary>
+                <div class="nutrition-filter-fields">
+                  <label for="max-calories">Máximo de calorias (kcal)
+                    <input id="max-calories" name="maxCaloriesKcal" type="number" min="0" step="any" inputmode="decimal" placeholder="Ex. 400" />
+                  </label>
+                  <label for="min-protein">Mínimo de proteína (g)
+                    <input id="min-protein" name="minProteinG" type="number" min="0" step="any" inputmode="decimal" placeholder="Ex. 20" />
+                  </label>
+                </div>
+              </details>
+              <button class="submit-button" type="submit">
+                <svg class="control-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" aria-hidden="true">
+                  <circle cx="10.5" cy="10.5" r="5.5" />
+                  <path d="m15 15 4.5 4.5" />
+                </svg>
+                <span class="submit-label">Encontrar receitas</span>
+              </button>
             </div>
           </form>
 
@@ -125,7 +138,7 @@
           <section class="recipe-nutrition" aria-label="Nutrição"></section>
         </div>
         <details class="recipe-preparation">
-          <summary>Ingredientes e modo de preparo</summary>
+          <summary class="disclosure">Ingredientes e modo de preparo</summary>
           <div class="preparation-content">
             <div><p class="recipe-label">Ingredientes e quantidades</p><ul data-field="ingredients"></ul></div>
             <div><p class="recipe-label">Passo a passo</p><ol data-field="preparation"></ol></div>

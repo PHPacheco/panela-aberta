@@ -3,6 +3,7 @@ const input = document.querySelector("#message-input");
 const searchLabel = document.querySelector("#search-label");
 const searchHelp = document.querySelector("#search-help");
 const submitButton = form.querySelector("button[type='submit']");
+const submitLabel = submitButton.querySelector(".submit-label");
 const nutritionFilters = document.querySelector("#nutrition-filters");
 const nutritionInputs = [...nutritionFilters.querySelectorAll("input")];
 const newSearch = document.querySelector("#new-search");
@@ -149,8 +150,11 @@ function renderResults(data) {
       const details = document.createElement("details");
       details.className = "alternative";
       const summary = document.createElement("summary");
-      summary.append(textElement("span", recipe.title, "alternative-title"));
-      if (facts.length) summary.append(textElement("span", facts.join(" · "), "alternative-facts"));
+      summary.className = "disclosure";
+      const description = document.createElement("span");
+      description.append(textElement("span", recipe.title, "alternative-title"));
+      if (facts.length) description.append(textElement("span", facts.join(" · "), "alternative-facts"));
+      summary.append(description);
       const article = recipeArticle(recipe, facts, hasPantry);
       article.querySelector(".recipe-header").remove();
       article.setAttribute("aria-label", recipe.title);
@@ -174,7 +178,7 @@ function rememberPreviousResults() {
 function setSending(sending) {
   if (sending) submitButton.setAttribute("aria-disabled", "true");
   else submitButton.removeAttribute("aria-disabled");
-  submitButton.textContent = sending ? "Buscando…" : lastQuery ? "Atualizar resultados" : "Encontrar receitas";
+  submitLabel.textContent = sending ? "Buscando…" : lastQuery ? "Atualizar resultados" : "Encontrar receitas";
   searchStatus.textContent = sending ? "Buscando no catálogo…" : "";
   results.setAttribute("aria-busy", String(sending));
 }
