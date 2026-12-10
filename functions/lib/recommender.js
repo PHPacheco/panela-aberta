@@ -1,4 +1,4 @@
-import catalog from "../data/recipes.json" with { type: "json" };
+import catalog from "../data/recipes.mjs";
 
 const ALIASES = {
   abobrinha: ["abobrinhas"],

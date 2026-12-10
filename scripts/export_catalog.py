@@ -11,7 +11,7 @@ from usda_nutrition import DATA, MAPPING, SNAPSHOT, estimate, read_json, write_j
 
 PROJECT = Path(__file__).resolve().parents[1]
 DEFAULT_DATABASE = PROJECT.parent / "trabalho-pln" / "data" / "recipes.sqlite"
-DEFAULT_CATALOG = PROJECT / "functions" / "data" / "recipes.json"
+DEFAULT_CATALOG = PROJECT / "functions" / "data" / "recipes.mjs"
 DEFAULT_SOURCES = DATA / "recipe-sources.json"
 
 QUANTITY = r"(?:\d+(?:[,.]\d+)?(?:\s*/\s*\d+)?(?:\s*[¼½¾⅓⅔⅛])?|[¼½¾⅓⅔⅛])"
@@ -103,7 +103,7 @@ def main():
     mapping, snapshot = read_json(MAPPING), read_json(SNAPSHOT)
     for recipe in catalog:
         recipe["nutrition"] = estimate(recipe, mapping, snapshot)
-    write_json(args.output, catalog)
+    write_json(args.output, catalog, as_module=args.output.suffix == ".mjs")
     print(f"{len(catalog)} receitas exportadas para {args.output}")
 
 

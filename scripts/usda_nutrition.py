@@ -30,13 +30,15 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def write_json(path, value):
+def write_json(path, value, *, as_module=False):
     path.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=path.parent, delete=False) as output:
         temporary = Path(output.name)
     try:
-        text = json.dumps(value, ensure_ascii=False, indent=2) + "\n"
-        temporary.write_bytes(text.encode("utf-8"))
+        text = json.dumps(value, ensure_ascii=False, indent=2)
+        if as_module:
+            text = f"export default {text};"
+        temporary.write_bytes((text + "\n").encode("utf-8"))
         temporary.replace(path)
     finally:
         temporary.unlink(missing_ok=True)

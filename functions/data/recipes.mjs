@@ -1,4 +1,4 @@
-[
+export default [
   {
     "id": "100303",
     "title": "Risoto de Camarão",
@@ -6865,4 +6865,4 @@
     ],
     "nutrition": null
   }
-]
+];

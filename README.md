@@ -66,7 +66,7 @@ Para usar Workers AI durante a execução local, autentique-se com `npx wrangler
 
 ## Como funciona
 
-A Pages Function `POST /api/chat` importa 120 receitas de um JSON empacotado com o código. O SQLite é usado na preparação local. A busca reconhece ingredientes normalizados em português, calcula a cobertura de itens principais e aplica as exclusões e o tempo máximo antes de pontuar. Preferências como rapidez e baixo custo recebem peso quando a fonte fornece esses dados. O contexto da conversa fica na aba atual e acompanha as requisições.
+A Pages Function `POST /api/chat` importa 120 receitas de um módulo JavaScript gerado a partir do SQLite. A busca reconhece ingredientes normalizados em português, calcula a cobertura de itens principais e aplica as exclusões e o tempo máximo antes de pontuar. Preferências como rapidez e baixo custo recebem peso quando a fonte fornece esses dados. O contexto da conversa fica na aba atual e acompanha as requisições.
 
 O Colab da Aula 12 inspira a recuperação de opções antes da geração. A configuração pode selecionar o Gemini `gemini-3.1-flash-lite` da Aula 13 ou o Qwen `@cf/qwen/qwen3.8-27b` pelo Workers AI. O modelo interpreta preferências, corrige erros ortográficos simples e seleciona entre os candidatos elegíveis. O servidor valida o JSON e o ID, e monta os cartões a partir do catálogo. Em caso de falha na geração da resposta, a recomendação por regras continua disponível. [Colab da Aula 12](https://colab.research.google.com/drive/1KTR9f7OeKopyU2Gh7zjW1P6rIR4crfMg?usp=sharing) · [Gemini 3.1 Flash-Lite](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite) · [Qwen no Workers AI](https://developers.cloudflare.com/workers-ai/models/qwen3.8-27b/)
 
@@ -89,7 +89,7 @@ python scripts/usda_nutrition.py
 python scripts/export_catalog.py
 ```
 
-O comando `usda_nutrition.py --sr-legacy-zip caminho/arquivo.zip` também aceita o [CSV oficial de SR Legacy](https://fdc.nal.usda.gov/download-datasets/). O chat em produção usa o JSON gerado e dispensa chave USDA no Cloudflare.
+O comando `usda_nutrition.py --sr-legacy-zip caminho/arquivo.zip` também aceita o [CSV oficial de SR Legacy](https://fdc.nal.usda.gov/download-datasets/). O chat em produção usa o catálogo gerado e dispensa chave USDA no Cloudflare.
 
 ## Avaliação da Unidade 4
 
