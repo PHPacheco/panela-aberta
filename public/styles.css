@@ -467,18 +467,16 @@ textarea:focus {
   list-style-type: none;
 }
 
-.steps li, .note {
+.steps li {
   padding-top: 0.75rem;
   border-top: 1px solid var(--line);
 }
 
-.steps p, .note p {
+.steps p {
   margin: 0.125rem 0 0;
   color: var(--muted);
   font-size: 0.875rem;
 }
-
-.note { margin-top: 1rem; }
 
 .project-info {
   margin-bottom: 1.5rem;

@@ -120,21 +120,20 @@ function renderNutrition(container, nutrition) {
     values.append(metric);
   }
 
-  const notes = document.createElement("p");
-  notes.className = "nutrition-notes";
+  const notes = [];
   if (nutrition.omissions?.length) {
-    notes.append("O cálculo exclui " + nutrition.omissions.join(", ") + ". ");
+    notes.push("O cálculo exclui " + nutrition.omissions.join(", ") + ".");
   }
   if (nutrition.choices?.length) {
-    notes.append("Versão calculada com " + nutrition.choices.join(", ") + ". ");
+    notes.push("Versão calculada com " + nutrition.choices.join(", ") + ".");
   }
-  const source = document.createElement("a");
-  source.href = nutrition.sourceUrl;
-  source.textContent = nutrition.source;
-  source.target = "_blank";
-  source.rel = "noopener noreferrer";
-  notes.append(source);
-  container.append(title, values, notes);
+  container.append(title, values);
+  if (notes.length) {
+    const paragraph = document.createElement("p");
+    paragraph.className = "nutrition-notes";
+    paragraph.textContent = notes.join(" ");
+    container.append(paragraph);
+  }
 }
 
 function recipeCard(recipe, primary = false) {
