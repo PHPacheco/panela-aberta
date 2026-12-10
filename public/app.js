@@ -15,27 +15,23 @@ let pending = null;
 let retryButton = null;
 let configuredProvider = null;
 let lastReply = null;
-let providerChecked = false;
 
 function updateProviderStatus() {
-  if (!providerChecked && !lastReply) {
+  const used = providerNames.get(lastReply?.provider);
+  const configured = providerNames.get(configuredProvider);
+  if (!used && !configured) {
     providerStatus.hidden = true;
     return;
   }
 
-  const used = providerNames.get(lastReply?.provider);
-  const configured = providerNames.get(configuredProvider);
-  let label = "Modo catálogo";
-  let state = "catalog";
+  let label = configured + " configurado";
+  let state = "configured";
   if (used) {
     label = "Resposta com " + used;
     state = "active";
-  } else if (configured && lastReply?.recipes?.length) {
+  } else if (lastReply?.recipes?.length) {
     label = "Resposta pelo catálogo";
     state = "fallback";
-  } else if (configured) {
-    label = configured + " configurado";
-    state = "configured";
   }
   providerStatus.textContent = label;
   providerStatus.dataset.state = state;
@@ -47,7 +43,6 @@ async function loadProviderStatus() {
     const response = await fetch("/api/chat", { signal: AbortSignal.timeout(4000) });
     if (!response.ok) return;
     configuredProvider = (await response.json()).provider;
-    providerChecked = true;
     updateProviderStatus();
   } catch {
     // A busca continua disponível mesmo se a leitura do status falhar.
