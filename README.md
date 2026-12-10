@@ -1,6 +1,6 @@
 # Panela Aberta
 
-Panela Aberta é a aplicação web da Unidade 4 de Processamento de Linguagem Natural, desenvolvida por Pedro Pacheco na FURB. A pessoa informa o que tem em casa e recebe uma recomendação principal, até duas alternativas, os ingredientes disponíveis e ausentes e o link da receita original.
+Panela Aberta é a aplicação web da Unidade 4 de Processamento de Linguagem Natural, desenvolvida por Pedro Pacheco na FURB. A pessoa informa o que tem em casa e recebe uma recomendação principal, até duas alternativas, os ingredientes disponíveis e ausentes e o modo de preparo na própria página.
 
 ## Executar e validar no computador
 
@@ -16,7 +16,7 @@ npm run dev -- --port 8788
 
 Abra [a prévia local](http://127.0.0.1:8788). Faça a sequência abaixo em uma conversa nova.
 
-1. Envie **Tenho banana, aveia, cacau e ovos.** A primeira opção por regras é **Panqueca de banana fit**, com 100% dos ingredientes principais. Confira a fonte e a estimativa de **298,7 kcal, 16,2 g de proteínas, 37,7 g de carboidratos e 11,3 g de gorduras** por porção.
+1. Envie **Tenho banana, aveia, cacau e ovos.** A primeira opção por regras é **Panqueca de banana fit**, com 100% dos ingredientes principais. Abra o modo de preparo e confira a estimativa de **298,7 kcal, 16,2 g de proteínas, 37,7 g de carboidratos e 11,3 g de gorduras** por porção.
 2. Envie **Também tenho cebola. Sem leite e com até 10 minutos.** A conversa continua usando os ingredientes anteriores e as opções respeitam o limite de tempo. Receitas sem dados suficientes mostram “Estimativa nutricional indisponível”.
 3. Clique em **Nova conversa** e envie **Tenho leite de coco, mas não tenho leite.** O leite de coco conta como item disponível e o leite comum não.
 4. Comece outra conversa e envie **Tenho glitter e parafuso.** O chat pede ingredientes em vez de exibir uma receita sem correspondência. Repita os passos no celular ou na visualização móvel do navegador.

@@ -74,6 +74,14 @@ def build_catalog(database, sources, selected_ids=()):
             ]
             if not ingredients:
                 continue
+            preparation_steps = [
+                item["raw_text"].strip()
+                for item in connection.execute(
+                    "SELECT raw_text FROM preparation_steps WHERE recipe_id = ? ORDER BY position",
+                    (recipe_id,),
+                )
+                if item["raw_text"].strip()
+            ]
             catalog.append({
                 "id": recipe_id,
                 "title": row["title"],
@@ -83,6 +91,7 @@ def build_catalog(database, sources, selected_ids=()):
                 "cost": row["cost_label"],
                 "category": row["origin_category"],
                 "ingredients": ingredients,
+                "preparationSteps": preparation_steps,
             })
     missing = set(selected_ids) - {recipe["id"] for recipe in catalog}
     if missing or not catalog:

@@ -37,6 +37,9 @@ test("returns the real recipe and published USDA estimate", async () => {
   assert.equal(recipe.id, "189421");
   assert.equal(recipe.score, 100);
   assert.equal(recipe.sourceUrl, "https://www.tudogostoso.com.br/receita/189421-panqueca-de-banana-fit.html");
+  assert.ok(recipe.ingredients.includes("2 ovos"));
+  assert.equal(recipe.preparationSteps.length, 4);
+  assert.match(recipe.preparationSteps[0], /^Amasse a banana/);
   assert.deepEqual(recipe.nutrition.perServing, {
     caloriesKcal: 298.7, proteinG: 16.2, carbohydratesG: 37.7, fatG: 11.3
   });

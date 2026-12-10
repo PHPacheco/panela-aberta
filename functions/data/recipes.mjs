@@ -64,6 +64,24 @@ export default [
         "original": "Sal, parmesão, curry, salsinha, folha de louro e azeite a gosto"
       }
     ],
+    "preparationSteps": [
+      "Espremer um limão nos camarões e deixar descansando enquanto você rala as cebolas, pica os tomates e salsão, amassa os alhos.",
+      "Refogue metade do alho, uma das cebolas, 1 folha de louro e o talo de salsão no azeite.",
+      "Depois acrescente os tomates e refogue até formar um molho.",
+      "Pingue água só quando começar a grudar no fundo da panela.",
+      "Tempere suavemente.",
+      "Enxague os camarões, escorra-os e jogue-os sobre uma frigideira antiaderente (pode ser uma wok ou paellera) pré-aquecida com azeite e alho picado.",
+      "Salpique sobre eles sal e curry. Acrescente os champignons. Após grelhados, despeje o molho de tomate já pronto e refogue mais um pouco.",
+      "Reserve.",
+      "Esse prato tem que fazer por etapa, pois quando começar preparar o arroz, não se pode parar de mexer.",
+      "Coloque cerca de 1 litro de água para ferver com o caldo de camarão.",
+      "Coloque o restante da cebola e 1 folha de louro noutra panela e refogue com azeite. Despeje o arroz sem lavá-lo e mexa.",
+      "Depois coloque o vinho, sem parar de mexer. Quando evaporar o álcool, adicione a água fervente com o caldo, concha a concha, sem para de mexer, adicionando mais quando começar a secar.",
+      "Se a água fervida for pouca, é só aquecer mais (sem caldo), lembrando que o arroz arbóreo ou carnaroli cozinha em aproximadamente 17 minutos e rende mais que o arroz comum.",
+      "Vale lembrar, ainda, que risto se faz em fogo alto.",
+      "Após cozido, despeje-o na frigideira dos camarões, misturando delicadamente. Experimente o tempero e corrija o sal se precisar. Deixe terminando de cozinhar ou secar mais um pouco, caso necessário.",
+      "Desligue o fogo e acrescente o creme de leite, o parmesão e a salsinha picadinha. Mexa delicadamente, tampe a panela e espere uns 5 minutos para agregar o sabor. Sirva quente."
+    ],
     "nutrition": null
   },
   {
@@ -136,6 +154,13 @@ export default [
         "original": "1/2 xícara de molho de tomate"
       }
     ],
+    "preparationSteps": [
+      "Preparar uma marinada com o azeite, o suco de limão, o sal, a pimenta, o alecrim e o vinho.",
+      "Coloque as postas de peixe de molho neste tempero e deixe descansar por 30 minutos.",
+      "Descasque e corte as batatas e as cenouras, arrume em uma assadeira untada as batatas e as cenouras cortadas, por cima coloque a cebola em rodelas finas, por cima coloque o alho fatiado, por cima o peixe escorrido do caldo, por cima do peixe as rodelas de tomate, o molho de tomate, o coentro e por último o caldo da marinada do peixe.",
+      "Leve as forno quente por mais ou menos 30 minutos.",
+      "Sirva com arroz branco e salada de alface."
+    ],
     "nutrition": null
   },
   {
@@ -187,6 +212,13 @@ export default [
         "label": "tomates",
         "original": "3 tomates sem pele"
       }
+    ],
+    "preparationSteps": [
+      "Bata no liquidificador o extrato e os tomates, com um pouco de água e um tablete de caldo de galinha (dissolvido em um pouquinho de água quente).",
+      "Cozinhe o arroz com 1 tablete de caldo e 4 xícaras de água por 15 minutos.",
+      "Bata os ovos, o queijo ralado, o presunto, a mussarela e misture com o arroz.",
+      "Coloque num refratário com o molho forrando a forma e cobrindo com ele.",
+      "Leve ao forno quente a 180° C por 10 a 15 minutos."
     ],
     "nutrition": null
   },
@@ -250,6 +282,12 @@ export default [
         "original": "1 gema de ovo para empanar os bifes"
       }
     ],
+    "preparationSteps": [
+      "Tempere os bifes com os ingredientes secos e faça-os à milanesa.",
+      "Frite e leve-os à uma assadeira.",
+      "Cubra-os com o presunto e mussarela, coloque o molho por último.",
+      "Leve ao forno para derreter a mussarela."
+    ],
     "nutrition": null
   },
   {
@@ -302,6 +340,18 @@ export default [
         "original": "Queijo cremoso, mussarela, camarão"
       }
     ],
+    "preparationSteps": [
+      "Leve as batatas para cozinhar em uma panela com água.",
+      "Quando começar a ferver, marque 7 minutos e retire as batatas.",
+      "Leve para geladeira e deixe de um dia para o outro.",
+      "Retire da geladeira e passe no ralo grosso.",
+      "Unte uma frigideira de 16 cm de diâmetro com manteiga.",
+      "Coloque a batata ralada, o suficiente para cobrir o fundo da frigideira, sempre umedecendo as mãos na água com sal (facilita o manuseio da batata e salga ao mesmo tempo).",
+      "Ponha também uma camada do recheio desejado, quantidade para cobrir a batata, deixando as bordas livres.",
+      "Depois, coloque mais uma camada de batata e leve ao fogo médio por mais ou menos 3 minutos.",
+      "Pegue outra frigideira também untada, vire e deixe mais 3 minutos deste lado.",
+      "Repita o processo mais duas vezes ou até dourar a batata."
+    ],
     "nutrition": null
   },
   {
@@ -353,6 +403,14 @@ export default [
         "label": "fécula de batata",
         "original": "4 xícaras (chá) de fécula de batata (cerca de 650 g)"
       }
+    ],
+    "preparationSteps": [
+      "Em uma tigela grande, misture o fermento biológico com o açúcar até ficar líquido.",
+      "Adicione o leite, a manteiga, os ovos, as batatas e o sal e mexa bem.",
+      "Acrescente a fécula de batata, aos poucos, até que a massa esteja homogênea e grude levemente nas mãos.",
+      "Cubra com filme-plástico e deixe descansar por cerca de 30 minutos.",
+      "Divida a massa em 2 partes iguais, coloque em 2 formas de bolo inglês (25 x 9 x 7 cm) untadas com manteiga e deixe crescer por cerca 30 minutos.",
+      "Asse em forno médio (180º C) preaquecido por cerca de 30 minutos ou até dourar."
     ],
     "nutrition": null
   },
@@ -415,6 +473,16 @@ export default [
         "label": "Sal",
         "original": "Sal a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Cozinhe as batatas já descascadas e cortadas em cubos e reserve.",
+      "Tire o sal do bacalhau (deixe na água de um dia para o outro e troque a água pelo menos 3 vezes para tirar o sal).",
+      "Coloque em uma vasilha de vidro e cozinhe as lascas no micro-ondas por 5 minutos e reserve.",
+      "Em uma vasilha misture o creme de leite, o leite de coco, o curry, o queijo mussarela, o goronzola e as ervas aromáticas.",
+      "Em um pirex, coloque uma camada de batatas cozidas, por cima coloque as lascas de bacalhau e derrame o molho por cima.",
+      "Tempere com sal a gosto.",
+      "Polvilhe com o queijo parmesão e gratine durante 7 minutos no forno (meu forno tem grill e é bem rápido para gratinar o parmesão).",
+      "Depois de pronto, jogue a cebolinha por cima e sirva em seguida."
     ],
     "nutrition": null
   },
@@ -483,6 +551,14 @@ export default [
         "original": "azeite a gosto"
       }
     ],
+    "preparationSteps": [
+      "Tempere o filé de peixe com sal e alho e reserve.",
+      "Misture o tomate, cebola, pimentão e alcaparras e tempere com um pouco de sal e junte o cheiro verde e coentro. Reseve.",
+      "Unte um refratário com azeite, e forre com as batatas cruas.",
+      "Cubra as batatas com o peixe e por cima distribua a mistura do tomate. Regue com bastante azeite e leve ao forno por mais ou menos 30 a 40 minutos.",
+      "Quando secar o líquido que acumula no fundo da forma quando está assando e ficar dourado está pronto.",
+      "Sirva com arroz intergal ou branco, é uma delícia!"
+    ],
     "nutrition": null
   },
   {
@@ -534,6 +610,12 @@ export default [
         "label": "pimenta",
         "original": "pimenta a gosto (pimenta-do-reino ou vermelha)"
       }
+    ],
+    "preparationSteps": [
+      "Tempere o filé de frango, somente com o creme de cebola e espalhe em uma assadeira/pirex abertos, reserve.",
+      "Em um recipiente grande separado (bacia), misture todos os outros ingredientes, apenas misture formando um creme.",
+      "Não é necessário levar ao fogo.",
+      "Depois de misturado, despeje em cima dos filés e leve ao forno médio, por 35 minutos aproximadamente ou até gratinar (dourar)."
     ],
     "nutrition": null
   },
@@ -607,6 +689,15 @@ export default [
         "original": "cheiro-verde a gosto"
       }
     ],
+    "preparationSteps": [
+      "Retire a tampa e as sementes da moranga.",
+      "Lave e enrole-a em papel alumínio e leve ao forno médio (180° C) por 45 minutos.",
+      "Em uma panela, aqueça o azeite e refogue o alho e a cebola, junte o camarão e deixe cozinhar por 5 minutos.",
+      "Adicione os tomates picados, a pimenta, o sal e o ketchup.",
+      "Desligue o fogo e acrescente o creme de leite e o cheiro-verde.",
+      "Misture bem e adicione por último o requeijão.",
+      "Passe um pouco de requeijão no interior da moranga e despeje o creme de camarão."
+    ],
     "nutrition": null
   },
   {
@@ -664,6 +755,10 @@ export default [
         "original": "sal e pimenta do reino branca a gosto"
       }
     ],
+    "preparationSteps": [
+      "Tempere as postas de salmão com alho, sal, limão e pimenta. Deixe marinar por meia hora. Grelhe as postas de salmão até dourarem.",
+      "Para o molho,derreta a manteiga, refogue os cogumelos. Acrescente o creme de leite e deixe engrossar.Tempere e colque sobre o salmão grelhado."
+    ],
     "nutrition": null
   },
   {
@@ -720,6 +815,15 @@ export default [
         "label": "fermento em pó",
         "original": "1 colher (chá) de fermento em pó"
       }
+    ],
+    "preparationSteps": [
+      "Misture em tigela, com os pedaços de frango, o alho amassado, a cebola, o cheiro verde, o limão e tempero baiano.",
+      "Deixe descansar por 10 minutos.",
+      "Em uma tigela à parte, misture a farinha de trigo, o orégano e o fermento.",
+      "Coloque a segunda mistura em cima da primeira e tape, agitando bem, para que a farinha e os ingredientes se misturem bem aos pedaços de frango.",
+      "Frite em panela alta, com óleo bem quente, deixando dourar (aproximadamente 15 minutos).",
+      "Retire, coloque em papel toalha para escorrer e disponha numa travessa, enfeitando com salsa picada.",
+      "Ficam bem crocantes, tais os que são feitos em lanchonetes especializadas, a grande diferença é o sabor bem mais agradável e caseiro."
     ],
     "nutrition": null
   },
@@ -803,6 +907,17 @@ export default [
         "original": "2 colheres (sopa) de azeite de dendê"
       }
     ],
+    "preparationSteps": [
+      "Lave os camarões e tempere com sal, alho, pimenta e limão, deixe marinar.",
+      "Pegue uma panela com água e cozinhe a mandioca em pedacinhos, com louro e a cebola em rodelas.",
+      "Quando estiver mole, acrescente um vidro de leite de coco.",
+      "Deixe esfriar um pouco e bata no liquidificador.",
+      "Esquente o azeite de oliva, junte a cebola ralada e deixe dourar.",
+      "Acrescente os camarões e frite.",
+      "Adicione as 2 latas de pomarola, o cheiro-verde, o pimentão e deixe cozinhar por alguns minutos.",
+      "Junte na mesma panela, a mandioca batida no liquidificador, outro vidro de leite de coco e o azeite de dendê.",
+      "Deixe levantar fervura e está pronto."
+    ],
     "nutrition": null
   },
   {
@@ -839,6 +954,12 @@ export default [
         "label": "hortelã, pimenta-de-cheiro e sal",
         "original": "hortelã, pimenta-de-cheiro e sal a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Coloque o trigo em uma forma de bolo, para espalhar bem.",
+      "Despeje a água fervendo e deixe tampado com um pano de prato por 40 minutos, (a quantidade de água tem quer ser essa, por que não precisa escorrer).",
+      "Coloque a carne moída os temperos o sal e misture bem.",
+      "Enrole no formato de quibe, frite em óleo quente ou asse no forno recheando com catupiry - fica uma delícia."
     ],
     "nutrition": null
   },
@@ -892,6 +1013,14 @@ export default [
         "original": "100 g de manteiga derretida"
       }
     ],
+    "preparationSteps": [
+      "Coloque a água em uma panela e derreta os cubinhos de caldo de galinha.",
+      "Acrescente o molho de tomate e o frango, mexa até começar a ferver.",
+      "Coloque a farinha de trigo e mexa até engrossar.",
+      "Acrescente o creme de leite, misture bem.",
+      "Despeje tudo em uma travessa e espalhe por cima a manteiga e o queijo ralado.",
+      "Leve ao forno para gratinar por mais ou menos 20 minutos."
+    ],
     "nutrition": null
   },
   {
@@ -933,6 +1062,12 @@ export default [
         "label": "batata palha",
         "original": "batata palha para polvilhar"
       }
+    ],
+    "preparationSteps": [
+      "Arrume os pedaços de frango em um refratário de vidro que possa ir ao forno.",
+      "Bata no liquidificador todos os outros ingredientes menos a batata.",
+      "Jogue esse creme por cima do frango e leve ao forno pré aquecido por uns 30 minutos.",
+      "Coloque um pouco de batata palha por cima, volte ao forno por mais uns 5 minutos e sirva com arroz branco."
     ],
     "nutrition": null
   },
@@ -990,6 +1125,9 @@ export default [
         "label": "fermento em pó",
         "original": "1 colher de sopa de fermento em pó"
       }
+    ],
+    "preparationSteps": [
+      "Bata todos os ingredientes no liqüidificador com apenas 1 banana, coloque em forma untada com óleo e farinha. Ponha as rodelas de banana sobre essa massa e salpique com canela. Assar em forno pré-aquecido, a 180° por aproximadamente 50 minutos."
     ],
     "nutrition": {
       "perServing": {
@@ -1063,6 +1201,12 @@ export default [
         "original": "100 g de parmesão ralado"
       }
     ],
+    "preparationSteps": [
+      "Refogue a cebola, acrescente o frango e refogue mais um pouco.",
+      "Coloque o molho de tomate, o sal, misture bem e deixe apurar.",
+      "Coloque o refogado em uma travessa que possa ir ao forno, espalhe por cima o catupiri, salpique o parmesão e cubra com a batata.",
+      "Leve ao forno preaquecido para gratinar por cerca de 20 minutos."
+    ],
     "nutrition": null
   },
   {
@@ -1089,6 +1233,13 @@ export default [
         "label": "maionese",
         "original": "300 g maionese"
       }
+    ],
+    "preparationSteps": [
+      "Lave bem e separe as coxas das sobrecoxas de frango.",
+      "Passes os pedaços do frango no creme de cebola um a um de forma que o pedaço de frango fique bem coberto com o creme de cebola.",
+      "Coloque os pedaços em uma assadeira média ajeitando de forma que fiquem pertinhos um do outro.",
+      "Cubra os pedaços com maionese.",
+      "Leve para assar em forno médio 180º C por aproximadamente 2 horas, ou até ficar bem douradinho."
     ],
     "nutrition": null
   },
@@ -1172,6 +1323,13 @@ export default [
         "original": "1 colher de sopa de fermento em pó"
       }
     ],
+    "preparationSteps": [
+      "Dourar o frango já desfiado no alho e na cebola, misturar todos os outros ingredientes (menos o catupiry) e mexer em fogo baixo até que fique como um creme e reservar.",
+      "Bater todos os ingredientes da massa no liquidificador.",
+      "Untar a forma ou marinex com manteiga e polvilhar com farinha de rosca.",
+      "Colocar metade da massa, rechear com o creme de frango, cobrir o creme de frango com o catupiry.",
+      "Colocar a outra metade da massa e levar ao forno médio/baixo até que quando furada com o garfo esteja assada."
+    ],
     "nutrition": null
   },
   {
@@ -1219,6 +1377,13 @@ export default [
         "original": "queijo parmesão para gratinar"
       }
     ],
+    "preparationSteps": [
+      "Cozinhe o peito de frango com poucos temperos, após cozido e desfiado refogue no azeite e na cebola, reserve.",
+      "Bata no liquidificador as 2 latas de milho verde com as 2 latas de creme de leite.",
+      "Em uma frigideira frite e bacon com um fio de azeite, quando estiver bem dourado junte a mistura do liquidificador e deixe apurar.",
+      "Em um refratário coloque o frango desfiado e refogado, por cima as fatias de queijo mussarela, em seguida despeje todo o creme de milho, e para finalizar coloque queijo parmesão e leve ao forno para dar uma gratinada.",
+      "Sirva com arroz branco e batata palha."
+    ],
     "nutrition": null
   },
   {
@@ -1260,6 +1425,12 @@ export default [
         "label": "fermento",
         "original": "1 colher de sopa de fermento"
       }
+    ],
+    "preparationSteps": [
+      "Untar a forma média.",
+      "Preaquecer o forno (10 minutos).",
+      "Bater todos os ingredientes no liquidificador, por último o fermento.",
+      "Despejar a massa na forma e levar ao forno, em fogo baixo, por cerca de 30 minutos, depende do forno."
     ],
     "nutrition": null
   },
@@ -1353,6 +1524,17 @@ export default [
         "original": "1 vidro pequeno que leite de coco (200 ml)"
       }
     ],
+    "preparationSteps": [
+      "Em uma panela (de preferência que seja de barro) coloque no fundo uma camada de cebola, tomate e pimentões coloridos.",
+      "Coloque as postas de peixe.",
+      "Vamos temperar: um fio de azeite, um pouquinho de vinagre (ou limão), regue com molho shoyu, uma pitada de sal, uma pitada de açafrão; uma pitada de pimenta do reino (ou molho de pimenta).",
+      "Coloque na panela o tablete de caldo de peixe (camarão ou frango).",
+      "Coloque o restante das rodelas de cebola, tomate e pimentões;",
+      "Lembre-se que o peixe pega tempero muito fácil e o que faz ficar gostoso é a suavidade no sabor, portanto coloque um pouquinho de cada ingrediente (sal, vinagre, azeite, shoyu, pimenta, açafrão).",
+      "O peixe vai soltar uma água, tampe a panela e deixe cozinha até ficar mole, cuidado para não cozinhar muito e desfazer as postas. Se necessário coloque um pouquinho de água filtrada.",
+      "Quando o peixe estiver cozido, tempere com o coentro e a cebolinha e derrame o leite de coco (que nesta receita pode ser opcional).",
+      "Servir com pirão e arroz branco."
+    ],
     "nutrition": null
   },
   {
@@ -1394,6 +1576,13 @@ export default [
         "label": "queijo parmesão",
         "original": "queijo parmesão ralado a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Temperar os filés de frango ou sobrecoxa com o suco de limão e o alho.",
+      "Passar cada pedaço na sopa ou creme de cebola.",
+      "Colocar em um refratário untado com óleo.",
+      "Espalhar a maionese e polvilhar o queijo parmesão ralado.",
+      "Levar ao forno por 30 minutos ou até dourar."
     ],
     "nutrition": null
   },
@@ -1447,6 +1636,11 @@ export default [
         "original": "1 colher (sopa) de fermento biológico seco"
       }
     ],
+    "preparationSteps": [
+      "Coloque todos os ingredientes no liquidificador (primeiro os líquidos, depois os sólidos) e bata até ficar homogêneo.",
+      "Despeje a massa em forma redonda untada com óleo e farinha de arroz.",
+      "Leve ao forno médio preaquecido por 30 minutos. Fica meio molhadinho."
+    ],
     "nutrition": null
   },
   {
@@ -1488,6 +1682,12 @@ export default [
         "label": "fermento químico em pó",
         "original": "2 colheres (sopa) de fermento químico em pó"
       }
+    ],
+    "preparationSteps": [
+      "Bata no liquidificador os 4 primeiros ingredientes até obter uma \"massa\".",
+      "Coloque em uma tigela e vá acrescentando a aveia e o fermento em pó e mexendo.",
+      "Despeje em uma assadeira untada e enfarinhada.",
+      "Leve ao forno preaquecido a 180ºC por 30 a 40 minutos."
     ],
     "nutrition": {
       "perServing": {
@@ -1572,6 +1772,13 @@ export default [
         "original": "1 cubo de caldo de carne dissolvido em 100 ml de água"
       }
     ],
+    "preparationSteps": [
+      "Em uma panela, adicione o óleo, a carne, a cebola, os tomates, o caldo de carne e deixe cozinhar por 20 minutos.",
+      "Acrescente o ketchup e o champignon e deixe cozinhar até obter um molho consistente e cremoso.",
+      "Desligue o fogo e acrescente o creme de leite sem soro.",
+      "Mexa até incorporar o molho ao creme.",
+      "Coloque em uma forma refratária e decore com tempero e batata palha."
+    ],
     "nutrition": null
   },
   {
@@ -1598,6 +1805,15 @@ export default [
         "label": "cebola",
         "original": "1 cebola grande cortada em rodelas"
       }
+    ],
+    "preparationSteps": [
+      "Coloque toda a cebola cebola no fundo da panela de pressão.",
+      "Corte a costela em pedaços e coloque metade sobre a cebola (a parte que tem mais osso para baixo).",
+      "Coloque metade da lingüiça por cima e faça alguns furos nos gomos.",
+      "Repita a operação e leve no fogo médio alto por mais ou menos 40 a 45 minutos contados a partir do momento que a panela começar a chiar.",
+      "Não adicione água, nem óleo.",
+      "Tire a pressão e saboreie uma deliciosa costela temperada apenas com a lingüiça.",
+      "Deliciosa."
     ],
     "nutrition": null
   },
@@ -1676,6 +1892,17 @@ export default [
         "original": "forma grande untada com manteiga ou margarina"
       }
     ],
+    "preparationSteps": [
+      "Misture os ingredientes da marinada com o frango.",
+      "Não coloque a cerveja neste momento.",
+      "Armazene na geladeira de um dia para o outro.",
+      "Acomode na forma, o frango com a pele virada para baixo com as batatas, e por cima despeje o caldo da marinada e a cerveja.",
+      "Asse por 30 minutos em fogo alto.",
+      "Retire a forma do forno com cuidado e com o auxílio de uma concha, elimine o excesso de líquido.",
+      "Vire os pedaços de frango para que a pele fique para cima.",
+      "Espalhe a cebola fatiada por cima.",
+      "Asse por mais 30 minutos ou até a pele dourar."
+    ],
     "nutrition": null
   },
   {
@@ -1708,6 +1935,12 @@ export default [
         "original": "palitos"
       }
     ],
+    "preparationSteps": [
+      "Coloque as frutas picadas em cubinhos na picoleteira.",
+      "Adicione o suco, usando funil.",
+      "Leve ao freezer e quando ganhar consistência coloque os palitos.",
+      "Deixe congelar."
+    ],
     "nutrition": null
   },
   {
@@ -1734,6 +1967,12 @@ export default [
         "label": "caldo de carne",
         "original": "3 ou 4 cubos de caldo de carne"
       }
+    ],
+    "preparationSteps": [
+      "Forre o fundo de uma panela de pressão com metade das cebolas.",
+      "Esfarele um cubo de caldo de carne por cima das cebolas, adicione a carne, adicione outro cubo de caldo de carne e cubra com o restante das cebolas.",
+      "Feche a panela de pressão, sem adicionar água, e deixe cozinhar por 25 minutos.",
+      "Se preferir, adicione batatas em rodelas e deixe cozinhar por mais 10 minutos."
     ],
     "nutrition": null
   },
@@ -1776,6 +2015,12 @@ export default [
         "label": "água morna",
         "original": "1 e 1/2 copo de água morna"
       }
+    ],
+    "preparationSteps": [
+      "Adicione todos os ingrediente em um recipiente adequado.",
+      "Bata na batedeira durante 6 minutos até obter uma massa homogênea (consistência próxima a uma massa de bolo de caixinha do supermercado).",
+      "Deposite a massa em uma forma 23 x 12 cm, cubra com um pano de louça e deixe em repouso por 20 minutos.",
+      "Leve ao forno preaquecido, por 10 minutos, a 200°C por 45 minutos."
     ],
     "nutrition": null
   },
@@ -1838,6 +2083,13 @@ export default [
         "label": "sal",
         "original": "1 colher (café) de sal"
       }
+    ],
+    "preparationSteps": [
+      "Coloque no liquidificador o fermento biológico, o açúcar e o leite (ou água) levemente aquecido. Dica: a temperatura do leite ou água deve ser morna, em que você consegue encostar o dedo sem se queimar. Caso esteja muito quente, aguarde alguns minutos.",
+      "Ligue o liquidificador e acrescente a farinha de arroz, o polvilho doce, o amido de milho, a fécula de batata, os ovos, o óleo e sal aos poucos até ficar homogêneo.",
+      "Desligue, tampe e deixe crescer até atingir a tampa do liquidificador. Se fizer numa tigela com um mixer, cubra-a com filme plastico. Demora de 15 a 20 minutos.",
+      "Unte duas formas para pão com óleo e polvilhe com farinha de arroz. Coloque a massa nas duas formas e ponha no forno preaquecido a 180°C.",
+      "Asse por 30 minutos ou até fazer o teste do palito e verificar que a massa não está mais grudando."
     ],
     "nutrition": null
   },
@@ -1916,6 +2168,14 @@ export default [
         "original": "sal e pimenta a gosto"
       }
     ],
+    "preparationSteps": [
+      "Coloque todos os ingredientes no liquidificador menos o fermento e bata tudo até ficar bem homogêneo.",
+      "Depois acrescente o fermento e bata rapidamente só para misturar a massa com o fermento.",
+      "Misture todos os ingredientes numa tigela e mexa ate todos se encorporarem.",
+      "Em uma forma média unte com azeite coloque metade da massa espalhe o recheio todo por ela, acrescente o restante da massa, polvilhe se quiser orégano por cima para dar um gostinho especial.",
+      "Leve ao forno médio por mais ou menos 40 a 45 minutos.",
+      "Bom apetite!"
+    ],
     "nutrition": null
   },
   {
@@ -1942,6 +2202,13 @@ export default [
         "label": "caldo de carne",
         "original": "4 tabletes de caldo de carne"
       }
+    ],
+    "preparationSteps": [
+      "Em uma panela de pressão, forre o fundo com metade da cebola e coloque a costela.",
+      "Em seguida, coloque o restante da cebola e por último os tabletes de caldo de carne.",
+      "Tampe a panela e leve ao fogo.",
+      "Quando começar a ferver, abaixe o fogo e deixe por 45 minutos.",
+      "Espere sair a pressão, retire a costela e coloque numa travessa, por cima acrescente o molho que sobrou na panela."
     ],
     "nutrition": null
   },
@@ -1995,6 +2262,17 @@ export default [
         "original": "10 fatias de mussarela"
       }
     ],
+    "preparationSteps": [
+      "Corte o filé em bifes não muito finos (por favor não bata) e tempere-os a gosto.",
+      "Passe os bifes na farinha de trigo.",
+      "Bata ligeiramente os ovos (dois ou mais) com uma pitadinha de sal e passe os bifes nessa mistura.",
+      "Passe os bifes na farinha de rosca.",
+      "Faça com que a massa fique bem aderida aos bifes.",
+      "Frite os bifes, deixe-os em papel toalha para que sequem bem e coloque-os em uma forma refratária.",
+      "Faça um molho com extrato de tomate e uma pitadinha de açúcar e coloque sobre os filés. O melhor sempre será o seu próprio molho de tomates. Cubra-os com as fatias de mussarela e coloque no forno por aproximadamente 10 minutos.",
+      "Pessoalmente prefiro queijo prato e recomendo polvilhar bastante queijo parmesão ralado, antes de gratinar.",
+      "Para acompanhar batatas fritas bem douradas e arroz branco. Fica uma delícia."
+    ],
     "nutrition": null
   },
   {
@@ -2041,6 +2319,16 @@ export default [
         "label": "sal",
         "original": "sal"
       }
+    ],
+    "preparationSteps": [
+      "Tempere os pedaços de frango com alho, sal, sazon para aves.",
+      "Coloque 5 colheres de sopa de pomarola no frango, ou se preferir 2 colheres de extrato de tomate.",
+      "Coloque também a essa mistura três colheres de maionese.",
+      "Misture as batatas com tudo isso, pode deixar uma meia hora pra pegar tempero.",
+      "Coloque em uma assadeira e leve ao forno em temperatura máxima.",
+      "Aproximadamente 1 hora ou até que você veja que o frango está assado.",
+      "Sirva com arroz branco.",
+      "Fica uma delícia."
     ],
     "nutrition": null
   },
@@ -2124,6 +2412,20 @@ export default [
         "original": "Água até um pouco mais de a metade da panela de pressão"
       }
     ],
+    "preparationSteps": [
+      "Coloque um fio de óleo na panela de pressão.",
+      "Acrescente a cebola e deixe dourar.",
+      "Acrescente a carne bovina e deixe dourar.",
+      "Acrescente o tomate picado.",
+      "Coloque o caldo de carne e o envelope de tempero tipo sazon.",
+      "Junte as batatas, as cenouras, as mandioquinhas e as vagens e deixe refogar por 3 minutinhos (sempre mexendo para não grudar no fundo da panela).",
+      "Adicione a salsinha e a cebolinha, a pimenta, o sal e, por último, a água.",
+      "Obs: A água deve ser adicionada até que ultrapasse um pouco mais da metade da panela de pressão.",
+      "Tampe a panela de pressão e deixe cozinhar por 40 minutos.",
+      "Após os 40 minutos, destampe a panela e acrescente o macarrão.",
+      "Assim que o macarrão estiver cozido, desligue a panela e pode servir.",
+      "Dica: Não deixe o macarrão muito mole."
+    ],
     "nutrition": null
   },
   {
@@ -2165,6 +2467,14 @@ export default [
         "label": "sal",
         "original": "sal a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Tempere a carne moída com a sopa de cebola, o tempero verde e o sal.",
+      "Coloque a carne temperada sobre uma folha de papel laminado ou papel manteiga e abra a massa com um rolo, na espessura de 1 cm, mais ou menos.",
+      "Forre a carne com o presunto e o queijo, pode-se colocar também milho verde, ervilha e requeijão.",
+      "Enrole a carne, com ajuda da folha de papel laminado ou manteiga, em forma de rocambole.",
+      "Leve ao forno, em temperatura alta, por mais ou menos 30 minutos, ou no microondas por 15 minutos.",
+      "Bom apetite!"
     ],
     "nutrition": null
   },
@@ -2233,6 +2543,17 @@ export default [
         "original": "2 colheres (sopa) de água ou leite sem lactose"
       }
     ],
+    "preparationSteps": [
+      "Bata no liquidificador o açúcar, o óleo, os ovos e as cenouras picadas ou raladas.",
+      "Coloque a farinha de arroz ou mistura para bolos sem glúten e sem lactose em uma vasilha com a pitada de sal.",
+      "Jogue o creme que foi batido no liquidificador por cima da farinha e misture com uma colher até que a massa fique homogênea.",
+      "Por último, misture o fermento.",
+      "Coloque a mistura em uma forma média retangular ou de furo no meio, untada com óleo e polvilhada com um pouco da farinha usada na receita.",
+      "Leve ao forno preaquecido a 180ºC por, mais ou menos, 30 minutos ou até que esteja assado, furando a massa com um garfo ou palito e verificando se ele sai limpo.",
+      "Misture os ingredientes e leve ao fogo até que fique cremoso.",
+      "Deixe esfriar por uns 5 minutos e depois jogue por cima do bolo ainda quente.",
+      "Corte e sirva quente ou frio."
+    ],
     "nutrition": null
   },
   {
@@ -2270,6 +2591,13 @@ export default [
         "original": "queijo a gosto"
       }
     ],
+    "preparationSteps": [
+      "Bata todos os ingredientes no liquidificador ou numa tigela com fouet ( batedor).",
+      "Colocar sal a gosto.",
+      "Se quiser pode acrescentar queijo ralado à massa.",
+      "Fritar em frigideira antiaderente em fogo baixo.",
+      "Dica: pode ser recheada com carne moída ou proteína de soja ao molho vermelho ou branco."
+    ],
     "nutrition": null
   },
   {
@@ -2306,6 +2634,10 @@ export default [
         "label": "sal",
         "original": "1 pitada sal"
       }
+    ],
+    "preparationSteps": [
+      "Bata todos os ingredientes em um mixer até obter uma consistência cremosa.",
+      "Despeje uma concha da massa numa frigideira levemente untada com margarina, tampe e deixe dourar. Recheie a gosto e dobre ao meio como um crepe."
     ],
     "nutrition": null
   },
@@ -2354,6 +2686,9 @@ export default [
         "original": "1/2 pote grande de maionese"
       }
     ],
+    "preparationSteps": [
+      "Em um refratário, misture todos os ingredientes."
+    ],
     "nutrition": null
   },
   {
@@ -2380,6 +2715,13 @@ export default [
         "label": "frango cozido temperado e desfiado",
         "original": "1 xícara de frango cozido temperado e desfiado"
       }
+    ],
+    "preparationSteps": [
+      "Bata a linhaça no liquidificador e separe.",
+      "Faça um bolinho com a batata amassada.",
+      "Recheie com o frango desfiado.",
+      "Deixe no formato de coxinha e depois passe a farinha da linhaça.",
+      "Coloque no forno a 180ºC por 30 minutos ou até dourar."
     ],
     "nutrition": null
   },
@@ -2427,6 +2769,16 @@ export default [
         "label": "sal",
         "original": "sal a gosto"
       }
+    ],
+    "preparationSteps": [
+      "No liquidificador, coloque todos os ingredientes (primeiro os líquidos e depois os sólidos) menos o fermento.",
+      "Bata por 2 minutos. Este procedimento ajuda a não deixar cheio de ovo na massa depois de pronta.",
+      "Enquanto isso, preaqueça o forno a 250°C.",
+      "Em uma forma pequena, coloque um pouco de óleo e polvilhe com a farinha de arroz para deixá-la untada.",
+      "O recheio pode ser qualquer um. Fiz a minha de sardinha com tomate sem semente picadinho, salsinha, cebola e um pouco de pimenta-do-reino refogada.",
+      "Quando a massa estiver pronta, coloque-a em um pote, acrescente o fermento e dissolva todo o fermento na massa, ela ficará bem líquida, mas não se preocupe que é assim mesmo.",
+      "Coloque a massa na forma untada e jogue o recheio por cima. Ele irá entrar na massa sozinho ou faça da forma que preferir, entre camadas, do fundo, enfim, você escolhe.",
+      "Tempo de preparo de 20 a 30 minutos ou até que ela fique douradinha."
     ],
     "nutrition": {
       "perServing": {
@@ -2515,6 +2867,15 @@ export default [
         "original": "queijo, pimenta e sal a gosto"
       }
     ],
+    "preparationSteps": [
+      "Coloque o peito de frango para cozinhar com água e o caldo de galinha na panela de pressão.",
+      "Depois de cozido desfie o frango.",
+      "Bata no liquidificador, o creme de leite, o requeijão, o milho, as azeitonas, a pimenta e um pouco de sal.",
+      "Em uma panela, acrescente a cebola, o alho e o frango.",
+      "Logo depois, acrescente o creme do liquidificador no frango, não deixe muito tempo.",
+      "Coloque em uma travessa, coloque o queijo e as batatas palhas em cima.",
+      "Deixe no forno até o queijo derreter!"
+    ],
     "nutrition": null
   },
   {
@@ -2561,6 +2922,12 @@ export default [
         "label": "canela",
         "original": "canela"
       }
+    ],
+    "preparationSteps": [
+      "Bater no liquidificador os ovos, óleo, banana e uvas passas.",
+      "Em uma tigela à parte misturar a aveia, o fermento e a canela.",
+      "Em seguida incorporar à mistura do liquidificador.",
+      "Assar por 30 minutos em forno médio em uma assadeira untada."
     ],
     "nutrition": {
       "perServing": {
@@ -2617,6 +2984,12 @@ export default [
         "original": "1 pitada de sal"
       }
     ],
+    "preparationSteps": [
+      "Coloque todos os ingredientes em um prato e misture-os até que fiquem homogêneos.",
+      "Depois, aqueça um pouquinho uma frigideira sem óleo, sem azeite e sem manteiga, somente a frigideira e logo após coloque a massa.",
+      "Espere um tempo até que ela fique um pouco douradinha embaixo, se preferir virar a crepioca, vire-a com a ajuda de uma colher ou garfo.",
+      "Ou coloque uma tampa que cubra toda a frigideira e espere ela cozinhar até o ponto do seu gosto, mais queimadinho ou mais branquinho."
+    ],
     "nutrition": null
   },
   {
@@ -2648,6 +3021,10 @@ export default [
         "label": "fermento",
         "original": "1 colher de chá fermento"
       }
+    ],
+    "preparationSteps": [
+      "Misture todos os ingredientes e leve ao micro-ondas por 2 minutos e 20 segundos.",
+      "Recheie a gosto (pode ser com frango desfiado, ricota, tomate, peito de peru)."
     ],
     "nutrition": {
       "perServing": {
@@ -2717,6 +3094,11 @@ export default [
         "original": "1 colher (sopa) fermento químico em pó"
       }
     ],
+    "preparationSteps": [
+      "Em um liquidificador, bata todos os ingredientes até obter uma massa lisa e homogênea.",
+      "Adicione o fermento químico, os ingredientes opcionais e misture levemente.",
+      "Despeje a massa em uma forma redonda com furo central e asse em fogo médio (180° C), preaquecido, por aproximadamente 40 minutos."
+    ],
     "nutrition": {
       "perServing": {
         "caloriesKcal": 292.1,
@@ -2778,6 +3160,12 @@ export default [
         "original": "azeite (opcional)"
       }
     ],
+    "preparationSteps": [
+      "Em um recipiente, junte o ovo, a aveia, uma pitada de sal e misture.",
+      "Acrescente o recheio que desejar logo na mistura ou coloque depois que o omelete já estiver pronto.",
+      "Em uma frigideira, coloque um fio de azeite e a mistura.",
+      "Vire, deixe fritar do outro lado e está pronto."
+    ],
     "nutrition": null
   },
   {
@@ -2825,6 +3213,11 @@ export default [
         "original": "canela para polvilhar"
       }
     ],
+    "preparationSteps": [
+      "Coloque todos os ingredientes em uma vasilha e mexa bem.",
+      "Despeje a mistura em formas para cupcake e leve para assar em forno médio (200° C), preaquecido, por 15 minutos.",
+      "Depois de assado, polvilhe canela sobre os bolinhos e está pronto."
+    ],
     "nutrition": null
   },
   {
@@ -2857,6 +3250,13 @@ export default [
         "original": "Para crepioca salgada, adicione uma pitada de sal a gosto"
       }
     ],
+    "preparationSteps": [
+      "Em um recipiente, bata bem o ovo.",
+      "Adicione a goma de tapioca e bata novamente (pode bater com um garfo mesmo), até obter uma mistura homogênea.",
+      "Coloque todo o conteúdo em uma frigideira antiaderente levemente quente e mantenha em fogo baixo.",
+      "Deixe por alguns segundos e vire para dourar do outro lado.",
+      "Não é necessário untar com óleo, azeite ou manteiga."
+    ],
     "nutrition": null
   },
   {
@@ -2884,6 +3284,12 @@ export default [
         "original": "1 cebola"
       }
     ],
+    "preparationSteps": [
+      "Coloque em um panela de pressão a costela inteira, e jogue o sal grosso e a cebola em rodelas, não colocar água, somente a costela o sal e a cebola.",
+      "Feche a panela e deixe na pressao por 20 a 30 minutos no fogo baixo.",
+      "Mexa a panela de vez em quando.",
+      "Depois é só servir e bom apetite."
+    ],
     "nutrition": null
   },
   {
@@ -2905,6 +3311,12 @@ export default [
         "label": "sal",
         "original": "sal a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Forre o fundo do pote de plástico de 1 litro para micro-ondas (pode ser pote de sorvete) com duas folhas de papel-toalha.",
+      "Depois, acrescente o milho para pipoca e coloque a tampa sem encaixar.",
+      "Coloque no micro-ondas por 3 minutos em potência média ou até parar de estourar.",
+      "Retire do micro-ondas com cuidado, acrescente sal e está pronta sua pipoca fit."
     ],
     "nutrition": null
   },
@@ -2937,6 +3349,12 @@ export default [
         "label": "ovos",
         "original": "2 ovos"
       }
+    ],
+    "preparationSteps": [
+      "Amasse a banana, depois coloque em um recipiente fundo, bata com o garfo os 2 ovos junto com a banana, depois acrescente a aveia e o cacau.",
+      "Bata tudo com o garfo e depois coloque na frigideira untada e antiaderente, tampe a frigideira e vire após dourar.",
+      "Minha dica é fazer panquecas pequenas, fica mais fácil de virar.",
+      "E quando tiver pronta, você pode polvilhar coco ralado sobre as panquecas."
     ],
     "nutrition": {
       "perServing": {
@@ -2993,6 +3411,16 @@ export default [
         "label": "canela",
         "original": "1 colher (sopa) de canela (alternativas: 1 colher de chocolate em pó OU 2 colheres de manteiga de amendoim)"
       }
+    ],
+    "preparationSteps": [
+      "Amasse as bananas em uma travessa funda.",
+      "Adicione os ovos inteiros e misture bem.",
+      "Adicione a baunilha, a aveia e a canela (ou o chocolate em pó ou a manteiga de amendoim).",
+      "Unte uma frigideira com um pouco de óleo e leve ao fogo ate aquecer. Coloque uma colherada grande (ou uma concha) da massa na frigideira.",
+      "Cozinhe de 2 a 3 minutos.",
+      "Quando a massa começar a soltar umas bolhinhas, vire e deixe mais 1 a 2 minutos.",
+      "Repita o processo de cozimento para as demais porções.",
+      "Sirva com maple sirop ou sua cobertura favorita."
     ],
     "nutrition": {
       "perServing": {
@@ -3068,6 +3496,13 @@ export default [
         "original": "1 1/2 colher (café) de fermento em pó"
       }
     ],
+    "preparationSteps": [
+      "No liquidificador, bata os ovos, a mussarela, o creme de leite e o requeijão. Bata tudo por 5 minutos.",
+      "Coloque o fermento e bata por mais 1 minuto.",
+      "Refogue o peito de frango e faça um molho de sua preferência.",
+      "Em uma forma untada com azeite ou manteiga, coloque uma camada de massa, depois o recheio e por ultimo o restante da massa.",
+      "Assar em forno alto por 30 minutos."
+    ],
     "nutrition": null
   },
   {
@@ -3130,6 +3565,15 @@ export default [
         "original": "1 caixinha de creme de leite"
       }
     ],
+    "preparationSteps": [
+      "Limpe os camarões, retire as cascas e lave muito bem em água e limão, escorra e reserve.",
+      "Aqueça a manteiga e doure nela a cebola.",
+      "Junte os camarões e mexa bem, tempere com sal e pimenta.",
+      "Aqueça o conhaque em uma concha até este pegar fogo e despeje-o sobre os camarões, flambando-os.",
+      "Junte o cogumelo, o catchup, a mostarda e deixe ferver por cerca de 5 minutos.",
+      "No momento de servir, junte o creme de leite, mexa bem e aqueça sem ferver.",
+      "Sirva o strogonoff acompanhado de arroz branco e batata palha."
+    ],
     "nutrition": null
   },
   {
@@ -3181,6 +3625,12 @@ export default [
         "label": "óleo para fritar",
         "original": "óleo para fritar"
       }
+    ],
+    "preparationSteps": [
+      "Em uma tigela, misture bem todos os ingredientes.",
+      "Com uma colher de sopa, pegue porções de massa e faça bolinhas.",
+      "Frite em óleo quente até dourar.",
+      "Escorra em papel absorvente."
     ],
     "nutrition": null
   },
@@ -3244,6 +3694,17 @@ export default [
         "original": "Pimenta-do-reino a gosto"
       }
     ],
+    "preparationSteps": [
+      "Limpe os camarões tirando a cabeça e a tripa.",
+      "Coloque em uma panela a manteiga.",
+      "Após derreter jogue a cebola e deixe refogar.",
+      "Quando a cebola estiver amarelinha jogue o alho para que ele refogue e não queime.",
+      "Quando dourar o alho jogue o camarão, o orégano, o sal e a pimenta do reino, misture para não grudar o camarão no fundo da panela.",
+      "Assim que secar a água do camarão, jogue o molho de tomate, a mostarda e misture.",
+      "Desligue o fogo, e antes de servir jogue o creme de leite sem o soro.",
+      "Dica: Caso queira o molho do strogonoff mais ralo, usar o soro do creme de leite na receita, ou acrescentar 1/4 de copo de leite. O sabor não vai mudar, somente a consistência.",
+      "Servir com arroz branco e bata, pode ser palha, palito ou chips."
+    ],
     "nutrition": null
   },
   {
@@ -3305,6 +3766,15 @@ export default [
         "label": "queijo",
         "original": "queijo ralado a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Esprema a mandioca ainda quente e leve em uma panela com a margarina e o sal.",
+      "Quando estiverem bem misturados acrescente o creme de leite, misture e reserve.",
+      "Refogue a cebola e o alho em um fio de azeite.",
+      "Acrescente a carne-seca desfiada e deixe fritar um pouco.",
+      "Acrescente os tomates e deixe cozinhar até ficarem murchos, acerte o sal se achar necessário.",
+      "Em um refratário untado com azeite, coloque uma camada do purê de mandioca, a carne seca e termine com o restante do purê.",
+      "Polvilhe com queijo parmesão ralado e leve ao forno pra gratinar."
     ],
     "nutrition": null
   },
@@ -3378,6 +3848,16 @@ export default [
         "original": "acelga a gosto"
       }
     ],
+    "preparationSteps": [
+      "Cozinhe o macarrão em ponto al dente e reserve.",
+      "Em uma panela, adicione o azeite, a cebola, a carne e refogue bem.",
+      "Adicione o molho shoyu e cozinhe por 3 minutos em fogo médio.",
+      "Acrescente mais água, aguarde levantar fervura e adicione o amido de milho.",
+      "Mexa até engrossar, abaixe o fogo e adicione o champignon, a couve-flor, o brócolis e a cenoura.",
+      "Cozinhe por 8 minutos e acrescente, por último, a acelga e o macarrão.",
+      "Misture bem, acerte o sal e tampe a panela por mais 1 minuto.",
+      "Está pronto para servir!"
+    ],
     "nutrition": null
   },
   {
@@ -3435,6 +3915,15 @@ export default [
         "original": "Sal a gosto"
       }
     ],
+    "preparationSteps": [
+      "Limpe as bistecas.",
+      "Depois tempere com sal e alho coloque em um tabuleiro e reserve.",
+      "Em uma tigela misture a mostarda, colorau, tempero baiano, vinho branco.",
+      "Assim que estiverem tudo bem misturado, misturar esta mistura nas bistecas de porco.",
+      "Regue com azeite e o suco de laranja ou abacaxi, verificar o sal.",
+      "Leve para assar em forno pré-aquecido virando dos dois lados por 40 minutos, ou até a bisteca estiverem douradas.",
+      "Retire e sirva."
+    ],
     "nutrition": null
   },
   {
@@ -3491,6 +3980,12 @@ export default [
         "label": "farinha de rosca",
         "original": "farinha de rosca"
       }
+    ],
+    "preparationSteps": [
+      "Tempere os filés de frango com o suco e as raspas do limão, o alho, caldo de galinha o sal e a pimenta.",
+      "Deixe tomar gosto por no mínimo 1 hora.",
+      "Passe os mesmos na maisena, depois nos ovos batidos e por último na farinha de rosca.",
+      "Frite em bastante óleo de boa qualidade, ficam sequinhos e crocantes."
     ],
     "nutrition": null
   },
@@ -3579,6 +4074,24 @@ export default [
         "original": "1 vidro de leite de coco de 200 ml"
       }
     ],
+    "preparationSteps": [
+      "Primeiro, faça o purê de batatas: esprema as batatas e acrescente a manteiga e o leite com as batatas ainda bem quentes.",
+      "Mexa bem e acrescentar sal a gosto.",
+      "Coloque esse purê num refratário alto e arrrume como se fosse a massa de uma torta.",
+      "Faça o refogado com o bacalhau já dessalgado (deixar de molho na véspera e trocar no mínimo 5 vezes a água).",
+      "Coloque para dar uma breve fervura, 5 minutos em água já fervente.",
+      "Depois, desfie o bacalhau em lascas.",
+      "Coloque bastante azeite numa panela e frite a cebola e o alho.",
+      "Depois, junte os pimentões e o tomate e deixar apurar por uns 10 minutos.",
+      "A seguir, junte as azeitonas e o bacalhau e deixar apurar mais 10 minutos.",
+      "Não deixe secar muito (caso seque, coloque um pouquinho de água quente).",
+      "Coloque orégano a gosto.",
+      "Normalmente não é preciso colocar sal, pois o bacalhau já contém o suficiente, mas, se precisar, coloque um pouquinho.",
+      "Jogue esse refogado de bacalhau sobre o purê de batatas.",
+      "Bata todos os ingredientes no liquidificador e despeje sobre o bacalhau.",
+      "Leve ao forno previamente aquecido (bem quente) e deixe gratinar.",
+      "Sirva com arroz branco e uma salada de folhas."
+    ],
     "nutrition": null
   },
   {
@@ -3646,6 +4159,12 @@ export default [
         "original": "Ervas finas a gosto"
       }
     ],
+    "preparationSteps": [
+      "Primeiro tempere o camarão com sal a gosto, suco de 1/2 limão e folhas de alfavaca. Mexa e deixe o camarão descansar por 15 minutos.",
+      "Depois derreta a manteiga e jogue a cebola. Mexa até dourar. Em seguida, despeje o tomate e o molho de tomate.",
+      "Deixe cozinhar por alguns minutos. Depois, adicione o camarão já temperado. Mexa bem e deixe cozinhar por 10 minutos com a tampa da panela fechada.",
+      "Quando o camarão já estiver cozido, coloque pimenta e ervas finas a gosto. Por último, adicione o requeijão e mexa até o queijo desmanchar. O prato está pronto. Para finalizar, coloque o camarão numa travessa e salpique queijo ralado para dar um gostinho especial à receita."
+    ],
     "nutrition": null
   },
   {
@@ -3703,6 +4222,18 @@ export default [
         "original": "manteiga derretida para injetar"
       }
     ],
+    "preparationSteps": [
+      "Pré-aqueça o forno em temperatura média (180º C).",
+      "Coloque num liquidificador as cebolas, os alhos, o molho de pimenta, a mostarda, 1 xícara de vinho, 1 xícara de caldo de galinha, a manteiga, o sal e bata bem em seguida.",
+      "Passe para uma vasilha, juntando o vinho e o caldo de galinha restantes e misture bem.",
+      "Recheie o peru e coloque-o numa assadeira sem untar.",
+      "Segure a pele do peito do peru com uma mão e, com a outra, empurre-a para soltar da carne.",
+      "Fure a carne com um garfo e, com o auxílio de um injetor de tempero, injete a manteiga derretida em vários pontos do peito do peru.",
+      "Esfregue o tempero preparado na superfície do peru e injete um pouco na carne.",
+      "Puxe a pele de volta, cobrindo novamente o peru, e costure com linha grossa.",
+      "Cubra com papel alumínio e leve ao forno por cerca de 3 horas, regando o peru a cada 20 minutos com o molho que cair na assadeira.",
+      "Quando o papel já estiver escurecido, retire-o e deixe o peru no forno até dourar."
+    ],
     "nutrition": null
   },
   {
@@ -3759,6 +4290,13 @@ export default [
         "label": "fermento em pó",
         "original": "1 colher de sopa de fermento em pó"
       }
+    ],
+    "preparationSteps": [
+      "Bata todos os ingredientes (exceto a aveia) no liqüidificador com apenas 1 banana.",
+      "Coloque em forma untada com óleo e farinha.",
+      "Acrescente a aveia misturando com uma colher.",
+      "Adicione as tiras de banana sobre essa massa e salpique com canela.",
+      "Assar em forno pré - aquecido, a 180° por aproximadamente 50 minutos."
     ],
     "nutrition": {
       "perServing": {
@@ -3847,6 +4385,14 @@ export default [
         "original": "100 g de champignon"
       }
     ],
+    "preparationSteps": [
+      "Frite a cebola no óleo até quase começar a dourar.",
+      "Coloque o frango e deixe fritar.",
+      "Acrescente o champignon, o caldo de galinha picadinho, o ketchup, a mostarda e cozinhe por 3 minutos.",
+      "Coloque o amido dissolvido no leite e mexa até engrossar o molho.",
+      "Baixe o fogo e coloque o creme de leite, mexa bem e sirva a seguir.",
+      "Para acompanhar a batata palha é o ideal."
+    ],
     "nutrition": null
   },
   {
@@ -3919,6 +4465,16 @@ export default [
         "original": "300 g de mussarela"
       }
     ],
+    "preparationSteps": [
+      "Coloque o óleo, a cebola e o alho para dourar e acrescente a carne moída (frite bem até ficar coradinha).",
+      "Salgue, coloque a pimenta a seu gosto e a salsinha.",
+      "À parte, faça um purê com as batatas, a manteiga e o leite.",
+      "Quando estiver pronto, é só montar no pirex na seguinte ordem: o purê de batatas, a carne moída, o purê de batatas e assim sucessivamente até terminar com uma camada de purê.",
+      "Se preferir, só coloque o purê embaixo e em cima e a carne no meio.",
+      "Salpique queijo parmesão ralado e cubra com mussarela.",
+      "Leve ao forno quente só para derreter a mussarela.",
+      "Sirva com arroz branco."
+    ],
     "nutrition": null
   },
   {
@@ -3950,6 +4506,12 @@ export default [
         "label": "queijo",
         "original": "1 colher de sopa de queijo ralado"
       }
+    ],
+    "preparationSteps": [
+      "Tempere o peixe com alho e limão, coloque - os num refratário.",
+      "Coloque o requeijão.",
+      "Em cima do requeijão, adicione o molho de tomate e salpique o queijo ralado.",
+      "Leve ao forno em temperatura média."
     ],
     "nutrition": null
   },
@@ -4013,6 +4575,15 @@ export default [
         "original": "2 tabletes de caldo de camarão"
       }
     ],
+    "preparationSteps": [
+      "Lave bem o peixe, regue com o suco de limão e deixe descansar por cerca de 1 hora.",
+      "Em uma panela grande, coloque o peixe, a cebola, os pimentões, os tomates e polvilhe coentro.",
+      "Esfarele os tabletes de caldo de camarão, misture-os ao leite de coco e regue o peixe.",
+      "Leve ao fogo baixo, com a panela parcialmente tampada, por 20 minutos.",
+      "Mexa algumas vezes até que esteja cozido.",
+      "Junte o azeite de dendê e adicione sal.",
+      "Retire do fogo e sirva."
+    ],
     "nutrition": null
   },
   {
@@ -4044,6 +4615,15 @@ export default [
         "label": "requeijão",
         "original": "1 copo de requeijão"
       }
+    ],
+    "preparationSteps": [
+      "Corte o filé em bife não muito grosso.",
+      "Tempere com o creme de cebola, coloque em um pirex e reserve.",
+      "Misture muito bem a caixinha de creme de leite sem soro e o copo de requeijão.",
+      "Coloque por cima do filé.",
+      "Leve ao forno para assar por 30 minutos, ou até dourar um pouquinho por cima.",
+      "Sirva a seguir.",
+      "Pode ser acompanhado com arroz branco e salada verde."
     ],
     "nutrition": null
   },
@@ -4081,6 +4661,14 @@ export default [
         "label": "Canela em pó",
         "original": "Canela em pó a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Amasse as bananas com ajuda de um garfo e reserve.",
+      "Em uma vasilha bata os ovos com ajuda de um fouet, acrescente as bananas amassadas e misture bem.",
+      "Após, acrescente a aveia e mexa bem até massa fica homogênea.",
+      "Adicione por último o fermento e mexa com cuidado.",
+      "Unte uma forma com margarina, despeje a massa e por fim coloque pedaços de banana por cima da massa.",
+      "Leve ao forno pré aquecido a 180° por aproximadamente 30 minutos ou até ficar bem douradinho."
     ],
     "nutrition": {
       "perServing": {
@@ -4200,6 +4788,13 @@ export default [
         "original": "Sal se precisar"
       }
     ],
+    "preparationSteps": [
+      "Coloque as carnes de molho por 36 horas ou mais, vá trocando a água várias vezes, se for ambiente quente ou verão, coloque gelo por cima ou em camadas frias.",
+      "Coloque para cozinhar passo a passo: as carnes duras, em seguida as carnes moles.",
+      "Quando estiver mole coloque o feijão, e retire as carnes.",
+      "Finalmente tempere o feijão.",
+      "Couve, arroz branco, laranja, bistecas, farofa, quibebe de abóbora, baião de dois, bacon, torresmo, lingüicinha e caldinho temperado - copinhos."
+    ],
     "nutrition": null
   },
   {
@@ -4317,6 +4912,11 @@ export default [
         "original": "sal"
       }
     ],
+    "preparationSteps": [
+      "Deixe o bacalhau de molho por 24 horas mudando sempre a água. Escalde numa rápida fervura removendo peles e espinhas. Coe a água onde o bacalhau foi cozido e reserve. Tempere o bacalhau em lasquinhas, com alho, sal e coentro. À parte, coloque uma caçarola no fogo com azeite de oliva e as cebolas em rodelas. Adicione os tomates sem pele e sem sementes, o pimentão e as azeitonas picadas. Junte o bacalhau, o extrato de tomate, o leite de coco e um pouco da água onde foi cozido o bacalhau. Deixe tudo cozinhar bastante. Fica com farto molho. Prove para ver se o sal está a gosto. Cozinhe as batatas e as cenouras em rodelas.",
+      "Bata no liquidificador o leite, o trigo e a manteiga derretida. Leve ao fogo e mexa bastante até engrossar a mistura. Finalmente, junte o creme de leite, a noz-moscada, a pimenta-do-reino, o sal e o ovo batido.",
+      "Unte um pirex grande com azeite depois de ter esfregado por dentro dele um dente de alho. Deixa um gosto bom. Arrume em camadas alternadas o bacalhau, a batata e a cenoura. Cubra tudo com molho e leve ao forno para gratinar. Ao sair do forno, enfeite com azeitonas e salsa. Sirva com arroz branco."
+    ],
     "nutrition": null
   },
   {
@@ -4394,6 +4994,19 @@ export default [
         "original": "cheiro-verde picado"
       }
     ],
+    "preparationSteps": [
+      "Deixe o bacalhau de molho de um dia para o outro, trocando a água pelo menos 3 vezes.",
+      "Desfie e reserve.",
+      "Em uma panela grande, coloque as batatas, cubra com água e cozinhe por cerca de 20 minutos, com a panela tampada.",
+      "Escorra, corte as batatas em rodelas finas e reserve.",
+      "Em um refratário retangular untado com azeite, faça camadas, começando com os tomates, depois a cebola, as batatas, o bacalhau, as ervilhas, os pimentões, as azeitonas e o cheiro-verde.",
+      "Tempere com 1 colher (chá) de sal e 1 colher (café) de Ajinomoto, e regue com o azeite.",
+      "Repita o processo e finalize com os ingredientes que restarem.",
+      "Finalmente, distribua sobre a superfície as rodelas de ovo cozido, regue novamente com o azeite de oliva e leve ao forno baixo (150°), pré-aquecido, por cerca de 1 hora ou até que os ingredientes estejam \"al dente\".",
+      "Sirva em seguida.",
+      "Sirva com arroz branco, salada verde e o vinho da sua preferência.",
+      "Se sobrar, sirva frio no dia seguinte. É uma delícia também."
+    ],
     "nutrition": null
   },
   {
@@ -4435,6 +5048,9 @@ export default [
         "label": "leite de coco",
         "original": "leite de coco"
       }
+    ],
+    "preparationSteps": [
+      "Limpe os camarões, retirando as cascas e as tripas, e lavando-os a seguir. Tempere com sal, pimenta, suco de limão e cheiros-verdes. Leve ao fogo uma panela com um pouco de óleo. Quando o o óleo estiver quente, coloque os camarões e deixe dourar bem, junte os tomates formando um molho bem consistente. Acrescente o leite de coco, e deixe no fogo com panela bem tapada, por mais 10 minutos. Por fim, junte o azeite de dendê. Pimenta a gosto."
     ],
     "nutrition": null
   },
@@ -4498,6 +5114,17 @@ export default [
         "original": "orégano a gosto"
       }
     ],
+    "preparationSteps": [
+      "Coloque os filés entre 2 filmes plásticos.",
+      "Bata suavemente com o martelo de carne para ficarem com a mesma espessura.",
+      "Tempere-os com o alho, o sal e a pimenta.",
+      "Passe-os pela maionese e pela farinha de rosca.",
+      "Coloque em uma assadeira untado com o óleo.",
+      "Leve ao forno médio por uns 30 minutos.",
+      "Retire do forno e cubra com a mussarela, o molho e o óregano.",
+      "Leve ao forno novamente só para gratinar.",
+      "Sirva em seguida acompanhado de arroz branco e batata palha."
+    ],
     "nutrition": null
   },
   {
@@ -4560,6 +5187,27 @@ export default [
         "original": "Óleo de soja"
       }
     ],
+    "preparationSteps": [
+      "Escame bem o peixe, tire as vísceras e corte-o em postas de 5 cm de largura.",
+      "Lave bem com limão e deixe descansando em um prato com água de sal fraca.",
+      "Soque o alho, três rodelas de cebola, um maço de coentro picado, um maço de cebolinha verde e sal.",
+      "Esfregue no fundo da panela de barro um pouco de óleo de soja (duas colheres) e azeite de oliva (uma colher).",
+      "Adicione à panela a massa obtida no socador, passando-a no seu fundo.",
+      "Retire as postas de peixe do prato com água e sal.",
+      "Vire as postas de um lado para o outro nos temperos da panela.",
+      "Arrume-as de modo que não fiquem umas por cima das outras.",
+      "Corte o resto do coentro, da cebolinha verde, do tomate e da cebola e coloque nesta ordem por cima das postas de peixe que estão na panela.",
+      "Regue com um pouco de azeite e suco de limão.",
+      "Deixe tudo descansando por 20 a 60 minutos.",
+      "Derreta em um pouco de óleo três colheres de urucum.",
+      "Na hora de levar ao fogo para cozinhar, despeje um pouco deste caldo por cima da moqueca.",
+      "Quando começar a abrir fervura, verifique o sal.",
+      "Não ponha água, não vire as postas e cozinhe com a panela aberta.",
+      "Vá verificando o paladar do sal e do limão.",
+      "Deixe no fogo forte por 20 a 25 minutos.",
+      "Balance de vez em quando a panela com o auxílio de um pedaço de pano grosso, para que as postas de peixe não agarrem no fundo.",
+      "Vai bem com arroz branco, um belo pirão e um belo molho."
+    ],
     "nutrition": null
   },
   {
@@ -4621,6 +5269,15 @@ export default [
         "label": "Sal, cebola, orégano",
         "original": "Sal, cebola, orégano a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Leve todos os ingredientes da massa ao liquidificador.",
+      "Bata até ficar uma massa homogênea.",
+      "Despeje em forma untada e reserve.",
+      "Em uma panela, faça um molho com todos os ingredientes.",
+      "Deixe o molho engrossar.",
+      "Despeje sobre a massa com cuidado.",
+      "Leve ao forno a 180º pré - aquecido por mais ou menos 40 minutos."
     ],
     "nutrition": null
   },
@@ -4709,6 +5366,20 @@ export default [
         "original": "250 ml de água"
       }
     ],
+    "preparationSteps": [
+      "Cozinhe o espague al dente.",
+      "Cozinhe a abobrinha (também al dente e, de preferência, no vapor) e reserve.",
+      "Coloque numa panela grande, de preferência wok, a margarina.",
+      "Deixe derreter, acrescente a cebola, deixe dar uma douradinha e coloque o alho.",
+      "Acrescente o frango e deixe dourar.",
+      "Pique os cubinhos de caldo sobre o frango, mexa.",
+      "Coloque os tomates, a pimenta-do-reino, o louro e a cenoura ralada.",
+      "Cozinhe por aproximadamente 10 minutos.",
+      "Acrescente a água e o orégano e deixe ferver em fogo médio até dar uma encorpada.",
+      "Então coloque a abobrinha, as azeitonas e em seguida o macarrão e mexa bem.",
+      "Tampe a panela e deixe cozinhar por mais 1 minuto.",
+      "Desligue e sirva."
+    ],
     "nutrition": null
   },
   {
@@ -4765,6 +5436,16 @@ export default [
         "label": "Sal",
         "original": "Sal"
       }
+    ],
+    "preparationSteps": [
+      "Tempere as sardinhas com limão e sal.",
+      "Comece a arrumar em camadas finas na panela de pressão: tomate, cebola, alho, salsa, pimentão e sardinha, até terminar todos os ingredientes.",
+      "Por último, derrame o azeite.",
+      "Feche a panela e acenda o fogo.",
+      "Quando começar a apitar, abaixe o fogo e desligue após 10 minutos.",
+      "Abra a panela só depois que sair toda a pressão.",
+      "Pode ser servido quente com arroz e salada.",
+      "Pode ser servido frio com torradas e pão."
     ],
     "nutrition": null
   },
@@ -4833,6 +5514,14 @@ export default [
         "original": "Gema para pincelar"
       }
     ],
+    "preparationSteps": [
+      "Bata no liquidificador os ingredientes do pão.",
+      "Vire em uma bacia e coloque farinha de trigo, aos poucos, até soltar das mãos, não deixe a massa dura, sove bem a massa.",
+      "Deixe descansar por 15 minutos tampada com um pano.",
+      "Abra a massa com um rolo, recheie com 1 rodela de tomate, 1 hamburger, requeijão cremoso e outra rodela de tomate.",
+      "Coloque em uma assadeira untada e enfarinhada, pincele com gema e deixe crescer até dobrar de volume em média 1 hora.",
+      "Leve para assar em forno alto nos primeiros 15 minutos, abaixe o fogo e deixe até corar e assar."
+    ],
     "nutrition": null
   },
   {
@@ -4874,6 +5563,11 @@ export default [
         "label": "mussarela",
         "original": "100 g de mussarela (pode ser ralada ou em fatias)"
       }
+    ],
+    "preparationSteps": [
+      "Em uma panela refogue o peito de frango (cozido e desfiado) com a lata de molho de tomate e coloque em um refratário de vidro.",
+      "No liquidificador bata o creme de leite, o milho, o requeijão e coloque por cima do peito de frango.",
+      "Salpique a mussarela por cima e leve ao forno pra gratinar."
     ],
     "nutrition": null
   },
@@ -4932,6 +5626,12 @@ export default [
         "original": "sal a gosto"
       }
     ],
+    "preparationSteps": [
+      "Fritar a cebola na manteiga até dourar.",
+      "Acrescentar o frango e deixar fritar com molho shoyu, ketchup, mostarda e orégano.",
+      "Esperar dourar.",
+      "Por último acrescentar o creme de leite, mas não deixar ferver."
+    ],
     "nutrition": null
   },
   {
@@ -4984,6 +5684,14 @@ export default [
         "original": "1 raminho de coentro"
       }
     ],
+    "preparationSteps": [
+      "Tempere as postas de um dia para o outro em sal e limão.",
+      "Na hora de grelhar, prepare o molho, misturando todos os ingredientes.",
+      "Pincele as postas com o raminho de coentro.",
+      "Grelhe, pincelando com o molho sempre que vira.",
+      "Na última virada, cubra as postas com os ingredientes do molho.",
+      "Deixe alourar um pouco mais para aderir bem e está pronto."
+    ],
     "nutrition": null
   },
   {
@@ -5005,6 +5713,13 @@ export default [
         "label": "caldo de carne",
         "original": "1 tablete de caldo de carne"
       }
+    ],
+    "preparationSteps": [
+      "Coloque a costela e o caldo na panela de pressão, espere abrir fervura e deixe cozinhar por 10 minutos (não precisa de água).",
+      "Abra a panela mexa, para que o caldo mistura com costela.",
+      "Feche a panela e deixa abrir fervura novamente e deixa cozinhar por 20 minutos. Pronto é so servir.",
+      "Atenção: na hora de preparar vai cheirar queimado, isso é normal.",
+      "a costela tem que ser meia magra, fica parecendo churrasco e se for gorda junta muita água fica parecendo cozida."
     ],
     "nutrition": null
   },
@@ -5032,6 +5747,9 @@ export default [
         "label": "pequeno de leite de coco",
         "original": "1 vidro pequeno de leite de coco"
       }
+    ],
+    "preparationSteps": [
+      "Passe as postas do peixe no creme de cebola, coloque-as em um refratário. cubra com o leite de coco e asse em forno médio por 25 minutos. Depois é só se deliciar."
     ],
     "nutrition": null
   },
@@ -5135,6 +5853,41 @@ export default [
         "original": "Gergelim torrado ou preto para salpicar depois que pincelar"
       }
     ],
+    "preparationSteps": [
+      "Em ma tigela grande e larga colocar o fermento em pó, o açúcar e despejar a água morna, o leite morno, o sal e o óleo.",
+      "Mexer bem.",
+      "Em seguida, acrescentar a metade da farinha de trigo aos poucos e mexer com uma colher de pau ou de plástico.",
+      "Colocar o ovo e continuar acrescentando a farinha de trigo.",
+      "Antes de finalizar a farinha, comece a trabalhar a massa com uma das mãos para sentir a textura da mesma e ver se precisa colocar realmente toda a farinha.",
+      "Dependendo do tamanho do ovo, 650 g de farinha é suficiente, caso contrário, use 700 g, mas atenção, muita farinha pode deixar a massa dura.",
+      "Sove a massa por uns 5 minutos na própria tigela com uma das mãos em movimentos de vai e vem.",
+      "A massa fica bem maleável, gostosa de trabalhar e não gruda nas mãos.",
+      "Coloque a tigela dentro de um saco plástico ou feche-a com um filme plástico.",
+      "Deixe descansar por 20 minutos em local que vá favorecer o crescimento da massa.",
+      "Eu deixei recebendo a luz do sol através de uma janela, com os vidros fechados.",
+      "Abrir porções da massa com um rolo.",
+      "Cortar em círculos com uma faca e colocar 1 colher (sopa) do recheio.",
+      "Pegar metade da massa do círculo e dobrá-la até o centro e fechar as duas outras extremidades apertando bem.",
+      "Se sentir que há muita massa nas extremidades, corte e modele para dar o formato triangular.",
+      "Untar levemente uma forma de alumínio com óleo e colocar as esfihas.",
+      "Pincelar com a gema e salpicar gergelim torrado ou gergelim preto.",
+      "Levar ao forno pré-aquecido a 150° por 20 minutos, depois mais 10 minutos a 180°.",
+      "Este tempo é necessário para que as esfihas cresçam e assem por igual.",
+      "Não ficam com a massa crua.",
+      "Muitos indicam o forno super quente, mas, eu acredito que o forno super quente seja bom para esfihas abertas ou senão para esfihas pequenas, com pouca massa.",
+      "Escorrer a carne moída e refogá-la com o alho e a cebola picadinhos.",
+      "Acrescentar sal ou temperos de sua preferência e deixar refogando até que a cor avermelhada da carne despareça.",
+      "Mexa sempre para evitar pelotas.",
+      "Tire a carne do fogo, escorra se tiver líquido e acrescente os outros ingredientes.",
+      "Escorrer a carne e colocá-la em uma vasilha de vidro convencional, como duralex (eu uso um refratário de vidro retangular com bordas altas).",
+      "Deixar cozinhar por 2 minutos.",
+      "Retirar o refratário (usar luvas para não se queimar) e mexer a carne com um garfo para não deixá-la empelotar.",
+      "Escorrer o líquido que saiu da carne e voltar o refratário ao microondas por mais 3 minutos.",
+      "Escorrer o líquido do cozimento.",
+      "Acrescentar os outros ingredientes e deixar esfriar.",
+      "Levar a carne ao congelador por uns 10 minutos acelera o processo de resfriamento.",
+      "Nunca use o recheio quente na massa da esfiha, ele deve estar sempre frio e sem líquido."
+    ],
     "nutrition": null
   },
   {
@@ -5202,6 +5955,22 @@ export default [
         "original": "1 tablete de caldo knor (do sabor que preferir)"
       }
     ],
+    "preparationSteps": [
+      "Amasse os dentes de alho e deixe dourar no óleo.",
+      "Jogue o filé e deixe refogar.",
+      "Coloque o sal e a pimenta a gosto.",
+      "Coloque um pouco d'água e jogue o tablete de caldo knor.",
+      "Mexa um pouco e deixe cozinhado.",
+      "Enquanto isso, em uma panela pequena, derreta a margarina, coloque o amido de milho e em seguida jogue o leite.",
+      "Mexa até engrossar.",
+      "Depois de grosso, jogue o queijo ralado e mexa mais um pouco.",
+      "Desligue o fogo e reserve.",
+      "Vá olhando sempre o filé até ter certeza de que já está cozido.",
+      "Coloque o filé em uma travessa e jogue o molho branco por cima.",
+      "Misture levemente.",
+      "Distribua as fatias de queijo de maneira uniforme e coloque no forno pré-aquecido até derreter o queijo.",
+      "Este prato é acompanhado apenas de arroz branco."
+    ],
     "nutrition": null
   },
   {
@@ -5259,6 +6028,27 @@ export default [
         "original": "cheiro verde a gosto"
       }
     ],
+    "preparationSteps": [
+      "Tempere o frango com o alho amassados, sal, pimenta e colorau.",
+      "Se desejar, acrescente uma colher (sopa) de vinagre.",
+      "Deixe marinar na geladeira por aproximadamente, 30 minutos.",
+      "lave o quiabo e seque com um pano, deixando-o bem sequinho.",
+      "Pique em rodelinhas finas.",
+      "Em uma panela, aqueça uma xícara de óleo.",
+      "Acrescente o quiabo picado e deixe refogar até que não tenha mais nenhuma baba. tenha paciência, porque a baba sai! este processo leva cerca de 20 minutos.",
+      "Mexa de vez em quando, com cuidado para o quiabo não desmanchar.",
+      "Quando estiver sem baba, desligue o fogo, espere amornar e coe, para retirar o óleo.",
+      "Reserve somente o quiabo.",
+      "Em uma panela, aqueça duas colheres (sopa) de óleo e doure muito bem a cebola, como se estivesse queimando (isso fará com que solte um corante natural no frango).",
+      "Junte o frango e deixe -o fritar muito bem.",
+      "Quando estiver bastante dourado, junte três xícaras de água fervente, ou um tanto que quase cubra o frango.",
+      "Corrija o sal, se necessário, e deixe cozinhar em fogo médio, com a panela semi-tampada por mais ou menos 20 minutos, ou até que o frango esteja bem macio.",
+      "Junte o quiabo reservado e deixe apurar até que fique encorpado.",
+      "Se estiver com muito caldo, aumente o fogo e deixe secar um pouco mais.",
+      "Verifique se está bom de sal.",
+      "Por último, junte o cheiro-verde.",
+      "Sirva com arroz e feijão fresquinhos e angu (ou polenta sem molho)."
+    ],
     "nutrition": null
   },
   {
@@ -5300,6 +6090,12 @@ export default [
         "label": "mussarela",
         "original": "200 g de mussarela"
       }
+    ],
+    "preparationSteps": [
+      "Em um refratário médio coloque as batatas cozidas de tal forma que elas cubram o fundo.",
+      "Coloque os filés de peixe temperados com sal por cima das batatas. Misture o molho de tomate e o catchup e distribua essa mistura por cima dos filés. Repita a operação, terminando com o molho.",
+      "Leve ao forno quente (200º) por 15 minutos. Retire, coloque a mussarela, leve ao forno novamente para gratinar.",
+      "Sirva com arroz branco."
     ],
     "nutrition": null
   },
@@ -5348,6 +6144,14 @@ export default [
         "original": "pimenta-do-reino a gosto"
       }
     ],
+    "preparationSteps": [
+      "Tempere os bifes a gosto e reserve.",
+      "Em um prato fundo, bata os ovos até obter uma mistura homogênea.",
+      "Separe a farinha de rosca e a farinha de trigo em pratos diferentes.",
+      "Passe os bifes na farinha de trigo, depois nos ovos batidos e na farinha de rosca.",
+      "Em uma frigideira, frite os bifes em óleo quente até que fiquem dourados.",
+      "Ao retirar da frigideira, coloque os bifes em papel toalha para que a gordura em excesso seja absorvida."
+    ],
     "nutrition": null
   },
   {
@@ -5389,6 +6193,14 @@ export default [
         "label": "sal",
         "original": "sal a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Primeiro corte o frango em cubinhos.",
+      "Em uma panela média, coloque o óleo, o tablete de caldo de galinha e o sal a gosto, aqueça até o ponto de fritura e coloque o frango.",
+      "Mexa bem e tampe meia panela para que crie água, espere sumir a água e começar a fritura.",
+      "Coloque o orégano e mexa o frango até dourar.",
+      "Depois coloque a lata de creme de leite e mexa até espalhar, com a mesma lata encha de água e coloque junto, mexa mais uma vez até misturar e deixe levantar fervura.",
+      "Pronto, o estrogonofe está pronto para ser servido."
     ],
     "nutrition": null
   },
@@ -5441,6 +6253,12 @@ export default [
         "label": "azeite de oliva",
         "original": "2 colheres de azeite de oliva"
       }
+    ],
+    "preparationSteps": [
+      "Deixar o trigo para quibe de molho por 3 horas.",
+      "Escorrer muito bem e espremer o trigo.",
+      "Misturar os demais ingredientes, se preferir passe por um moedor ou processador antes de assar.",
+      "Estender em uma travessa e passar por cima azeite de oliva."
     ],
     "nutrition": null
   },
@@ -5498,6 +6316,13 @@ export default [
         "label": "azeite ou óleo",
         "original": "1 colher de azeite ou óleo"
       }
+    ],
+    "preparationSteps": [
+      "Coloque em uma panela o óleo ou azeite, a cebola, o pimentão e o peito de frango.",
+      "Deixe cozinhando por uns 15 minutos, sempre mexendo.",
+      "Se necessário, acrescente um pouco de água.",
+      "Acrescente o caldo de galinha e um pouco de água para dissolvê-lo, após polvilhe com o trigo misturando tudo bem.",
+      "Acrescente o leite e mexa até engrossar, se achar necessário coloque mais leite de acordo com sua preferência para a consistência do molho."
     ],
     "nutrition": null
   },
@@ -5571,6 +6396,13 @@ export default [
         "original": "salsa picada"
       }
     ],
+    "preparationSteps": [
+      "Em um recipiente, deixe o trigo de molho por 2 horas.",
+      "Lave bem o trigo em água corrente, escorra e esprema nas mão para retirar o excesso de umidade.",
+      "Passe a cebola picada em água fria e escorra bem.",
+      "Junte os outros ingredientes (menos o tomate) e deixe tampado na geladeira por pelo menos 8 horas.",
+      "Acrescente os tomates na hora de servir."
+    ],
     "nutrition": null
   },
   {
@@ -5632,6 +6464,16 @@ export default [
         "label": "pimenta",
         "original": "pimenta (malagueta ou murupi) a gosto"
       }
+    ],
+    "preparationSteps": [
+      "Refogue o camarão com 3 colheres de dendê junto com a cebola, o tomate, cheiro verde e pimenta cheirosa, reserve.",
+      "Bata no liquidificador os pães com água, para 2 pães, 1 copo de água.",
+      "Despeje o pão batido em uma panela e leve ao fogo.",
+      "Deixe ferver, mexendo sempre, ele começará a engrossar.",
+      "Quando começar a ferver acrescente o restante do dendê.",
+      "Acrescente o camarão refogado.",
+      "Adicione o sal e pimenta, mexendo sempre para não grudar no fundo da panela.",
+      "Quando estiver quase pronto misture o leite de coco e retire do fogo."
     ],
     "nutrition": null
   },
@@ -5700,6 +6542,17 @@ export default [
         "original": "Sal"
       }
     ],
+    "preparationSteps": [
+      "Tempere os filés com limão e sal.",
+      "Em um refratário colocar uma camada de cebola e uma de tomate, coloque os filés em cima das camadas.",
+      "Cobrir com outra camada de cebola e de tomate e na sequência as azeitonas e regue com o azeite.",
+      "Colocar para assar por 15 minutos em forno alto.",
+      "Reserve.",
+      "Em outra vasilha espremer as batatas.",
+      "Em uma panela derreta a manteiga, coloque a batata e o creme de leite.",
+      "Em seguida coloque esse purê em cima dos filés, coloque a mussarela.",
+      "Leve ao forno por mais 5 minutos e sirva."
+    ],
     "nutrition": null
   },
   {
@@ -5767,6 +6620,16 @@ export default [
         "original": "Azeitona preta"
       }
     ],
+    "preparationSteps": [
+      "Demolhe o bacalhau em água até o sal ficar ao gosto, cerca de 24 horas.",
+      "Em uma panela coloque o azeite, doure o alho, cebola, o alho francês, em seguida coloque o bacalhau deixe dourar.",
+      "Pegue as batatas corte em cubos e frite à parte.",
+      "Depois coloque as batas juntamente com o bacalhau já dourado, só nessa hora coloque os coentros a seu gosto juntamente com as natas ou creme de leite.",
+      "Misture tudo.",
+      "Bata 1 ovo inteiro e pincele o bacalhau, espalhe um pouquinho de parmesão por cima e decore com azeitonas pretas.",
+      "Coloque para gratinar no forno durante 30 minutos, até virar uma casquinha bem crocante.",
+      "Sirva com uma bela salada de alface, nada mais."
+    ],
     "nutrition": null
   },
   {
@@ -5808,6 +6671,13 @@ export default [
         "label": "Limão",
         "original": "Limão"
       }
+    ],
+    "preparationSteps": [
+      "Pegue o frango, retire os miúdos.",
+      "Lave-o por dentro e por fora com água e limão, escorra.",
+      "Secar com um guardanapo de pano dentro e fora, em seguida passar sal por dentro e por fora, fazer o mesmo com a margarina ou manteiga.",
+      "Colocar em uma assadeira, adicionar a cebola inteira e os galhos de alecrim e manjericão no interior do frango Seara com um cubinho de margarina.",
+      "Levar para assar em forno médio até começar a dourar mais ou menos 40 minutos, aumentar o forno para o máximo para dourar e ficar crocante."
     ],
     "nutrition": null
   },
@@ -5860,6 +6730,16 @@ export default [
         "label": "molho de tomate",
         "original": "395 g de molho de tomate"
       }
+    ],
+    "preparationSteps": [
+      "Misture a carne com o ovo, a cebola, o sal, um pouco de azeite de oliva (ou óleo) e a pimenta.",
+      "Agregue a farinha até dar o ponto de enrolar as almôndegas.",
+      "Faça pequenas bolinhas.",
+      "Em uma panela com um pouco de azeite, frite as almôndegas selando-as em fogo alto.",
+      "Retire as almôndegas e reserve.",
+      "Em outra panela, esquente o molho de tomate em fogo baixo.",
+      "Na mesma panela da almôndega, elimine o excesso de azeite e coloque o molho de tomate, colocando as almôndegas para cozinhar por alguns minutos.",
+      "Em cerca de 15 minutos as almôndegas estarão totalmente cozidas e o prato estará pronto."
     ],
     "nutrition": null
   },
@@ -5928,6 +6808,17 @@ export default [
         "original": "Manteiga para untar"
       }
     ],
+    "preparationSteps": [
+      "Misture 1/2 copo de água (dos 650 ml) morna com o açúcar e o fermento e reserve (prepare esse fermento uns 15 minutos antes de começar a preparar os secos).",
+      "Misture todas as farinhas e o sal (cuidados com as medidas) até ficar bem homogêneo.",
+      "Abra um ninho nessa mistura de farinha, coloque o ovo, o fermento reservado e a água aos poucos, misture muito bem com uma colher.",
+      "Por último coloque o azeite e misture bem, se ficar muito \"liguento\" acerte um pouco com farinha de trigo.",
+      "Mas se a massa ficar muito seca acrescente um pouco mais de água, a massa tem que grudar um pouco na mão.",
+      "Sove bem e deixe crescer por 1 hora.",
+      "Repita mais uma vez o último processo, deixe crescer por mais 1 hora.",
+      "Na terceira vez, sove bem a massa e já coloque em 2 formas previamente untadas com manteiga sem sal e farinha de trigo.",
+      "Aqueça o forno por 10 minutos previamente e asse em fogo médio por mais ou menos 40 minutos, mas acompanhe pois varia muito de forno para forno."
+    ],
     "nutrition": null
   },
   {
@@ -5995,6 +6886,12 @@ export default [
         "original": "1 colher (sopa) de óleo"
       }
     ],
+    "preparationSteps": [
+      "Em um recipiente, misture todos os temperos, acrescente a carne e deixe marinar por 30 minutos.",
+      "Aqueça a panela de pressão, acrescente o óleo, a carne com o molho do tempero e tampe a panela.",
+      "Quando a panela atingir a pressão, abaixe o fogo e deixe cozinhar por 1 hora.",
+      "Está pronto para servir!"
+    ],
     "nutrition": null
   },
   {
@@ -6047,6 +6944,15 @@ export default [
         "original": "2 latas de molho de tomate pronto"
       }
     ],
+    "preparationSteps": [
+      "Cozinhe a carne com os caldos, na pressão por 1 hora.",
+      "Desfie a carne e reserve a água do cozimento.",
+      "Coloque na panela o azeite (se não tiver pode ser óleo mesmo).",
+      "Refogue a cebola e o alho.",
+      "Acrescente os pimentões picadinhos e refogue bem até murchar.",
+      "Coloque a carne desfiada e o molho de tomate misture tudo e adicione a água do cozimento reservada.",
+      "Verifique se está bom de sal e deixe ferver bem até apurar o molho."
+    ],
     "nutrition": null
   },
   {
@@ -6098,6 +7004,9 @@ export default [
         "label": "manjericão",
         "original": "manjericão"
       }
+    ],
+    "preparationSteps": [
+      "Desfie o frango assado. Junte as passas, o salsão picado e a maçã regada com suco de limão para não escurecer. Junte o iogurte à maionese e tempere com manjericão. Misture tudo e ponha um ramo de salsinha para enfeitar."
     ],
     "nutrition": null
   },
@@ -6191,6 +7100,16 @@ export default [
         "original": "salsinha a gosto"
       }
     ],
+    "preparationSteps": [
+      "Junte todos os ingredientes em uma vasilha e misture bem.",
+      "Pegue uma colher de sobremesa como medida e faça as bolinhas (rende em torno de umas 45 unidades).",
+      "Esquente uma panela com 2 a 3 dedos de óleo e frite as almôndegas até que fiquem levemente douradas (dentro poderá ficar crú, pois elas terminarão de cozinhar junto ao molho de tomate e ficarão mais suculentas).",
+      "Reserve-as.",
+      "Refogue a cebola e o alho no óleo.",
+      "Junte o molho de tomate, a água, o caldo de galinha, os temperos a gosto e deixe ferventar em fogo médio.",
+      "Assim que o molho começar a borbulhar, junte as almôndegas (coloque também o caldinho que elas devem ter soltado no recipiente em que ficaram reservadas), tampe a panela e deixe em fogo baixo/médio por mais 5 minutos.",
+      "Coloque em um prato, decore com salsinha desidratada e bom apetite!"
+    ],
     "nutrition": null
   },
   {
@@ -6283,6 +7202,19 @@ export default [
         "original": "azeitonas sem caroço"
       }
     ],
+    "preparationSteps": [
+      "Deixe o bacalhau de molho na água de um dia para o outro.",
+      "Escorra, retire a pele e as espinhas e desfie.",
+      "Misture com a cebola, o tomate e os pimentões, todos picados.",
+      "Acrescente o extrato de tomate e o sal e misture.",
+      "Leve ao fogo, refogue no óleo e reserve.",
+      "À parte cozinhe as batatas com as cascas.",
+      "Depois escorra e descasque ainda quente. Passe no espremedor e reserve.",
+      "Bata as claras em neve, junte as gemas, a maisena, a margarina, o fermento, o queijo, o bacalhau e a batata.",
+      "Por último, adicione o leite e mexa bem.",
+      "Espalhe azeitonas.",
+      "Asse em forno médio por 25 minutos."
+    ],
     "nutrition": null
   },
   {
@@ -6324,6 +7256,14 @@ export default [
         "label": "óleo",
         "original": "4 colheres de sopa de óleo"
       }
+    ],
+    "preparationSteps": [
+      "Descongele o peru com um dia de antecedência.",
+      "Bata, no liquidificador, a cebola, o alho e o óleo.",
+      "Junte a cerveja e o açafrão.",
+      "Tempere o peru, deixando-o marinando por 5 horas.",
+      "Leve ao forno (180º graus), coberto com papel alumínio por cerca de 2 horas.",
+      "Retire o papel alumínio e aumente a temperatura do forno até corar."
     ],
     "nutrition": null
   },
@@ -6382,6 +7322,14 @@ export default [
         "original": "pimenta-do-reino a gosto"
       }
     ],
+    "preparationSteps": [
+      "Tempere o chester com todos os temperos.",
+      "Coloque as cebolas inteiras na cavidade do frango e deixe tomar gosto por 6 horas.",
+      "Leve o chester ao forno em uma assadeira, colocando pedacinhos de manteiga.",
+      "Cubra com papel-alumínio e deixe assar por 40 minutos cobertos.",
+      "Retire-os e deixe dourá-los.",
+      "Bom apetite."
+    ],
     "nutrition": null
   },
   {
@@ -6433,6 +7381,17 @@ export default [
         "label": "cebola",
         "original": "1/2 cebola fatiada"
       }
+    ],
+    "preparationSteps": [
+      "Lave o salmão com suco de limão.",
+      "Aqueça o azeite e adicione a cebola fatiada, deixando no fogo até que fique transparente. Reserve.",
+      "Cubra uma assadeira com papel alumínio de maneira que a sobra dê para forrar todo o peixe.",
+      "Sobre o papel alumínio na assadeira, coloque o peixe já temperado com sal, regue com azeite e shoyu.",
+      "Decore com fatias de azeitonas e um pouco de orégano.",
+      "Despeje a cebola por cima.",
+      "Embrulhe com o papel alumínio, de maneira que o líquido não derrame quando começar a esquentar.",
+      "Leve ao forno médio para assar por cerca de 30 minutos.",
+      "Sirva com legumes e salada verde."
     ],
     "nutrition": null
   },
@@ -6516,6 +7475,13 @@ export default [
         "original": "Orégano a gosto"
       }
     ],
+    "preparationSteps": [
+      "Em uma panela de pressão, coloque o óleo junte a cebola, alho e refogue bem.",
+      "Acrescente a carne e frite por 5 minutos mexendo bem.",
+      "Depois coloque o tempero em pó sabor umami (opcional), o tomate, o pimentão, o extrato de tomate, a cenoura e a seguir acrescente a água e o orégano.",
+      "Deixe cozinhar por 30 minutos contando o inicio da fervura, assim que a carne estiver cozida retire do fogo.",
+      "Misture a salsinha e sirva em seguida com arroz branco."
+    ],
     "nutrition": null
   },
   {
@@ -6568,6 +7534,12 @@ export default [
         "original": "Azeite para untar"
       }
     ],
+    "preparationSteps": [
+      "Tempere os filés à seu gosto e reserve por 10 minutos.",
+      "Unta um refratário com azeite e faça uma camada de batata, em seguida arrume os filés sobre a batata.",
+      "Acrescente a cebola, o tomate, o pimentão, orégano a gosto, regue com o molho de tomate (1/2 lata).",
+      "Cubra com o restante das batatas. Cubra com papel alumínio e leve ao forno alto até que as batatas fiquem macias."
+    ],
     "nutrition": null
   },
   {
@@ -6609,6 +7581,9 @@ export default [
         "label": "carne moída",
         "original": "300 g de carne moída"
       }
+    ],
+    "preparationSteps": [
+      "Junte 300 g de carne moída, 1/2 cebola ralada, 1 dente de alho amassado, 1/2 xícara de chá de aveia em flocos, tomate e tempere com sal e pimenta do reino a gosto. Misture bem. Modele as almôndegas tomando como porções 1/2 colher sopa. Coloque-as em uma assadeira untada, regue com azeite e deixe até dourar. Retire as almôndegas e enfeite com folhas de alface. Você também pode cozinhá-las, coloque 1 lata de molho de tomate pronto em uma panela com 1/2 xícara de água. Cozinhe por aproximadamente 20 minutos com panela tampada e mexendo sempre, com cuidado para não desmanchar as bolinhas. Bom apetite."
     ],
     "nutrition": null
   },
@@ -6671,6 +7646,25 @@ export default [
         "label": "Farinha de trigo",
         "original": "Farinha de trigo"
       }
+    ],
+    "preparationSteps": [
+      "Limpe bem os pedaços do frango.",
+      "Tempere a carne com o alho, o suco de limão, 1 pitada de sal e 1 pitada de pimenta, deixe a carne marinando por 30 minutos.",
+      "Misture o leite, a água e o ovo em uma bacia.",
+      "É essa mistura que vai garantir o crocante da casca e a carne sequinha e tenra.",
+      "Coloque o frango na bacia para \"nadar\" na mistura.",
+      "Depois de passar a carne pela mistura, vamos empanar.",
+      "Para empanar o frango, coloque a farinha em um saco plástico, com mais uma pitada de sal e pimenta.",
+      "Pode experimentar para sentir se está bom.",
+      "Depois coloque os pedaços de frango no saco plástico e mexa bem, para que a farinha \"agarre\" no frango.",
+      "Coloque bastante óleo em uma panela.",
+      "Pode ser óleo de soja, girassol, banha ou canola.",
+      "Com óleo de soja fica muito bom.",
+      "Quando o óleo estiver bem quente, mergulhe algumas partes do frango.",
+      "A carne precisa ficar bioando na gordura, por isso precisa bastante óleo na panela.",
+      "Deixe o frango fritar por uns 5 minutos, mexa e vire.",
+      "Quando o frango estiver bom, ele bóia.",
+      "Escorrer e servir. Fica uma delícia."
     ],
     "nutrition": null
   },
@@ -6759,6 +7753,16 @@ export default [
         "original": "orégano"
       }
     ],
+    "preparationSteps": [
+      "Tempere os bifes com alho e sal e reserve.",
+      "Bata o ovo inteiro e passe os bifes pelo ovo e pela farinha de rosca.",
+      "Aqueça em uma frigideira o óleo e frite os bifes, escorra-os em papel-toalha e vá dispondo em um refratário.",
+      "Refogue a cebola no óleo, junte o molho de tomate, o catchup, a mostarda, o sal, salsinha e cebolinha, abaixe o fogo e deixe o molho apurar.",
+      "Despeje o molho pronto sobre os bifes e distribua queijo mussarela sobre os bifes",
+      "Salpique delicadamente um pouco de orégano por cima do queijo e leve ao forno até derreter o queijo.",
+      "Sirva com arroz e purê de batatas.",
+      "Bom apetite."
+    ],
     "nutrition": null
   },
   {
@@ -6821,6 +7825,14 @@ export default [
         "original": "1 vidro de leite de coco"
       }
     ],
+    "preparationSteps": [
+      "Limpar os camarões e temperar com sal e o suco de limão.",
+      "Reserve.",
+      "Refogue todos os temperos por 15 minutos no azeite-de-dendê.",
+      "Acrescente os camarões e cozinhe por 5 minutos com a panela tampada.",
+      "Por último, acrescente o leite de coco.",
+      "Sirva com arroz branco."
+    ],
     "nutrition": null
   },
   {
@@ -6862,6 +7874,14 @@ export default [
         "label": "água",
         "original": "1/2 xícara de água"
       }
+    ],
+    "preparationSteps": [
+      "Temper e frite o bife ao seu gosto em uma frigideira.",
+      "Após resguarde os bifes em um refratário ou travessa.",
+      "Na mesma panela dos bifes doure a cebola picada em rodelas, adicione o alho, após adicione a água.",
+      "Deixe cozinhar um pouco, até a cebola amolecer.",
+      "Após feito isso adicione a maionese e deixe engrossar.",
+      "Acrescente em cima dos bifes o creme com as cebolas e está pronto."
     ],
     "nutrition": null
   }

@@ -196,6 +196,8 @@ export function rankRecipes(state) {
         servings: recipe.servings,
         cost: recipe.cost,
         nutrition: recipe.nutrition ?? null,
+        ingredients: recipe.ingredients.map(({ original }) => original),
+        preparationSteps: recipe.preparationSteps ?? [],
         matchedIngredients: matched.map(({ label }) => label),
         missingIngredients: missing.map(({ label }) => label),
         score: Math.round(100 * coverage)

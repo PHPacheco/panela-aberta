@@ -150,14 +150,31 @@ function recipeCard(recipe, primary = false) {
   summary.textContent = details.join(" · ");
   summary.hidden = details.length === 0;
 
-  const source = card.querySelector(".recipe-source");
-  source.href = recipe.sourceUrl;
-  source.setAttribute("aria-label", "Ver modo de preparo de " + recipe.title + " na fonte");
   card.querySelector("[data-field='matched']").textContent =
     recipe.matchedIngredients?.join(", ") || "Nenhum item reconhecido";
   card.querySelector("[data-field='missing']").textContent =
     recipe.missingIngredients?.join(", ") || "Nenhum ingrediente principal";
   renderNutrition(card.querySelector(".recipe-nutrition"), recipe.nutrition);
+  const preparation = card.querySelector(".recipe-preparation");
+  if (recipe.preparationSteps?.length) {
+    preparation.querySelector("summary").setAttribute("aria-label", "Ver modo de preparo de " + recipe.title);
+    for (const [field, items] of [
+      ["ingredients", recipe.ingredients ?? []],
+      ["preparation", recipe.preparationSteps]
+    ]) {
+      const list = preparation.querySelector(`[data-field='${field}']`);
+      for (const text of items) {
+        const item = document.createElement("li");
+        item.textContent = text;
+        list.append(item);
+      }
+    }
+  } else {
+    const unavailable = document.createElement("p");
+    unavailable.className = "recipe-credit";
+    unavailable.textContent = "Modo de preparo indisponível.";
+    preparation.replaceWith(unavailable);
+  }
   return card;
 }
 

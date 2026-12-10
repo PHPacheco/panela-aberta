@@ -20,7 +20,7 @@ async function send(message, useAi, state) {
   assert.ok(typeof result.reply === "string" && result.reply.length > 0);
   assert.ok(Array.isArray(result.recipes) && result.recipes.length <= 3);
   assert.ok(result.recipes.every((card) =>
-    card.sourceUrl.startsWith("https://") && !card.sourceUrl.endsWith("-html-salvo.html")));
+    card.ingredients.length > 0 && card.preparationSteps.length > 0));
   return { ...result, ms: Math.round(performance.now() - start) };
 }
 
@@ -67,4 +67,4 @@ for (const useAi of [false, true]) {
 console.table(rows);
 if (requireAi) assert.ok(expectations.every(({ mode }) => mode === "ai"), "Confira a configuração do provedor de IA e a resposta do modelo.");
 if (requireGemini) assert.ok(expectations.every(({ provider }) => provider === "gemini"), "A validação exige respostas do Gemini.");
-console.log("Catálogo, fonte, macros, filtros e continuidade verificados.");
+console.log("Catálogo, modo de preparo, macros, filtros e continuidade verificados.");

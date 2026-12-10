@@ -85,7 +85,7 @@
             </li>
             <li>
               <strong>Escolha uma receita</strong>
-              <p>Compare o que falta e abra o preparo na receita original.</p>
+              <p>Compare o que falta e abra o modo de preparo na própria receita.</p>
             </li>
             <li>
               <strong>Continue a conversa</strong>
@@ -96,7 +96,7 @@
             <strong>Sobre nutrição</strong>
             <p>
               As estimativas por porção usam dados da USDA FoodData Central. Confira os
-              rótulos e a receita de origem se precisar evitar algum ingrediente.
+              rótulos se precisar evitar algum ingrediente.
             </p>
           </div>
         </aside>
@@ -124,13 +124,20 @@
         <header class="recipe-heading">
           <h3></h3>
           <p class="recipe-summary"></p>
-          <a class="recipe-source" target="_blank" rel="noopener noreferrer">Ver modo de preparo</a>
         </header>
         <dl class="recipe-meta">
           <div><dt>Você já tem</dt><dd data-field="matched"></dd></div>
           <div><dt>O que falta</dt><dd data-field="missing"></dd></div>
         </dl>
         <div class="recipe-nutrition"></div>
+        <details class="recipe-preparation">
+          <summary>Ver modo de preparo</summary>
+          <h4>Ingredientes e quantidades</h4>
+          <ul data-field="ingredients"></ul>
+          <h4>Passo a passo</h4>
+          <ol data-field="preparation"></ol>
+          <p class="recipe-credit">Receita do TudoGostoso.</p>
+        </details>
       </article>
     </template>
 
